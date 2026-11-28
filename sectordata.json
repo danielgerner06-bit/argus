@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-28",
-  "updatedAt": "2026-11-28T15:27:10.549Z",
+  "updatedAt": "2026-11-28T16:00:49.866Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -9329,5 +9329,6 @@
       }
     ]
   },
-  "blacklist": {}
+  "blacklist": {},
+  "yahooAt": "2026-11-28T16:00:49.866Z"
 }
