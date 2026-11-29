@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-28",
-  "updatedAt": "2026-11-29T00:00:49.973Z",
+  "updatedAt": "2026-11-29T01:00:49.935Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -3420,8 +3420,8 @@
       "verifiedAt": "2026-11-25",
       "verifiedSource": "yahoo",
       "seen": "2026-11-24",
-      "perf6m": -27.59,
-      "perf6mAt": "2026-11-24",
+      "perf6m": -26.71,
+      "perf6mAt": "2026-11-29",
       "perf1mBefore": -24.02,
       "upside": 51,
       "pe": 21.4,
@@ -3485,8 +3485,8 @@
       "verifiedAt": "2026-11-27",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-07-02",
-      "perf6m": -25.27,
-      "perf6mAt": "2026-11-24",
+      "perf6m": -21.84,
+      "perf6mAt": "2026-11-29",
       "perf1mBefore": -10.76,
       "upside": 51,
       "pe": 22,
@@ -3550,8 +3550,8 @@
       "verifiedAt": "2026-11-27",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-10-15",
-      "perf6m": -4.16,
-      "perf6mAt": "2026-11-24",
+      "perf6m": -4.81,
+      "perf6mAt": "2026-11-29",
       "perf1mBefore": 0.16,
       "upside": 50,
       "pe": 17,
@@ -4070,8 +4070,8 @@
       "verifiedAt": "2026-11-25",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-08-11",
-      "perf6m": 9.09,
-      "perf6mAt": "2026-11-24",
+      "perf6m": 17.5,
+      "perf6mAt": "2026-11-29",
       "perf1mBefore": -4.55,
       "upside": 41,
       "pe": 9.5,
@@ -9330,5 +9330,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-11-29T00:00:49.973Z"
+  "yahooAt": "2026-11-29T01:00:49.935Z"
 }
