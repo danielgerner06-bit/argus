@@ -55,7 +55,7 @@
       "startPrice": 145.5,
       "perf": [],
       "highAt": "2026-11-30",
-      "peakPerf": 8.5,
+      "peakPerf": 9.8,
       "peakDay": "2026-11-30",
       "peakMs": 1796000400000,
       "ctxVix": 26.62,
@@ -150,7 +150,7 @@
       "startPrice": 444.75,
       "perf": [],
       "highAt": "2026-11-30",
-      "peakPerf": 23.53,
+      "peakPerf": 25.18,
       "peakDay": "2026-11-30",
       "peakMs": 1796000400000,
       "ctxVix": 35.89,
@@ -485,9 +485,9 @@
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
       "ctxCountryRisk": 74.4,
-      "peakPerf": 0,
-      "peakDay": "2026-11-26",
-      "peakMs": 1795654800000
+      "peakPerf": 3.32,
+      "peakDay": "2026-11-30",
+      "peakMs": 1796000400000
     },
     "3854": {
       "ticker": "3854",
@@ -1384,9 +1384,9 @@
       "startPrice": 1806.75,
       "perf": [],
       "highAt": "2026-11-30",
-      "peakPerf": 0,
-      "peakDay": "2026-11-16",
-      "peakMs": 1794787200000,
+      "peakPerf": 0.2,
+      "peakDay": "2026-11-30",
+      "peakMs": 1795996800000,
       "ctxVix": 19.3,
       "ctxVixChg1m": 2.84,
       "ctxFearGreed": 37.37,
@@ -1610,9 +1610,9 @@
       "ctxSector200": -9.18,
       "ctxElectionDays": 2,
       "ctxCountryRisk": 74.4,
-      "peakPerf": -1.97,
-      "peakDay": "2026-11-27",
-      "peakMs": 1795741200000
+      "peakPerf": 5.64,
+      "peakDay": "2026-11-30",
+      "peakMs": 1796000400000
     },
     "6823": {
       "ticker": "6823",
@@ -2335,7 +2335,10 @@
       "ctxSectorRel1m": 7.6,
       "ctxSector200": 5.71,
       "ctxElectionDays": 365,
-      "ctxCountryRisk": 68.3
+      "ctxCountryRisk": 68.3,
+      "peakPerf": 0.14,
+      "peakDay": "2026-11-30",
+      "peakMs": 1795996800000
     },
     "319660": {
       "ticker": "319660",
@@ -2610,9 +2613,9 @@
       "startPrice": 38850,
       "perf": [],
       "highAt": "2026-11-30",
-      "peakPerf": 14.32,
-      "peakDay": "2026-11-19",
-      "peakMs": 1795046400000,
+      "peakPerf": 15.14,
+      "peakDay": "2026-11-30",
+      "peakMs": 1795996800000,
       "ctxVix": 22.91,
       "ctxVixChg1m": 2.92,
       "ctxFearGreed": 31.07,
