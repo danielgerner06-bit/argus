@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-30",
-  "updatedAt": "2026-11-30T19:00:49.935Z",
+  "updatedAt": "2026-11-30T20:00:50.177Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -177,9 +177,9 @@
     },
     {
       "id": "finance",
-      "perf": 1.57,
+      "perf": 1.64,
       "avg30": 0.54,
-      "perf6m": 10.85
+      "perf6m": 10.93
     },
     {
       "id": "cons_cycl",
@@ -207,9 +207,9 @@
     },
     {
       "id": "materials",
-      "perf": 0.4,
+      "perf": 0.17,
       "avg30": 1.44,
-      "perf6m": 1.79
+      "perf6m": 1.56
     },
     {
       "id": "utilities",
@@ -219,9 +219,9 @@
     },
     {
       "id": "realestate",
-      "perf": 4.01,
+      "perf": 3.89,
       "avg30": 0.77,
-      "perf6m": 0.34
+      "perf6m": 0.23
     }
   ],
   "bars30Region": [
@@ -233,15 +233,15 @@
     },
     {
       "id": "europe",
-      "perf": -2.07,
+      "perf": -2.05,
       "avg30": 0.57,
-      "perf6m": -3.94
+      "perf6m": -3.92
     },
     {
       "id": "germany",
-      "perf": -3.68,
+      "perf": -3.72,
       "avg30": 0.08,
-      "perf6m": -7.41
+      "perf6m": -7.44
     },
     {
       "id": "japan",
@@ -251,9 +251,9 @@
     },
     {
       "id": "china",
-      "perf": -2.41,
+      "perf": -2.48,
       "avg30": -1.9,
-      "perf6m": -13.14
+      "perf6m": -13.2
     },
     {
       "id": "em",
@@ -9412,5 +9412,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-11-30T19:00:49.935Z"
+  "yahooAt": "2026-11-30T20:00:50.177Z"
 }
