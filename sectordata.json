@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-30",
-  "updatedAt": "2026-12-01T03:00:49.893Z",
+  "updatedAt": "2026-12-01T04:00:49.815Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -4977,8 +4977,8 @@
       "verifiedAt": "2026-11-29",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-21",
-      "perf6m": 6.26,
-      "perf6mAt": "2026-11-26",
+      "perf6m": 3.33,
+      "perf6mAt": "2026-12-01",
       "perf1mBefore": 8.18,
       "upside": 27,
       "pe": 25,
@@ -6632,8 +6632,8 @@
       "verifiedAt": "2026-11-25",
       "verifiedSource": "yahoo",
       "seen": "2026-09-22",
-      "perf6m": -27.68,
-      "perf6mAt": "2026-11-26",
+      "perf6m": -23.81,
+      "perf6mAt": "2026-12-01",
       "perf1mBefore": -3.76,
       "pe": null,
       "eps": -0.31,
@@ -6952,8 +6952,8 @@
       "verifiedAt": "2026-11-24",
       "verifiedSource": "yahoo",
       "seen": "2026-06-29",
-      "perf6m": -45.36,
-      "perf6mAt": "2026-11-26",
+      "perf6m": -42.9,
+      "perf6mAt": "2026-12-01",
       "perf1mBefore": -3.85,
       "pe": null,
       "eps": -0.09,
@@ -9412,5 +9412,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-01T03:00:49.893Z"
+  "yahooAt": "2026-12-01T04:00:49.815Z"
 }
