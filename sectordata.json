@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-02",
-  "updatedAt": "2026-12-02T18:00:49.825Z",
+  "updatedAt": "2026-12-02T19:00:49.859Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -153,21 +153,21 @@
     },
     {
       "id": "ai_semi",
-      "perf": -9.23,
+      "perf": -9.35,
       "avg30": 4.2,
-      "perf6m": -29.26
+      "perf6m": -29.35
     },
     {
       "id": "hardware",
-      "perf": -8.31,
+      "perf": -8.35,
       "avg30": 1.61,
-      "perf6m": -16.12
+      "perf6m": -16.16
     },
     {
       "id": "comm",
-      "perf": 10.32,
+      "perf": 10.22,
       "avg30": -0.85,
-      "perf6m": -2.61
+      "perf6m": -2.69
     },
     {
       "id": "health",
@@ -257,9 +257,9 @@
     },
     {
       "id": "em",
-      "perf": -1.73,
+      "perf": -1.74,
       "avg30": 1.01,
-      "perf6m": -14.31
+      "perf6m": -14.32
     },
     {
       "id": "apac",
@@ -9430,5 +9430,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-02T18:00:49.825Z"
+  "yahooAt": "2026-12-02T19:00:49.859Z"
 }
