@@ -20,6 +20,10 @@ on:
         description: 'Vollen Lauf erzwingen (ignoriert 12h-Takt)'
         type: boolean
         default: false
+      inflation:
+        description: 'Inflationsprognose jetzt neu holen (sonst 1× im Monat)'
+        type: boolean
+        default: false
       debug:
         description: 'Debug-Logging'
         type: boolean
@@ -46,6 +50,7 @@ jobs:
           # zusätzlich an scan.heavyDay und läuft nur 1× pro Werktag.
           # 0 = beides manuell erzwingen.
           HEAVY_GAP_H: ${{ (github.event_name == 'workflow_dispatch' && inputs.force_heavy) && '0' || '12' }}
+          INFLATION_FORCE: ${{ (github.event_name == 'workflow_dispatch' && inputs.inflation) && '1' || '' }}
           GEMINI_DEBUG: ${{ (github.event_name == 'workflow_dispatch' && inputs.debug) && '1' || '' }}
         run: node scripts/update-sectors.mjs
 
