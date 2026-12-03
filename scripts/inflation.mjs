@@ -57,41 +57,68 @@ const decodeXml = (t) => String(t || '')
   .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
   .replace(/\s+/g, ' ').trim();
 
-/** Aktuelle Meldungen zur deutschen Inflation (Titel + Datum), frei per RSS. */
+const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
+  'August', 'September', 'Oktober', 'November', 'Dezember'];
+
+async function feedTitles(q, cutoff) {
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=de&gl=DE&ceid=DE:de`;
+  try {
+    const r = await fetch(url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Argus inflation reader)' },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!r.ok) { console.log(`Inflation-Feed „${q}“: HTTP ${r.status}`); return []; }
+    const xml = await r.text();
+    const out = [];
+    for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/g)) {
+      const it = m[0];
+      const title = decodeXml((it.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]);
+      const ms = new Date(decodeXml((it.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/) || [])[1])).getTime();
+      if (title && !isNaN(ms) && ms >= cutoff) out.push({ title, ms });
+    }
+    return out;
+  } catch (e) { console.log(`Inflation-Feed „${q}“: ${e.message}`); return []; }
+}
+
+/**
+ * Meldungen zur deutschen Inflation, frei per Google-News-RSS:
+ * [general] = Prognosen und neueste Meldungen (letzte ~2,5 Monate),
+ * [months]  = je abgelaufenem Monat des Jahres die Meldungen zu dessen Rate.
+ */
 export async function inflationHeadlines(year) {
-  const queries = [
+  const now = Date.now();
+  const seen = new Set();
+  const take = (xs, n) => {
+    const out = [];
+    for (const x of xs.sort((a, b) => b.ms - a.ms)) {
+      const k = x.title.toLowerCase().replace(/[^a-z0-9äöüß]/g, '').slice(0, 70);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      out.push(x);
+      if (out.length >= n) break;
+    }
+    return out;
+  };
+  const general = [];
+  for (const q of [
     `Inflation Prognose Deutschland ${year}`,
     `Inflationsrate Deutschland ${year} Jahresdurchschnitt`,
     `Bundesbank Prognose Inflation ${year}`,
-    `Inflationsrate Deutschland Statistisches Bundesamt`,
-  ];
-  const cutoff = Date.now() - 75 * 86400000;     // nur die letzten ~2,5 Monate
-  const seen = new Set();
-  const out = [];
-  for (const q of queries) {
-    const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=de&gl=DE&ceid=DE:de`;
-    try {
-      const r = await fetch(url, {
-        headers: { 'User-Agent': 'Mozilla/5.0 (Argus inflation reader)' },
-        signal: AbortSignal.timeout(15000),
-      });
-      if (!r.ok) { console.log(`Inflation-Feed „${q}“: HTTP ${r.status}`); continue; }
-      const xml = await r.text();
-      for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/g)) {
-        const it = m[0];
-        const title = decodeXml((it.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]);
-        const ms = new Date(decodeXml((it.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/) || [])[1])).getTime();
-        if (!title || isNaN(ms) || ms < cutoff) continue;
-        const k = title.toLowerCase().replace(/[^a-z0-9äöüß]/g, '').slice(0, 70);
-        if (seen.has(k)) continue;
-        seen.add(k);
-        out.push({ title, ms });
-      }
-    } catch (e) { console.log(`Inflation-Feed „${q}“: ${e.message}`); }
+  ]) general.push(...await feedTitles(q, now - 75 * 86400000));
+  const generalTop = take(general, 40);
+
+  // Abgelaufene Monate des Jahres (im neuen Jahr noch keiner).
+  const d = new Date();
+  const lastMonth = d.getFullYear() > year ? 12 : d.getMonth();   // 0 = noch keiner
+  const months = [];
+  const yearStart = new Date(year, 0, 1).getTime();
+  for (let m = 0; m < lastMonth; m++) {
+    const xs = await feedTitles(`Inflationsrate ${MONTHS[m]} ${year} Deutschland Prozent`, yearStart);
+    const hits = take(xs.filter(x => x.title.includes(MONTHS[m])), 4);
+    months.push({ month: MONTHS[m], items: hits });
   }
-  out.sort((a, b) => b.ms - a.ms);
-  console.log(`Inflation-Feeds: ${out.length} Meldungen.`);
-  return out.slice(0, 80);
+  console.log(`Inflation-Feeds: ${generalTop.length} Meldungen, Monate mit Treffer: ${months.filter(m => m.items.length).length}/${months.length}.`);
+  return { general: generalTop, months };
 }
 
 /** true, wenn fuer [year] in diesem Kalendermonat noch keine Prognose geholt wurde. */
@@ -108,24 +135,33 @@ export function inflationDue(prev, year) {
  * Rueckgabe: { year, rate, month, sources, fetchedAt } oder null bei Misserfolg.
  */
 export async function fetchInflationForecast(key, year) {
-  const news = await inflationHeadlines(year);
-  if (news.length < 3) throw new Error('zu wenige Meldungen in den Feeds');
+  const { general, months } = await inflationHeadlines(year);
+  if (general.length + months.reduce((n, m) => n + m.items.length, 0) < 3) {
+    throw new Error('zu wenige Meldungen in den Feeds');
+  }
   const day = ms => new Date(ms).toISOString().slice(0, 10);
+  const news = [...general, ...months.flatMap(m => m.items)];
   const prompt = [
     `Heutiges Datum: ${new Date().toISOString().slice(0, 10)}.`,
-    `Hier sind aktuelle Nachrichten-Schlagzeilen (Datum: Titel):`,
-    ...news.map(x => `${day(x.ms)}: ${x.title}`),
+    `Aktuelle Nachrichten-Schlagzeilen zur Inflation in Deutschland (Datum: Titel):`,
+    ...general.map(x => `${day(x.ms)}: ${x.title}`),
     ``,
-    `Wie hoch ist danach die aktuelle PROGNOSE fuer die Inflationsrate in Deutschland`,
-    `im Gesamtjahr ${year} (Verbraucherpreisindex, Jahresdurchschnitt, in Prozent)?`,
-    `Stuetze dich NUR auf Zahlen, die in diesen Schlagzeilen stehen, bevorzugt die`,
-    `neuesten Prognosen von Bundesbank, ifo, IfW, IWF, EU-Kommission, Sachverstaendigenrat`,
-    `oder Statistischem Bundesamt. Ist das Jahr fast vorbei, zaehlt der gemessene bzw.`,
-    `erwartete Jahresdurchschnitt. Monatsraten allein sind KEINE Jahresprognose.`,
-    `Steht keine passende Zahl in den Schlagzeilen, antworte RATE=NONE. Nichts erfinden.`,
+    ...(months.length ? [
+      `Schlagzeilen je Monat ${year} zur gemessenen Inflationsrate (Vorjahresvergleich):`,
+      ...months.flatMap(m => [`[${m.month}]`, ...(m.items.length ? m.items.map(x => `  ${day(x.ms)}: ${x.title}`) : ['  (keine Meldung)'])]),
+      ``,
+    ] : []),
+    `Aufgabe: die beste Zahl fuer die Inflationsrate in Deutschland im Gesamtjahr ${year}`,
+    `(Verbraucherpreisindex VPI, Jahresdurchschnitt, in Prozent), NUR aus diesen Schlagzeilen.`,
+    `1. Steht eine Jahresprognose fuer ${year} von Bundesbank, ifo, IfW, IWF, EU-Kommission,`,
+    `   Sachverstaendigenrat oder Statistischem Bundesamt da, nimm die neueste davon.`,
+    `2. Sonst, wenn fuer die meisten abgelaufenen Monate eine VPI-Rate dasteht: Mittelwert`,
+    `   dieser Monatsraten (fehlende Monate mit der Rate des Nachbarmonats auffuellen).`,
+    `   Nimm je Monat die Rate des Statistischen Bundesamts (VPI), nicht den HVPI.`,
+    `3. Sonst RATE=NONE. Nichts erfinden.`,
     ``,
     `Antworte NUR mit einer Zeile in exakt diesem Format, ohne weiteren Text:`,
-    `RATE=<zahl mit punkt als dezimaltrennzeichen>|QUELLEN=<institut1, institut2>`,
+    `RATE=<zahl mit punkt als dezimaltrennzeichen>|QUELLEN=<institut1, institut2 oder Monatsmittel>`,
     `Beispiel: RATE=2.1|QUELLEN=Bundesbank, ifo`,
   ].join('\n');
 
