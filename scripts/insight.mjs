@@ -39,22 +39,6 @@ async function gen(key, prompt, useSearch = false) {
     lastErr = 'leer' + (cand?.finishReason ? ' (' + cand.finishReason + ')' : '');
     await new Promise(r => setTimeout(r, 600));     // kurz warten vor erneutem Versuch
   }
-  // Diagnose (seit 2026-12-03): scheitert ein Aufruf MIT Websuche am Kontingent,
-  // einmal je Lauf kurz OHNE Websuche und mit einem zweiten Modell nachfragen —
-  // zeigt, ob der Schlüssel grundsätzlich geht und nur die Websuche fehlt.
-  if (useSearch && /429/.test(lastErr) && !gen.probed) {
-    gen.probed = true;
-    for (const [m, tools] of [[MODEL, false], ['gemini-3.5-flash-lite', true], ['gemini-3.5-flash-lite', false], ['gemini-flash-latest', true]]) {
-      const pl = { contents: [{ parts: [{ text: 'Sag nur: ok' }] }] };
-      if (tools) pl.tools = [{ google_search: {} }];
-      try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${key}`,
-          { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(pl) });
-        const t = r.ok ? '' : (await r.text()).replace(/\s+/g, ' ').slice(0, 300);
-        console.log(`Gemini-Probe ${m}${tools ? ' mit' : ' ohne'} Websuche: HTTP ${r.status} ${t}`);
-      } catch (e) { console.log(`Gemini-Probe ${m}: ${e.message}`); }
-    }
-  }
   throw new Error(lastErr);
 }
 
@@ -118,29 +102,98 @@ Suche trotzdem über Google nach HEUTIGEN Meldungen und bevorzuge unter ihnen so
 
 // Markt-News-Ticker: die wichtigsten (max 3) marktbewegenden News, sehr knapp.
 // Liefert { items: ["...", "..."], date } per Google-Search-Grounding.
+// Schlagzeilen OHNE Gemini-Websuche (seit 2026-12-03): die Websuche ist im
+// Gratis-Kontingent nicht frei (429 an jedem Modell, ohne Websuche 200).
+// Deshalb kommen die Meldungen aus freien RSS-Feeds; Gemini (ohne Websuche,
+// gratis) wählt nur die wichtigsten aus und kürzt sie auf Deutsch. Datum =
+// Veröffentlichungsdatum aus dem Feed, nie von der KI. Ohne Gemini: die
+// neuesten deutschen Meldungen unverändert.
+const NEWS_FEEDS = [
+  { url: 'https://www.tagesschau.de/wirtschaft/index~rss2.xml', de: true },
+  { url: 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=de&gl=DE&ceid=DE:de', de: true },
+  { url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html', de: false },
+  { url: 'https://finance.yahoo.com/news/rssindex', de: false },
+];
+
+const decodeXml = (t) => String(t || '')
+  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+  .replace(/<[^>]+>/g, '')
+  .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+  .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+  .replace(/\s+/g, ' ').trim();
+
+async function fetchFeed(feed) {
+  try {
+    const r = await fetch(feed.url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Argus news reader)' },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!r.ok) { console.log(`News-Feed ${new URL(feed.url).host}: HTTP ${r.status}`); return []; }
+    const xml = await r.text();
+    const out = [];
+    for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/g)) {
+      const it = m[0];
+      const title = decodeXml((it.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1])
+        .replace(/\s+[-–|]\s+[^-–|]{2,40}$/, '');   // Google News hängt " - Quelle" an
+      const date = new Date(decodeXml((it.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/) || [])[1]));
+      if (title && !isNaN(date)) out.push({ title, ms: date.getTime(), de: feed.de });
+    }
+    console.log(`News-Feed ${new URL(feed.url).host}: ${out.length} Meldungen.`);
+    return out;
+  } catch (e) { console.log(`News-Feed ${feed.url}: ${e.message}`); return []; }
+}
+
 export async function buildNews(key) {
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
   const COUNT = Number(process.env.NEWS_COUNT || 6);
-  const MAX_AGE_H = Number(process.env.NEWS_MAX_AGE_H || 72);   // älter -> verworfen (außer es bleibt zu wenig)
-  const prompt = `Heutiges Datum: ${today}. Suche über Google die ALLERNEUESTEN marktbewegenden Finanznachrichten — möglichst von HEUTE oder gestern (max. die letzten ${Math.round(MAX_AGE_H)} Stunden). Politik, Wirtschaft, Geopolitik, Notenbanken, große Unternehmen.
+  const MAX_AGE_H = Number(process.env.NEWS_MAX_AGE_H || 72);
+  const cutoff = now.getTime() - MAX_AGE_H * 3600000;
 
-WICHTIG: Nimm NUR wirklich aktuelle Meldungen. Lass veraltete/alte Nachrichten weg, auch wenn dadurch weniger als ${COUNT} übrig bleiben — lieber 3 topaktuelle als 6 mit alten dabei. Erfinde keine Zeitstempel; nutze das echte Veröffentlichungsdatum aus der Quelle.
+  const all = (await Promise.all(NEWS_FEEDS.map(fetchFeed))).flat()
+    .filter(x => x.ms >= cutoff && x.ms <= now.getTime() + 3600000);
+  // Dubletten (gleicher Titel aus zwei Feeds) weg, neueste zuerst.
+  const seen = new Set();
+  const pool = all.sort((a, b) => b.ms - a.ms).filter(x => {
+    const k = x.title.toLowerCase().replace(/[^a-z0-9äöüß]/g, '').slice(0, 60);
+    if (seen.has(k)) return false; seen.add(k); return true;
+  }).slice(0, 60);
+  if (!pool.length) throw new Error('keine aktuellen News in den Feeds');
 
-Gib bis zu ${COUNT} als JSON-Array zurück, wichtigste zuerst. Jedes Element:
-{ "h": "kurze deutsche Schlagzeile (max 9 Wörter, konkret)", "t": "Veröffentlichungsdatum als ISO 8601, z.B. ${today}" }
-Beim Datum das echte Veröffentlichungsdatum aus der Quelle verwenden.
-Nur das JSON-Array, kein weiterer Text.`;
-  // Erst mit Geschmack; liefert Gemini damit nichts Aktuelles (am 28.10.2026
-  // kamen erfundene Meldungen vom 23.07.2024), noch einmal ohne.
-  const taste = tasteBlock(await fetchTaste());
-  let items = parseNews(await gen(key, prompt + taste, true), now, MAX_AGE_H);
-  if (!items.length && taste) {
-    console.log('News: mit Geschmack nichts Aktuelles, zweiter Versuch ohne.');
-    items = parseNews(await gen(key, prompt, true), now, MAX_AGE_H);
+  const stampOf = ms => {
+    const d = new Date(ms), p = n => String(n).padStart(2, '0');
+    return `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${String(d.getUTCFullYear()).slice(2)}`;
+  };
+  const clean = t => String(t).trim().replace(/[.。]+$/, '');
+
+  let items = [];
+  if (key) {
+    const list = pool.map((x, i) => `${i}: ${x.title}`).join('\n');
+    const prompt = `Heutiges Datum: ${today}. Hier sind aktuelle Nachrichten-Schlagzeilen (Nummer: Titel):
+${list}
+
+Wähle bis zu ${COUNT} der marktbewegendsten Meldungen (Politik, Wirtschaft, Geopolitik, Notenbanken, große Unternehmen), wichtigste zuerst, keine zwei zum selben Thema. Formuliere jede als kurze deutsche Schlagzeile (max. 9 Wörter, konkret, nur Fakten aus dem Titel, nichts dazuerfinden).
+Gib NUR ein JSON-Array zurück: [{ "i": Nummer, "h": "Schlagzeile" }]`;
+    try {
+      const taste = tasteBlock(await fetchTaste());
+      const text = await gen(key, prompt + taste);
+      const t = text.replace(/```json/gi, '').replace(/```/g, '');
+      const a = t.indexOf('['), b = t.lastIndexOf(']');
+      const raw = a >= 0 && b > a ? JSON.parse(t.slice(a, b + 1)) : [];
+      const used = new Set();
+      for (const o of raw) {
+        const i = Number(o && o.i);
+        if (!Number.isInteger(i) || !pool[i] || used.has(i) || !o.h) continue;
+        used.add(i);
+        items.push({ text: clean(o.h), stamp: stampOf(pool[i].ms) });
+      }
+    } catch (e) { console.log('News: Gemini-Auswahl fehlgeschlagen, nehme die Feeds direkt:', e.message); }
   }
-  items = items.slice(0, COUNT).map(({ text, stamp }) => ({ text, stamp }));
-  // NIE veraltete Meldungen zeigen — dann bleiben die vorigen stehen.
+  if (!items.length) {
+    items = pool.filter(x => x.de).slice(0, COUNT).map(x => ({ text: clean(x.title), stamp: stampOf(x.ms) }));
+  }
+  items = items.slice(0, COUNT);
   if (!items.length) throw new Error('keine aktuellen News');
   return { items, date: today };
 }
