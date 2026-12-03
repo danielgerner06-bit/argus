@@ -25,11 +25,13 @@ async function gen(key, prompt, useSearch = false) {
     const res = await fetch(modelUrl(key), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body });
     if (modelGone(res)) continue;
     if (res.status === 429) {                        // Minutenlimit -> warten & erneut (statt aufgeben)
-      lastErr = 'HTTP 429';
+      // Googles Begründung mitschreiben (welches Limit, z. B. "limit: 0" = kein
+      // Gratis-Kontingent für dieses Modell). Die Antwort enthält keinen Schlüssel.
+      lastErr = 'HTTP 429 ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 400);
       await new Promise(r => setTimeout(r, 20000 * (attempt + 1)));   // 20s, 40s, 60s, 80s
       continue;
     }
-    if (!res.ok) { lastErr = 'HTTP ' + res.status; continue; }
+    if (!res.ok) { lastErr = 'HTTP ' + res.status + ' ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 400); continue; }
     const j = await res.json();
     const cand = j?.candidates?.[0];
     const text = cand?.content?.parts?.map(p => p.text).filter(Boolean).join('').trim();
