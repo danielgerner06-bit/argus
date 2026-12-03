@@ -27,11 +27,11 @@ async function gen(key, prompt, useSearch = false) {
     if (res.status === 429) {                        // Minutenlimit -> warten & erneut (statt aufgeben)
       // Googles Begründung mitschreiben (welches Limit, z. B. "limit: 0" = kein
       // Gratis-Kontingent für dieses Modell). Die Antwort enthält keinen Schlüssel.
-      lastErr = 'HTTP 429 ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 400);
+      lastErr = 'HTTP 429 ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 2500);
       await new Promise(r => setTimeout(r, 20000 * (attempt + 1)));   // 20s, 40s, 60s, 80s
       continue;
     }
-    if (!res.ok) { lastErr = 'HTTP ' + res.status + ' ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 400); continue; }
+    if (!res.ok) { lastErr = 'HTTP ' + res.status + ' ' + (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 2500); continue; }
     const j = await res.json();
     const cand = j?.candidates?.[0];
     const text = cand?.content?.parts?.map(p => p.text).filter(Boolean).join('').trim();
