@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T12:26:20.051Z",
+  "updatedAt": "2026-12-03T12:28:32.259Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -352,7 +352,7 @@
         "recMean": null,
         "targetSpread": 23.3
       },
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -420,7 +420,7 @@
         "recMean": 1.25,
         "targetSpread": 32.8
       },
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -873,7 +873,7 @@
         "recMean": 1,
         "targetSpread": 10.1
       },
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -1062,8 +1062,8 @@
         "targetSpread": 35.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995
     },
@@ -1094,7 +1094,7 @@
       "pe": null,
       "div": 2.29,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.015,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -1128,7 +1128,7 @@
         "recMean": null,
         "targetSpread": 39
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -1316,8 +1316,8 @@
         "targetSpread": 61
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
       "recheckAt": "2026-11-27",
@@ -1447,11 +1447,11 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0345,
       "recheckAt": "2026-12-02",
       "miss": 0,
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -1767,8 +1767,8 @@
         "targetSpread": 20.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0122,
       "sektorHitAtAdd": 0.5456,
       "recheckAt": "2026-11-29",
@@ -1838,6 +1838,69 @@
       },
       "sektorHit": 0.2232,
       "sektorHitAtAdd": 0.2777
+    },
+    {
+      "ticker": "3661.HK",
+      "name": "SG Micro Corp",
+      "yahoo": "3661.HK",
+      "sector": "ai_semi",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 1,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 1,
+      "strongBuyPct": 0,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-03",
+      "perf6m": -44.07,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 2.09,
+      "upside": 85,
+      "pe": 40.2,
+      "eps": 1.66,
+      "div": 0,
+      "factors": {
+        "forwardPe": null,
+        "priceToBook": 3.59,
+        "priceToSales": 8.49,
+        "evEbitda": 39.78,
+        "evRevenue": 7.35,
+        "grossMargin": 48.76,
+        "operatingMargin": 16.62,
+        "profitMargin": 17.45,
+        "ebitdaMargin": 18.49,
+        "roe": 11.96,
+        "roa": 5.82,
+        "revenueGrowth": 74,
+        "earningsGrowth": 100.7,
+        "earningsQGrowth": 123.8,
+        "debtToEquity": 4.6,
+        "currentRatio": 6.27,
+        "quickRatio": 4.89,
+        "payoutRatio": 0,
+        "heldInsiders": 21.83,
+        "heldInstitutions": 85.33,
+        "marketCap": 5404172606,
+        "beta": 1.35,
+        "distTo52High": -53.16,
+        "pos52Band": 9.3,
+        "distTo50dma": -10.03,
+        "distTo200dma": -23.18,
+        "recMean": null,
+        "targetSpread": 0
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.2842,
+      "sektorHit": 1.4208,
+      "sektorPsiAtAdd": 0.2842,
+      "sektorHitAtAdd": 1.4208
     },
     {
       "ticker": "6656",
@@ -2090,11 +2153,11 @@
         "targetSpread": 35
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.034,
       "recheckAt": "2026-11-29",
       "miss": 0,
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -2794,8 +2857,8 @@
         "targetSpread": 43.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942
     },
@@ -3079,7 +3142,7 @@
       "eps": 0.11,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -3113,7 +3176,7 @@
         "recMean": null,
         "targetSpread": 0
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -3300,8 +3363,8 @@
         "targetSpread": 31.9
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0105,
       "sektorHitAtAdd": 0.7231,
       "recheckAt": "2026-11-29",
@@ -3366,7 +3429,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
       "recheckAt": "2026-11-29",
@@ -3687,8 +3750,8 @@
         "targetSpread": 50
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.01,
       "sektorHitAtAdd": 0.6828,
       "recheckAt": "2026-12-02",
@@ -4141,8 +4204,8 @@
         "targetSpread": 27.5
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0104,
       "sektorHitAtAdd": 0.7684,
       "recheckAt": "2026-12-02",
@@ -4399,7 +4462,7 @@
       },
       "enrichAt": "2026-11-29",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3378,
       "recheckAt": "2026-11-30",
@@ -4432,7 +4495,7 @@
       "pe": null,
       "div": 4.98,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0123,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -4466,7 +4529,7 @@
         "recMean": null,
         "targetSpread": 24.5
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -4593,7 +4656,7 @@
       },
       "enrichAt": "2026-11-30",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0027,
       "sektorHitAtAdd": 0.1961,
       "recheckAt": "2026-12-02",
@@ -5171,8 +5234,8 @@
         "targetSpread": 3.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
       "recheckAt": "2026-11-27",
@@ -5270,7 +5333,7 @@
       "pe": null,
       "div": 1.52,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0102,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5304,7 +5367,7 @@
         "recMean": 1.5,
         "targetSpread": 39.2
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -5499,7 +5562,7 @@
         "recMean": null,
         "targetSpread": 5.8
       },
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -5561,7 +5624,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0073,
       "sektorHitAtAdd": 0.3576
     },
@@ -5658,7 +5721,7 @@
       "eps": 1.85,
       "div": 2.62,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.025,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5692,7 +5755,7 @@
         "recMean": null,
         "targetSpread": 22
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -5883,8 +5946,8 @@
         "targetSpread": 80.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
     },
@@ -6044,7 +6107,7 @@
       "eps": 1.26,
       "div": 0.49,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0109,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -6078,7 +6141,7 @@
         "recMean": 1,
         "targetSpread": 6.3
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -6269,7 +6332,7 @@
       },
       "enrichAt": "2026-11-30",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0039,
       "sektorHitAtAdd": 0.1644,
       "recheckAt": "2026-11-28",
@@ -6528,8 +6591,8 @@
         "targetSpread": 2.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995
     },
@@ -6660,7 +6723,7 @@
         "recMean": 1.33,
         "targetSpread": 5.8
       },
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -6722,7 +6785,7 @@
       },
       "enrichAt": "2026-12-02",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0034,
       "sektorHitAtAdd": 0.2758,
       "recheckAt": "2026-11-29",
@@ -6787,7 +6850,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3798
     },
@@ -6913,7 +6976,7 @@
       },
       "enrichAt": "2026-11-30",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.003,
       "sektorHitAtAdd": 0.2176,
       "recheckAt": "2026-11-29",
@@ -6977,8 +7040,8 @@
         "targetSpread": 30.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9985
     },
@@ -7106,7 +7169,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0082,
       "sektorHitAtAdd": 0.4021
     },
@@ -7138,7 +7201,7 @@
       "eps": 2.41,
       "div": 0.79,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0255,
+      "sektorPsi": 0.0265,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -7172,7 +7235,7 @@
         "recMean": 1.4,
         "targetSpread": 21.4
       },
-      "sektorHit": 1.2942,
+      "sektorHit": 1.3433,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -7299,7 +7362,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0028,
       "sektorHitAtAdd": 0.254,
       "recheckAt": "2026-12-03",
@@ -7815,7 +7878,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3799
     },
@@ -8005,8 +8068,8 @@
         "targetSpread": 7.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
     },
@@ -8197,7 +8260,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686
     },
@@ -8518,7 +8581,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686
     },
@@ -8581,9 +8644,72 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0086,
       "sektorHitAtAdd": 0.4243
+    },
+    {
+      "ticker": "3491.TWO",
+      "name": "Universal Microwave Technology, Inc.",
+      "yahoo": "3491.TWO",
+      "sector": "comm",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 2,
+        "outperform": 4,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 6,
+      "strongBuyPct": 33,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-03",
+      "perf6m": -11.79,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 36.11,
+      "upside": 6,
+      "pe": 119.9,
+      "eps": 14.97,
+      "div": 0.42,
+      "factors": {
+        "forwardPe": 51.29,
+        "priceToBook": 26.19,
+        "priceToSales": 34.35,
+        "evEbitda": 104.36,
+        "evRevenue": 31.71,
+        "grossMargin": 55.63,
+        "operatingMargin": 27.24,
+        "profitMargin": 28.57,
+        "ebitdaMargin": 30.38,
+        "roe": 24.75,
+        "roa": 9.01,
+        "revenueGrowth": 74.2,
+        "earningsGrowth": 188.5,
+        "earningsQGrowth": 184.7,
+        "debtToEquity": 45.66,
+        "currentRatio": 1.41,
+        "quickRatio": 1.22,
+        "payoutRatio": 45.42,
+        "heldInsiders": 12.62,
+        "heldInstitutions": 21.52,
+        "marketCap": 3457584145,
+        "beta": 1.52,
+        "distTo52High": -18.41,
+        "pos52Band": 75.9,
+        "distTo50dma": 26.53,
+        "distTo200dma": 21.55,
+        "recMean": 1.33,
+        "targetSpread": 78.8
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0101,
+      "sektorHit": 1.0081,
+      "sektorPsiAtAdd": 0.0101,
+      "sektorHitAtAdd": 1.0081
     },
     {
       "ticker": "MEDI",
@@ -8708,8 +8834,8 @@
         "targetSpread": 5.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942
     },
@@ -8902,7 +9028,7 @@
       },
       "enrichAt": "2026-12-03",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
       "recheckAt": "2026-11-29",
@@ -9061,8 +9187,8 @@
       "perf1mBefore": null,
       "enrichAt": "2026-11-30",
       "div": null,
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0123,
       "sektorHitAtAdd": 0.866,
       "recheckAt": "2026-12-03",
@@ -9510,7 +9636,7 @@
       },
       "enrichAt": "2026-11-30",
       "sektorPsi": 0.0095,
-      "sektorHit": 0.4685,
+      "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.1784,
       "recheckAt": "2026-11-30",
@@ -9697,8 +9823,8 @@
       "perf1mBefore": null,
       "enrichAt": "2026-12-03",
       "div": null,
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0128,
       "sektorHitAtAdd": 0.9096,
       "recheckAt": "2026-11-29",
@@ -9885,8 +10011,8 @@
         "targetSpread": 73.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
     },
@@ -10007,8 +10133,8 @@
         "targetSpread": 74.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0255,
-      "sektorHit": 1.2942,
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0236,
       "sektorHitAtAdd": 1.1958
     },
@@ -10072,69 +10198,6 @@
       "sektorHit": 1.4208,
       "sektorPsiAtAdd": 0.241,
       "sektorHitAtAdd": 1.2048
-    },
-    {
-      "ticker": "3491.TWO",
-      "name": "Universal Microwave Technology, Inc.",
-      "yahoo": "3491.TWO",
-      "sector": "comm",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 2,
-        "outperform": 4,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 6,
-      "strongBuyPct": 33,
-      "via": "atlas",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "yahoo",
-      "seen": "2026-12-03",
-      "perf6m": -11.79,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 36.11,
-      "upside": 6,
-      "pe": 119.9,
-      "eps": 14.97,
-      "div": 0.42,
-      "factors": {
-        "forwardPe": 51.29,
-        "priceToBook": 26.19,
-        "priceToSales": 34.35,
-        "evEbitda": 104.36,
-        "evRevenue": 31.71,
-        "grossMargin": 55.63,
-        "operatingMargin": 27.24,
-        "profitMargin": 28.57,
-        "ebitdaMargin": 30.38,
-        "roe": 24.75,
-        "roa": 9.01,
-        "revenueGrowth": 74.2,
-        "earningsGrowth": 188.5,
-        "earningsQGrowth": 184.7,
-        "debtToEquity": 45.66,
-        "currentRatio": 1.41,
-        "quickRatio": 1.22,
-        "payoutRatio": 45.42,
-        "heldInsiders": 12.62,
-        "heldInstitutions": 21.52,
-        "marketCap": 3457584145,
-        "beta": 1.52,
-        "distTo52High": -18.41,
-        "pos52Band": 75.9,
-        "distTo50dma": 26.53,
-        "distTo200dma": 21.55,
-        "recMean": 1.33,
-        "targetSpread": 78.8
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0101,
-      "sektorHit": 1.0081,
-      "sektorPsiAtAdd": 0.0101,
-      "sektorHitAtAdd": 1.0081
     },
     {
       "ticker": "VBK.DE",
@@ -10261,67 +10324,67 @@
       "sektorHitAtAdd": 0.2232
     },
     {
-      "ticker": "3661.HK",
-      "name": "SG Micro Corp",
-      "yahoo": "3661.HK",
-      "sector": "ai_semi",
+      "ticker": "DAN.MI",
+      "name": "Danieli & C. Officine Meccaniche S.p.A.",
+      "yahoo": "DAN.MI",
+      "sector": "industrial",
       "buyPct": 100,
       "ratingCounts": {
-        "buy": 0,
-        "outperform": 1,
+        "buy": 4,
+        "outperform": 3,
         "hold": 0,
         "underperform": 0,
         "sell": 0
       },
-      "analysts": 1,
-      "strongBuyPct": 0,
+      "analysts": 7,
+      "strongBuyPct": 57,
       "via": "atlas",
-      "source": "yahoo",
+      "source": "stockanalysis+yahoo",
       "verifiedAt": "2026-12-03",
-      "verifiedSource": "yahoo",
+      "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-03",
-      "perf6m": -44.07,
+      "perf6m": -28.61,
       "perf6mAt": "2026-12-03",
-      "perf1mBefore": 2.09,
-      "upside": 85,
-      "pe": 40.2,
-      "eps": 1.66,
-      "div": 0,
+      "perf1mBefore": 1.92,
+      "upside": 33,
+      "pe": 16.7,
+      "eps": 3.21,
+      "div": 0.6,
       "factors": {
-        "forwardPe": null,
-        "priceToBook": 3.59,
-        "priceToSales": 8.49,
-        "evEbitda": 39.78,
-        "evRevenue": 7.35,
-        "grossMargin": 48.76,
-        "operatingMargin": 16.62,
-        "profitMargin": 17.45,
-        "ebitdaMargin": 18.49,
-        "roe": 11.96,
-        "roa": 5.82,
-        "revenueGrowth": 74,
-        "earningsGrowth": 100.7,
-        "earningsQGrowth": 123.8,
-        "debtToEquity": 4.6,
-        "currentRatio": 6.27,
-        "quickRatio": 4.89,
-        "payoutRatio": 0,
-        "heldInsiders": 21.83,
-        "heldInstitutions": 85.33,
-        "marketCap": 5404172606,
-        "beta": 1.35,
-        "distTo52High": -53.16,
-        "pos52Band": 9.3,
-        "distTo50dma": -10.03,
-        "distTo200dma": -23.18,
-        "recMean": null,
-        "targetSpread": 0
+        "forwardPe": 12.82,
+        "priceToBook": 1.34,
+        "priceToSales": 0.97,
+        "evEbitda": null,
+        "evRevenue": null,
+        "grossMargin": 53.47,
+        "operatingMargin": 5.76,
+        "profitMargin": 6.01,
+        "ebitdaMargin": 8.24,
+        "roe": 8.04,
+        "roa": 1.68,
+        "revenueGrowth": -4.8,
+        "earningsGrowth": null,
+        "earningsQGrowth": 4.8,
+        "debtToEquity": 29.4,
+        "currentRatio": 1.43,
+        "quickRatio": 0.72,
+        "payoutRatio": 9.65,
+        "heldInsiders": 68.22,
+        "heldInstitutions": 11.54,
+        "marketCap": 3736699136,
+        "beta": 1.18,
+        "distTo52High": -30.84,
+        "pos52Band": 22.3,
+        "distTo50dma": 4.25,
+        "distTo200dma": -13.68,
+        "recMean": 1.43,
+        "targetSpread": 22.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2842,
-      "sektorHit": 1.4208,
-      "sektorPsiAtAdd": 0.2842,
-      "sektorHitAtAdd": 1.4208
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
+      "sektorPsiAtAdd": 0.0265,
+      "sektorHitAtAdd": 1.3433
     }
   ],
   "psiHistory": [
@@ -11091,6 +11154,11 @@
       "v": 0.0261
     },
     {
+      "t": "DAN.MI",
+      "d": "2026-12-03",
+      "v": 0.0265
+    },
+    {
       "t": "8358",
       "d": "2026-11-28",
       "v": 0.0273
@@ -11355,27 +11423,27 @@
   "news": {
     "items": [
       {
-        "text": "13F-Bericht enthüllt: In diese Wall Street-Aktien hat die Commerzbank im dritten Quartal 2026 investiert",
+        "text": "Bitcoin bricht wegen Quanten-Sicherheits sorgen um 13% ein",
         "stamp": "03.12.26"
       },
       {
-        "text": "Bitcoin stürzt auf 52.000 Dollar - Tief seit August 2024",
+        "text": "Strompreis in Deutschland steigt auf Rekordhoch",
         "stamp": "03.12.26"
       },
       {
-        "text": "NVIDIA-Aktie an der NASDAQ unter Beschuss: Der China-Skandal reicht offenbar viel weiter",
+        "text": "Salesforce-Aktie bricht nach schwachem Ausblick um 10% ein",
         "stamp": "03.12.26"
       },
       {
-        "text": "Strompreis steigt auf Rekordhoch",
+        "text": "Ford ruft 700.000 SUVs wegen Abgasen im Innenraum zurück",
         "stamp": "03.12.26"
       },
       {
-        "text": "Teure Energie treibt Erzeugerpreise in die Höhe",
+        "text": "Kryptowährung: Bitcoin fällt auf Zwei-Jahres-Tief",
         "stamp": "03.12.26"
       },
       {
-        "text": "Heizölpreise legen Verschnaufpause ein",
+        "text": "US-Kongress stimmt über Ausschluss chinesischer Automobiler ab",
         "stamp": "03.12.26"
       }
     ],
@@ -11805,7 +11873,7 @@
       "cons_def": 1197,
       "materials": 1629,
       "health": 6680,
-      "finance": 4461,
+      "finance": 4462,
       "energy": 2065,
       "hardware": 1515,
       "software": 4470,
@@ -11821,17 +11889,17 @@
       "cons_def": 1203,
       "materials": 1644,
       "health": 6694,
-      "finance": 4482,
+      "finance": 4483,
       "energy": 2071,
       "hardware": 1533,
       "software": 4480,
-      "industrial": 2009,
+      "industrial": 2010,
       "utilities": 831,
       "comm": 992,
       "ai_semi": 915,
       "realestate": 417
     },
-    "heavyAt": "2026-12-03T12:25:54.848Z",
+    "heavyAt": "2026-12-03T12:28:22.534Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-03",
@@ -12031,7 +12099,8 @@
       "ANDE": "cons_def",
       "STDN": "materials",
       "KLRA": "health",
-      "CLBK": "finance"
+      "CLBK": "finance",
+      "EG7.IR": "finance"
     },
     "suggested": [
       {
@@ -13318,31 +13387,41 @@
         "name": "Wan Hai Lines Ltd.",
         "yahoo": "2615.TW",
         "at": "2026-11-06T02:36:07.540Z",
-        "src": "atlas"
+        "src": "atlas",
+        "checkedAt": "2026-12-03T12:28:27.888Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Origin Enterprises plc",
         "yahoo": "OIZ.IR",
         "at": "2026-11-05T02:36:24.402Z",
-        "src": "atlas"
+        "src": "atlas",
+        "checkedAt": "2026-12-03T12:28:27.888Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Brookdale Senior Living Inc.",
         "yahoo": "BKD",
         "at": "2026-11-05T02:36:24.402Z",
-        "src": "atlas"
+        "src": "atlas",
+        "checkedAt": "2026-12-03T12:28:27.888Z",
+        "result": "abgelehnt"
       },
       {
         "name": "Danieli & C. Officine Meccaniche S.p.A.",
         "yahoo": "DAN.MI",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "checkedAt": "2026-12-03T12:28:27.888Z",
+        "result": "perle"
       },
       {
         "name": "FBD Holdings plc",
         "yahoo": "EG7.IR",
         "at": "2026-11-18T03:44:31.441Z",
-        "src": "atlas"
+        "src": "atlas",
+        "checkedAt": "2026-12-03T12:28:27.888Z",
+        "result": "abgelehnt"
       }
     ]
   },
