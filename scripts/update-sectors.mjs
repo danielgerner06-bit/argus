@@ -260,10 +260,9 @@ const today = () => new Date().toISOString().slice(0, 10);
   let inflation = prev?.inflation || null;
   {
     const inflYear = new Date().getFullYear();
-    // Abgeschaltet (2026-12-03): die Prognose braucht Geminis Websuche, die im
-    // Gratis-Kontingent nicht frei ist. Der zuletzt gespeicherte Wert bleibt.
-    // Mit einem bezahlten Schlüssel: INFLATION_SEARCH=1 setzen.
-    if (process.env.INFLATION_SEARCH === '1' && GEMINI_KEY && heavyDue && geminiBudgetLeft() && inflationDue(prev, inflYear)) {
+    // Seit 2026-12-03 ohne Websuche: Meldungen aus Google-News-RSS, Gemini
+    // (gratis) liest die Zahl nur aus diesen Titeln. 1 Aufruf je Monat.
+    if (GEMINI_KEY && !geminiDailyDead && heavyDue && geminiBudgetLeft() && (inflationDue(prev, inflYear) || process.env.INFLATION_FORCE === '1')) {
       useGemini();
       try {
         inflation = await fetchInflationForecast(GEMINI_KEY, inflYear);
