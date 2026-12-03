@@ -151,38 +151,52 @@ export async function fetchInflationForecast(key, year) {
       ...months.flatMap(m => [`[${m.month}]`, ...(m.items.length ? m.items.map(x => `  ${day(x.ms)}: ${x.title}`) : ['  (keine Meldung)'])]),
       ``,
     ] : []),
-    `Aufgabe: die beste Zahl fuer die Inflationsrate in Deutschland im Gesamtjahr ${year}`,
-    `(Verbraucherpreisindex VPI, Jahresdurchschnitt, in Prozent), NUR aus diesen Schlagzeilen.`,
-    `1. Steht eine Jahresprognose fuer ${year} von Bundesbank, ifo, IfW, IWF, EU-Kommission,`,
-    `   Sachverstaendigenrat oder Statistischem Bundesamt da, nimm die neueste davon.`,
-    `2. Sonst, wenn fuer die meisten abgelaufenen Monate eine VPI-Rate dasteht: Mittelwert`,
-    `   dieser Monatsraten (fehlende Monate mit der Rate des Nachbarmonats auffuellen).`,
-    `   Nimm je Monat die Rate des Statistischen Bundesamts (VPI), nicht den HVPI.`,
-    `3. Sonst RATE=NONE. Nichts erfinden.`,
+    `Lies NUR aus diesen Schlagzeilen ab (nichts erfinden, nichts rechnen):`,
+    `- PROGNOSE: die neueste Prognose fuer die Inflationsrate in Deutschland im GESAMTJAHR ${year}`,
+    `  (VPI, Jahresdurchschnitt) von Bundesbank, ifo, IfW, IWF, EU-Kommission, Sachverstaendigenrat,`,
+    `  Statistischem Bundesamt o. ae. Nur wenn sie ausdruecklich fuer ${year} gilt, sonst NONE.`,
+    `- MONATE: je Monat ${year} die vom Statistischen Bundesamt gemeldete Inflationsrate`,
+    `  (VPI, gegenueber Vorjahresmonat) fuer Deutschland, sonst NONE fuer diesen Monat.`,
+    `  Nicht Eurozone, nicht ein Bundesland, nicht HVPI, wenn eine VPI-Zahl dasteht.`,
     ``,
-    `Antworte NUR mit einer Zeile in exakt diesem Format, ohne weiteren Text:`,
-    `RATE=<zahl mit punkt als dezimaltrennzeichen>|QUELLEN=<institut1, institut2 oder Monatsmittel>`,
-    `Beispiel: RATE=2.1|QUELLEN=Bundesbank, ifo`,
+    `Antworte NUR mit genau diesen zwei Zeilen, ohne weiteren Text, Punkt als Dezimaltrennzeichen:`,
+    `PROGNOSE=<zahl oder NONE>|QUELLEN=<institut1, institut2>`,
+    `MONATE=${MONTHS.slice(0, Math.max(months.length, 1)).map(m => `${m}:<zahl oder NONE>`).join(';')}`,
   ].join('\n');
 
   const raw = await gen(key, prompt);
-  if (/RATE\s*=\s*NONE/i.test(raw)) {
-    console.log('Inflation: Titel ohne Jahresprognose —\n' + news.slice(0, 25).map(x => `  ${day(x.ms)}: ${x.title}`).join('\n'));
-    throw new Error('keine Prognose in den Meldungen');
+  const ok = v => isFinite(v) && v >= -3 && v <= 15;   // DE seit 1950 nie ausserhalb
+  const num = t => parseFloat(String(t).replace(',', '.'));
+  let rate = null;
+  let sources = '';
+  const pm = /PROGNOSE\s*=\s*([0-9]+(?:[.,][0-9]+)?)/i.exec(raw);
+  if (pm && ok(num(pm[1]))) {
+    rate = num(pm[1]);
+    const qs = /QUELLEN\s*=\s*([^\n]+)/i.exec(raw);
+    sources = qs ? qs[1].trim().slice(0, 120) : '';
+  } else {
+    // Keine Jahresprognose: Mittelwert der gemessenen Monatsraten (Code, nicht KI).
+    const line = (/MONATE\s*=\s*([^\n]+)/i.exec(raw) || [])[1] || '';
+    const vals = [];
+    for (const part of line.split(';')) {
+      const m = /:\s*(-?[0-9]+(?:[.,][0-9]+)?)/.exec(part);
+      if (m && ok(num(m[1]))) vals.push(num(m[1]));
+    }
+    console.log(`Inflation: Monatsraten ${year} laut Meldungen: ${line.trim() || '—'}`);
+    if (months.length && vals.length >= Math.ceil(months.length * 0.6)) {
+      rate = vals.reduce((x, y) => x + y, 0) / vals.length;
+      sources = `Monatsmittel aus ${vals.length} Destatis-Meldungen`;
+    }
   }
-  const m = /RATE\s*=\s*([0-9]+(?:[.,][0-9]+)?)/i.exec(raw);
-  if (!m) throw new Error('keine Rate erkannt: ' + raw.slice(0, 160));
-  const rate = parseFloat(m[1].replace(',', '.'));
-  // Plausibilitaet: Deutschland lag seit 1950 nie ausserhalb dieses Bandes.
-  if (!isFinite(rate) || rate < -3 || rate > 15) {
-    throw new Error('unplausible Rate: ' + rate);
+  if (rate == null) {
+    console.log('Inflation: Titel ohne verwertbare Zahl —\n' + news.slice(0, 40).map(x => `  ${day(x.ms)}: ${x.title}`).join('\n'));
+    throw new Error('keine Prognose in den Meldungen: ' + raw.slice(0, 200));
   }
-  const qs = /QUELLEN\s*=\s*(.+)$/im.exec(raw);
   return {
     year,
     rate: Math.round(rate * 100) / 100,
     month: new Date().toISOString().slice(0, 7),
-    sources: qs ? qs[1].trim().slice(0, 120) : '',
+    sources,
     fetchedAt: new Date().toISOString(),
   };
 }
