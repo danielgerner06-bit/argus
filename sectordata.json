@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02",
-  "updatedAt": "2026-12-03T11:00:49.920Z",
-  "source": "Finnhub · Gemini (Websuche & Analyse)",
+  "updated": "2026-12-03",
+  "updatedAt": "2026-12-03T11:31:58.500Z",
+  "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
       "id": "software",
@@ -318,7 +318,7 @@
       "eps": -0.49,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0068,
+      "sektorPsi": 0.0073,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -352,7 +352,7 @@
         "recMean": null,
         "targetSpread": 23.3
       },
-      "sektorHit": 0.3353,
+      "sektorHit": 0.3576,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -386,7 +386,7 @@
       "eps": 4.55,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0068,
+      "sektorPsi": 0.0073,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -420,7 +420,7 @@
         "recMean": 1.25,
         "targetSpread": 32.8
       },
-      "sektorHit": 0.3353,
+      "sektorHit": 0.3576,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -619,6 +619,71 @@
       "sektorHitAtAdd": 0.2999
     },
     {
+      "ticker": "8358",
+      "name": "Co-Tech Development Corporation",
+      "yahoo": "8358.TWO",
+      "sector": "hardware",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 2,
+        "outperform": 2,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 4,
+      "strongBuyPct": 50,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-11-29",
+      "verifiedSource": "yahoo",
+      "seen": "2026-11-28",
+      "perf6m": -47.06,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -39.62,
+      "pe": 42.4,
+      "eps": 8.12,
+      "div": 0.64,
+      "factors": {
+        "forwardPe": 16.31,
+        "priceToBook": 8.65,
+        "priceToSales": 8.14,
+        "evEbitda": 29.72,
+        "evRevenue": 7.43,
+        "grossMargin": 27.26,
+        "operatingMargin": 24.16,
+        "profitMargin": 19.21,
+        "ebitdaMargin": 25.02,
+        "roe": 23.86,
+        "roa": 15.16,
+        "revenueGrowth": 59.6,
+        "earningsGrowth": 140.8,
+        "earningsQGrowth": 140.1,
+        "debtToEquity": 10.78,
+        "currentRatio": 2.24,
+        "quickRatio": 1.62,
+        "payoutRatio": 24.63,
+        "heldInsiders": 17.94,
+        "heldInstitutions": 20.12,
+        "marketCap": 2430515484,
+        "beta": 2.18,
+        "distTo52High": -54.62,
+        "pos52Band": 24,
+        "distTo50dma": -16.06,
+        "distTo200dma": -17.92,
+        "recMean": null,
+        "targetSpread": 90.1
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0762,
+      "sektorHit": 0.5917,
+      "sektorPsiAtAdd": 0.0273,
+      "sektorHitAtAdd": 0.664,
+      "recheckAt": "2026-11-29",
+      "miss": 0,
+      "upside": 98
+    },
+    {
       "ticker": "CSH.DE",
       "name": "Cenit AG",
       "yahoo": "CSH.DE",
@@ -711,7 +776,7 @@
       "eps": 0.46,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0068,
+      "sektorPsi": 0.0073,
       "sektorPsiAtAdd": 0.0019,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -745,7 +810,7 @@
         "recMean": 1,
         "targetSpread": 10.1
       },
-      "sektorHit": 0.3353,
+      "sektorHit": 0.3576,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -969,7 +1034,7 @@
       "pe": null,
       "div": 0.2,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0061,
+      "sektorPsi": 0.0071,
       "sektorPsiAtAdd": 0.0039,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -1003,7 +1068,7 @@
         "recMean": 1.4,
         "targetSpread": 62.4
       },
-      "sektorHit": 0.6073,
+      "sektorHit": 0.7078,
       "sektorHitAtAdd": 0.2522
     },
     {
@@ -1461,71 +1526,6 @@
       "sektorHitAtAdd": 0.2777
     },
     {
-      "ticker": "DR0G",
-      "name": "Deutsche Rohstoff AG",
-      "yahoo": "DR0.DE",
-      "sector": "materials",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 0,
-        "outperform": 2,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 2,
-      "strongBuyPct": 0,
-      "via": "gemini",
-      "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-02",
-      "verifiedSource": "stockanalysis+yahoo",
-      "seen": "2026-08-25",
-      "perf6m": -38.87,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 12.41,
-      "upside": 77,
-      "pe": 2.2,
-      "eps": 31.17,
-      "div": 3.32,
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0137,
-      "sektorPsiAtAdd": 0.0017,
-      "recheckAt": "2026-12-02",
-      "miss": 0,
-      "factors": {
-        "forwardPe": 3.75,
-        "priceToBook": 0.8,
-        "priceToSales": 1.23,
-        "evEbitda": 2.35,
-        "evRevenue": 1.78,
-        "grossMargin": 81.35,
-        "operatingMargin": 35.9,
-        "profitMargin": 77.62,
-        "ebitdaMargin": 75.48,
-        "roe": 68.26,
-        "roa": 8.15,
-        "revenueGrowth": 133.5,
-        "earningsGrowth": 917.8,
-        "earningsQGrowth": 909.9,
-        "debtToEquity": 63.75,
-        "currentRatio": 3.41,
-        "quickRatio": 3.24,
-        "payoutRatio": 7.29,
-        "heldInsiders": 10,
-        "heldInstitutions": 6.79,
-        "marketCap": 327354624,
-        "beta": 0.11,
-        "distTo52High": -41.34,
-        "pos52Band": 34.4,
-        "distTo50dma": -12.56,
-        "distTo200dma": -20.15,
-        "recMean": 2,
-        "targetSpread": 4.1
-      },
-      "sektorHit": 0.5505,
-      "sektorHitAtAdd": 0.0766
-    },
-    {
       "ticker": "6656",
       "name": "Sigenergy Technology Co., Ltd",
       "yahoo": "6656.HK",
@@ -1648,75 +1648,11 @@
         "targetSpread": 14.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0061,
+      "sektorPsi": 0.0071,
       "sektorPsiAtAdd": 0.0434,
-      "sektorHit": 0.6073,
+      "sektorHit": 0.7078,
       "sektorHitAtAdd": 0.2174,
       "recheckAt": "2026-12-03",
-      "miss": 0
-    },
-    {
-      "ticker": "071050",
-      "name": "Korea Investment Holdings Co., Ltd.",
-      "yahoo": "071050.KS",
-      "sector": "finance",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 5,
-        "outperform": 7,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 12,
-      "strongBuyPct": 42,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-11-29",
-      "verifiedSource": "yahoo",
-      "seen": "2026-11-28",
-      "perf6m": -35.05,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": -12.66,
-      "upside": 63,
-      "pe": null,
-      "div": 5.49,
-      "factors": {
-        "forwardPe": 4.34,
-        "priceToBook": null,
-        "priceToSales": 1.61,
-        "evEbitda": null,
-        "evRevenue": -1.34,
-        "grossMargin": 0,
-        "operatingMargin": 65.77,
-        "profitMargin": 43.33,
-        "ebitdaMargin": 0,
-        "roe": 20.09,
-        "roa": 1.85,
-        "revenueGrowth": -50.6,
-        "earningsGrowth": null,
-        "earningsQGrowth": -58.1,
-        "debtToEquity": null,
-        "currentRatio": null,
-        "quickRatio": null,
-        "payoutRatio": 19.97,
-        "heldInsiders": 21.3,
-        "heldInstitutions": 42.85,
-        "marketCap": 6572856117,
-        "beta": 1.4,
-        "distTo52High": -46.32,
-        "pos52Band": 25.4,
-        "distTo50dma": 7.23,
-        "distTo200dma": -22.24,
-        "recMean": null,
-        "targetSpread": 57.8
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
-      "sektorPsiAtAdd": 0.0038,
-      "sektorHitAtAdd": 0.3154,
-      "recheckAt": "2026-11-29",
       "miss": 0
     },
     {
@@ -1970,8 +1906,8 @@
         "targetSpread": 34.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0061,
-      "sektorHit": 0.6073,
+      "sektorPsi": 0.0071,
+      "sektorHit": 0.7078,
       "sektorPsiAtAdd": 0.0043,
       "sektorHitAtAdd": 0.369,
       "recheckAt": "2026-12-02",
@@ -2035,11 +1971,11 @@
         "targetSpread": 40.8
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
+      "sektorPsi": 0.0045,
       "sektorPsiAtAdd": 0.0016,
       "recheckAt": "2026-12-02",
       "miss": 0,
-      "sektorHit": 0.1944,
+      "sektorHit": 0.2093,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -2169,6 +2105,71 @@
       "sektorHitAtAdd": 0.5534,
       "recheckAt": "2026-12-02",
       "miss": 0
+    },
+    {
+      "ticker": "DR0G",
+      "name": "Deutsche Rohstoff AG",
+      "yahoo": "DR0.DE",
+      "sector": "materials",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 2,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 2,
+      "strongBuyPct": 0,
+      "via": "gemini",
+      "source": "stockanalysis+yahoo",
+      "verifiedAt": "2026-12-02",
+      "verifiedSource": "stockanalysis+yahoo",
+      "seen": "2026-08-25",
+      "perf6m": -38.87,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 12.41,
+      "upside": 77,
+      "pe": 2.2,
+      "eps": 31.17,
+      "div": 3.32,
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0137,
+      "sektorPsiAtAdd": 0.0017,
+      "recheckAt": "2026-12-02",
+      "miss": 0,
+      "factors": {
+        "forwardPe": 3.75,
+        "priceToBook": 0.8,
+        "priceToSales": 1.23,
+        "evEbitda": 2.35,
+        "evRevenue": 1.78,
+        "grossMargin": 81.35,
+        "operatingMargin": 35.9,
+        "profitMargin": 77.62,
+        "ebitdaMargin": 75.48,
+        "roe": 68.26,
+        "roa": 8.15,
+        "revenueGrowth": 133.5,
+        "earningsGrowth": 917.8,
+        "earningsQGrowth": 909.9,
+        "debtToEquity": 63.75,
+        "currentRatio": 3.41,
+        "quickRatio": 3.24,
+        "payoutRatio": 7.29,
+        "heldInsiders": 10,
+        "heldInstitutions": 6.79,
+        "marketCap": 327354624,
+        "beta": 0.11,
+        "distTo52High": -41.34,
+        "pos52Band": 34.4,
+        "distTo50dma": -12.56,
+        "distTo200dma": -20.15,
+        "recMean": 2,
+        "targetSpread": 4.1
+      },
+      "sektorHit": 0.5505,
+      "sektorHitAtAdd": 0.0766
     },
     {
       "ticker": "002380.KS",
@@ -2427,6 +2428,70 @@
       "recheckAt": "2026-11-29",
       "miss": 0,
       "upside": 64
+    },
+    {
+      "ticker": "071050",
+      "name": "Korea Investment Holdings Co., Ltd.",
+      "yahoo": "071050.KS",
+      "sector": "finance",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 5,
+        "outperform": 7,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 12,
+      "strongBuyPct": 42,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-11-29",
+      "verifiedSource": "yahoo",
+      "seen": "2026-11-28",
+      "perf6m": -35.05,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -12.66,
+      "upside": 63,
+      "pe": null,
+      "div": 5.49,
+      "factors": {
+        "forwardPe": 4.34,
+        "priceToBook": null,
+        "priceToSales": 1.61,
+        "evEbitda": null,
+        "evRevenue": -1.34,
+        "grossMargin": 0,
+        "operatingMargin": 65.77,
+        "profitMargin": 43.33,
+        "ebitdaMargin": 0,
+        "roe": 20.09,
+        "roa": 1.85,
+        "revenueGrowth": -50.6,
+        "earningsGrowth": null,
+        "earningsQGrowth": -58.1,
+        "debtToEquity": null,
+        "currentRatio": null,
+        "quickRatio": null,
+        "payoutRatio": 19.97,
+        "heldInsiders": 21.3,
+        "heldInstitutions": 42.85,
+        "marketCap": 6572856117,
+        "beta": 1.4,
+        "distTo52High": -46.32,
+        "pos52Band": 25.4,
+        "distTo50dma": 7.23,
+        "distTo200dma": -22.24,
+        "recMean": null,
+        "targetSpread": 57.8
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
+      "sektorPsiAtAdd": 0.0038,
+      "sektorHitAtAdd": 0.3154,
+      "recheckAt": "2026-11-29",
+      "miss": 0
     },
     {
       "ticker": "5301",
@@ -3207,68 +3272,68 @@
       "miss": 0
     },
     {
-      "ticker": "RMS",
-      "name": "Ramelius Resources Limited",
-      "yahoo": "RMS.AX",
-      "sector": "materials",
+      "ticker": "600276",
+      "name": "Jiangsu Hengrui Pharmaceuticals Co.,Ltd",
+      "yahoo": "600276.SS",
+      "sector": "health",
       "buyPct": 100,
       "ratingCounts": {
-        "buy": 1,
-        "outperform": 9,
+        "buy": 4,
+        "outperform": 15,
         "hold": 0,
         "underperform": 0,
         "sell": 0
       },
-      "analysts": 10,
-      "strongBuyPct": 10,
+      "analysts": 19,
+      "strongBuyPct": 20,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-11-30",
       "verifiedSource": "yahoo",
-      "seen": "2026-11-23",
-      "perf6m": 15.24,
+      "seen": "2026-11-08",
+      "perf6m": 2.08,
       "perf6mAt": "2026-12-03",
-      "perf1mBefore": -5.36,
-      "upside": 40,
-      "pe": 52.9,
-      "eps": 0.07,
-      "div": 1.66,
+      "perf1mBefore": 7.39,
+      "upside": 49,
+      "pe": 36.5,
+      "eps": 1.31,
+      "div": 0.42,
       "factors": {
-        "forwardPe": 11.26,
-        "priceToBook": 1.78,
-        "priceToSales": 6.74,
-        "evEbitda": 8.53,
-        "evRevenue": 6.09,
-        "grossMargin": 47.31,
-        "operatingMargin": 41.16,
-        "profitMargin": 11.51,
-        "ebitdaMargin": 71.4,
-        "roe": 4.3,
-        "roa": 7.52,
-        "revenueGrowth": null,
-        "earningsGrowth": null,
-        "earningsQGrowth": null,
-        "debtToEquity": 2.02,
-        "currentRatio": 2.14,
-        "quickRatio": 1.76,
-        "payoutRatio": 118.79,
-        "heldInsiders": 2.93,
-        "heldInstitutions": 55.53,
-        "marketCap": 4261746104,
-        "beta": 1.24,
-        "distTo52High": -28.29,
-        "pos52Band": 40.7,
-        "distTo50dma": 2.57,
-        "distTo200dma": 3.66,
-        "recMean": 1.1,
-        "targetSpread": 47.2
+        "forwardPe": 31.46,
+        "priceToBook": 4.72,
+        "priceToSales": 9.66,
+        "evEbitda": 27.82,
+        "evRevenue": 8.36,
+        "grossMargin": 86.36,
+        "operatingMargin": 27.44,
+        "profitMargin": 27.04,
+        "ebitdaMargin": 30.06,
+        "roe": 13.94,
+        "roa": 7.77,
+        "revenueGrowth": 13,
+        "earningsGrowth": 13.3,
+        "earningsQGrowth": 21.8,
+        "debtToEquity": 0.1,
+        "currentRatio": 7.91,
+        "quickRatio": 7.25,
+        "payoutRatio": 14.93,
+        "heldInsiders": 46.39,
+        "heldInstitutions": 11.18,
+        "marketCap": 43981181370,
+        "beta": 0.04,
+        "distTo52High": -27.37,
+        "pos52Band": 24.7,
+        "distTo50dma": 0.89,
+        "distTo200dma": -6.21,
+        "recMean": 1.21,
+        "targetSpread": 85.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0137,
-      "sektorHit": 0.5505,
-      "sektorPsiAtAdd": 0.0081,
-      "sektorHitAtAdd": 0.5013,
-      "recheckAt": "2026-12-02",
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
+      "sektorPsiAtAdd": 0.002,
+      "sektorHitAtAdd": 0.1905,
+      "recheckAt": "2026-11-30",
       "miss": 0
     },
     {
@@ -3328,75 +3393,10 @@
         "targetSpread": 23.3
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3378,
-      "recheckAt": "2026-11-30",
-      "miss": 0
-    },
-    {
-      "ticker": "600276",
-      "name": "Jiangsu Hengrui Pharmaceuticals Co.,Ltd",
-      "yahoo": "600276.SS",
-      "sector": "health",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 4,
-        "outperform": 15,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 19,
-      "strongBuyPct": 20,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-11-30",
-      "verifiedSource": "yahoo",
-      "seen": "2026-11-08",
-      "perf6m": 2.08,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 7.39,
-      "upside": 49,
-      "pe": 36.5,
-      "eps": 1.31,
-      "div": 0.42,
-      "factors": {
-        "forwardPe": 31.46,
-        "priceToBook": 4.72,
-        "priceToSales": 9.66,
-        "evEbitda": 27.82,
-        "evRevenue": 8.36,
-        "grossMargin": 86.36,
-        "operatingMargin": 27.44,
-        "profitMargin": 27.04,
-        "ebitdaMargin": 30.06,
-        "roe": 13.94,
-        "roa": 7.77,
-        "revenueGrowth": 13,
-        "earningsGrowth": 13.3,
-        "earningsQGrowth": 21.8,
-        "debtToEquity": 0.1,
-        "currentRatio": 7.91,
-        "quickRatio": 7.25,
-        "payoutRatio": 14.93,
-        "heldInsiders": 46.39,
-        "heldInstitutions": 11.18,
-        "marketCap": 43981181370,
-        "beta": 0.04,
-        "distTo52High": -27.37,
-        "pos52Band": 24.7,
-        "distTo50dma": 0.89,
-        "distTo200dma": -6.21,
-        "recMean": 1.21,
-        "targetSpread": 85.8
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
-      "sektorPsiAtAdd": 0.002,
-      "sektorHitAtAdd": 0.1905,
       "recheckAt": "2026-11-30",
       "miss": 0
     },
@@ -3587,8 +3587,8 @@
         "targetSpread": 7.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0027,
       "sektorHitAtAdd": 0.1961,
       "recheckAt": "2026-12-02",
@@ -3660,6 +3660,71 @@
       "miss": 0
     },
     {
+      "ticker": "RMS",
+      "name": "Ramelius Resources Limited",
+      "yahoo": "RMS.AX",
+      "sector": "materials",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 1,
+        "outperform": 9,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 10,
+      "strongBuyPct": 10,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-02",
+      "verifiedSource": "yahoo",
+      "seen": "2026-11-23",
+      "perf6m": 15.24,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -5.36,
+      "upside": 40,
+      "pe": 52.9,
+      "eps": 0.07,
+      "div": 1.66,
+      "factors": {
+        "forwardPe": 11.26,
+        "priceToBook": 1.78,
+        "priceToSales": 6.74,
+        "evEbitda": 8.53,
+        "evRevenue": 6.09,
+        "grossMargin": 47.31,
+        "operatingMargin": 41.16,
+        "profitMargin": 11.51,
+        "ebitdaMargin": 71.4,
+        "roe": 4.3,
+        "roa": 7.52,
+        "revenueGrowth": null,
+        "earningsGrowth": null,
+        "earningsQGrowth": null,
+        "debtToEquity": 2.02,
+        "currentRatio": 2.14,
+        "quickRatio": 1.76,
+        "payoutRatio": 118.79,
+        "heldInsiders": 2.93,
+        "heldInstitutions": 55.53,
+        "marketCap": 4261746104,
+        "beta": 1.24,
+        "distTo52High": -28.29,
+        "pos52Band": 40.7,
+        "distTo50dma": 2.57,
+        "distTo200dma": 3.66,
+        "recMean": 1.1,
+        "targetSpread": 47.2
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0137,
+      "sektorHit": 0.5505,
+      "sektorPsiAtAdd": 0.0081,
+      "sektorHitAtAdd": 0.5013,
+      "recheckAt": "2026-12-02",
+      "miss": 0
+    },
+    {
       "ticker": "EUZ",
       "name": "Eckert & Ziegler Strahlen- und Medizintechnik AG",
       "yahoo": "EUZ.DE",
@@ -3717,8 +3782,8 @@
         "targetSpread": 16.9
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.0013,
       "sektorHitAtAdd": 0.118,
       "recheckAt": "2026-11-27",
@@ -3790,69 +3855,69 @@
       "sektorHitAtAdd": 0.4085
     },
     {
-      "ticker": "FFARM.AS",
-      "name": "ForFarmers N.V.",
-      "yahoo": "FFARM.AS",
-      "sector": "cons_def",
+      "ticker": "3854",
+      "name": "I'LL Inc.",
+      "yahoo": "3854.T",
+      "sector": "software",
       "buyPct": 100,
       "ratingCounts": {
         "buy": 0,
-        "outperform": 2,
+        "outperform": 1,
         "hold": 0,
         "underperform": 0,
         "sell": 0
       },
-      "analysts": 2,
+      "analysts": 1,
       "strongBuyPct": 0,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "verifiedSource": "yahoo",
-      "seen": "2026-11-03",
-      "perf6m": -4.47,
+      "seen": "2026-08-05",
+      "perf6m": -13.28,
       "perf6mAt": "2026-12-03",
-      "perf1mBefore": -2.93,
-      "upside": 30,
-      "pe": 10.5,
-      "eps": 0.59,
-      "div": 4.86,
+      "perf1mBefore": -5.51,
+      "upside": 38,
+      "pe": 13,
+      "eps": 166.94,
+      "div": 3.24,
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0062,
+      "sektorPsiAtAdd": 0.0052,
+      "recheckAt": "2026-12-03",
+      "miss": 0,
       "factors": {
-        "forwardPe": 10,
-        "priceToBook": 1.52,
-        "priceToSales": 0.17,
-        "evEbitda": 4.88,
-        "evRevenue": 0.23,
-        "grossMargin": 19.2,
-        "operatingMargin": 3.08,
-        "profitMargin": 1.66,
-        "ebitdaMargin": 4.63,
-        "roe": 14.27,
-        "roa": 5.63,
-        "revenueGrowth": 0.3,
-        "earningsGrowth": 11.1,
-        "earningsQGrowth": 11.4,
-        "debtToEquity": 40.02,
-        "currentRatio": 1.05,
-        "quickRatio": 0.74,
-        "payoutRatio": 50.85,
-        "heldInsiders": 76.56,
-        "heldInstitutions": 5.26,
-        "marketCap": 544380864,
-        "beta": 1.02,
-        "distTo52High": -10.84,
-        "pos52Band": 71.8,
-        "distTo50dma": 8.55,
-        "distTo200dma": 2.1,
-        "recMean": 1,
+        "forwardPe": 27.66,
+        "priceToBook": 3.91,
+        "priceToSales": 2.6,
+        "evEbitda": 7.59,
+        "evRevenue": 2.2,
+        "grossMargin": 57.4,
+        "operatingMargin": 26.65,
+        "profitMargin": 19.99,
+        "ebitdaMargin": 29.03,
+        "roe": 33.2,
+        "roa": 20.63,
+        "revenueGrowth": 2.9,
+        "earningsGrowth": 9.7,
+        "earningsQGrowth": 9.9,
+        "debtToEquity": null,
+        "currentRatio": 4.41,
+        "quickRatio": 3.29,
+        "payoutRatio": 40.14,
+        "heldInsiders": 56.49,
+        "heldInstitutions": 5.99,
+        "marketCap": 311440773,
+        "beta": 0.15,
+        "distTo52High": -18.21,
+        "pos52Band": 24.3,
+        "distTo50dma": -1.59,
+        "distTo200dma": -6.44,
+        "recMean": null,
         "targetSpread": 0
       },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
-      "sektorHit": 0.4163,
-      "sektorPsiAtAdd": 0.0045,
-      "sektorHitAtAdd": 0.4448,
-      "recheckAt": "2026-12-02",
-      "miss": 0
+      "sektorHit": 0.1787,
+      "sektorHitAtAdd": 0.2777
     },
     {
       "ticker": "CENER",
@@ -3983,136 +4048,6 @@
       },
       "sektorHit": 0.3535,
       "sektorHitAtAdd": 0.2174
-    },
-    {
-      "ticker": "JST.DE",
-      "name": "Jost Werke AG",
-      "yahoo": "JST.DE",
-      "sector": "industrial",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 5,
-        "outperform": 0,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 5,
-      "strongBuyPct": 100,
-      "via": "gemini",
-      "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "stockanalysis+yahoo",
-      "seen": "2026-06-16",
-      "perf6m": 2.54,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 0.54,
-      "upside": 35,
-      "pe": 31,
-      "eps": 1.85,
-      "div": 2.62,
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0178,
-      "sektorPsiAtAdd": 0.025,
-      "recheckAt": "2026-12-03",
-      "miss": 0,
-      "factors": {
-        "forwardPe": 8.57,
-        "priceToBook": 2.12,
-        "priceToSales": 0.56,
-        "evEbitda": 6.12,
-        "evRevenue": 0.84,
-        "grossMargin": 29,
-        "operatingMargin": 9.67,
-        "profitMargin": 0.52,
-        "ebitdaMargin": 13.68,
-        "roe": 7.95,
-        "roa": 6.2,
-        "revenueGrowth": 11.3,
-        "earningsGrowth": null,
-        "earningsQGrowth": null,
-        "debtToEquity": 134.48,
-        "currentRatio": 1.56,
-        "quickRatio": 0.82,
-        "payoutRatio": 81.97,
-        "heldInsiders": 0,
-        "heldInstitutions": 74.58,
-        "marketCap": 940786048,
-        "beta": 1.18,
-        "distTo52High": -15.34,
-        "pos52Band": 46.5,
-        "distTo50dma": -3.14,
-        "distTo200dma": 0.58,
-        "recMean": null,
-        "targetSpread": 22
-      },
-      "sektorHit": 0.9005,
-      "sektorHitAtAdd": 0.6301
-    },
-    {
-      "ticker": "3854",
-      "name": "I'LL Inc.",
-      "yahoo": "3854.T",
-      "sector": "software",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 0,
-        "outperform": 1,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 1,
-      "strongBuyPct": 0,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "yahoo",
-      "seen": "2026-08-05",
-      "perf6m": -13.28,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": -5.51,
-      "upside": 38,
-      "pe": 13,
-      "eps": 166.94,
-      "div": 3.24,
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0062,
-      "sektorPsiAtAdd": 0.0052,
-      "recheckAt": "2026-12-03",
-      "miss": 0,
-      "factors": {
-        "forwardPe": 27.66,
-        "priceToBook": 3.91,
-        "priceToSales": 2.6,
-        "evEbitda": 7.59,
-        "evRevenue": 2.2,
-        "grossMargin": 57.4,
-        "operatingMargin": 26.65,
-        "profitMargin": 19.99,
-        "ebitdaMargin": 29.03,
-        "roe": 33.2,
-        "roa": 20.63,
-        "revenueGrowth": 2.9,
-        "earningsGrowth": 9.7,
-        "earningsQGrowth": 9.9,
-        "debtToEquity": null,
-        "currentRatio": 4.41,
-        "quickRatio": 3.29,
-        "payoutRatio": 40.14,
-        "heldInsiders": 56.49,
-        "heldInstitutions": 5.99,
-        "marketCap": 311440773,
-        "beta": 0.15,
-        "distTo52High": -18.21,
-        "pos52Band": 24.3,
-        "distTo50dma": -1.59,
-        "distTo200dma": -6.44,
-        "recMean": null,
-        "targetSpread": 0
-      },
-      "sektorHit": 0.1787,
-      "sektorHitAtAdd": 0.2777
     },
     {
       "ticker": "034730",
@@ -4336,7 +4271,7 @@
       "eps": 1.93,
       "div": 6.63,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0068,
+      "sektorPsi": 0.0073,
       "sektorPsiAtAdd": 0.0047,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -4370,7 +4305,7 @@
         "recMean": null,
         "targetSpread": 5.8
       },
-      "sektorHit": 0.3353,
+      "sektorHit": 0.3576,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -4437,6 +4372,71 @@
       "sektorHitAtAdd": 0.8979,
       "recheckAt": "2026-11-29",
       "miss": 0
+    },
+    {
+      "ticker": "JST.DE",
+      "name": "Jost Werke AG",
+      "yahoo": "JST.DE",
+      "sector": "industrial",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 5,
+        "outperform": 0,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 5,
+      "strongBuyPct": 100,
+      "via": "gemini",
+      "source": "stockanalysis+yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "stockanalysis+yahoo",
+      "seen": "2026-06-16",
+      "perf6m": 2.54,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 0.54,
+      "upside": 35,
+      "pe": 31,
+      "eps": 1.85,
+      "div": 2.62,
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0178,
+      "sektorPsiAtAdd": 0.025,
+      "recheckAt": "2026-12-03",
+      "miss": 0,
+      "factors": {
+        "forwardPe": 8.57,
+        "priceToBook": 2.12,
+        "priceToSales": 0.56,
+        "evEbitda": 6.12,
+        "evRevenue": 0.84,
+        "grossMargin": 29,
+        "operatingMargin": 9.67,
+        "profitMargin": 0.52,
+        "ebitdaMargin": 13.68,
+        "roe": 7.95,
+        "roa": 6.2,
+        "revenueGrowth": 11.3,
+        "earningsGrowth": null,
+        "earningsQGrowth": null,
+        "debtToEquity": 134.48,
+        "currentRatio": 1.56,
+        "quickRatio": 0.82,
+        "payoutRatio": 81.97,
+        "heldInsiders": 0,
+        "heldInstitutions": 74.58,
+        "marketCap": 940786048,
+        "beta": 1.18,
+        "distTo52High": -15.34,
+        "pos52Band": 46.5,
+        "distTo50dma": -3.14,
+        "distTo200dma": 0.58,
+        "recMean": null,
+        "targetSpread": 22
+      },
+      "sektorHit": 0.9005,
+      "sektorHitAtAdd": 0.6301
     },
     {
       "ticker": "8464",
@@ -4885,11 +4885,206 @@
         "targetSpread": 1.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0039,
       "sektorHitAtAdd": 0.1644,
       "recheckAt": "2026-11-28",
+      "miss": 0
+    },
+    {
+      "ticker": "FFARM.AS",
+      "name": "ForFarmers N.V.",
+      "yahoo": "FFARM.AS",
+      "sector": "cons_def",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 2,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 2,
+      "strongBuyPct": 0,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-02",
+      "verifiedSource": "yahoo",
+      "seen": "2026-11-03",
+      "perf6m": -4.47,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -2.93,
+      "upside": 30,
+      "pe": 10.5,
+      "eps": 0.59,
+      "div": 4.86,
+      "factors": {
+        "forwardPe": 10,
+        "priceToBook": 1.52,
+        "priceToSales": 0.17,
+        "evEbitda": 4.88,
+        "evRevenue": 0.23,
+        "grossMargin": 19.2,
+        "operatingMargin": 3.08,
+        "profitMargin": 1.66,
+        "ebitdaMargin": 4.63,
+        "roe": 14.27,
+        "roa": 5.63,
+        "revenueGrowth": 0.3,
+        "earningsGrowth": 11.1,
+        "earningsQGrowth": 11.4,
+        "debtToEquity": 40.02,
+        "currentRatio": 1.05,
+        "quickRatio": 0.74,
+        "payoutRatio": 50.85,
+        "heldInsiders": 76.56,
+        "heldInstitutions": 5.26,
+        "marketCap": 544380864,
+        "beta": 1.02,
+        "distTo52High": -10.84,
+        "pos52Band": 71.8,
+        "distTo50dma": 8.55,
+        "distTo200dma": 2.1,
+        "recMean": 1,
+        "targetSpread": 0
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.007,
+      "sektorHit": 0.4163,
+      "sektorPsiAtAdd": 0.0045,
+      "sektorHitAtAdd": 0.4448,
+      "recheckAt": "2026-12-02",
+      "miss": 0
+    },
+    {
+      "ticker": "300760.SZ",
+      "name": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",
+      "yahoo": null,
+      "sector": "health",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 4,
+        "outperform": 15,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 19,
+      "strongBuyPct": 17,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-06-21",
+      "perf6m": 23.75,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -7.78,
+      "upside": 28,
+      "pe": 27.9,
+      "eps": 6.37,
+      "div": 2.36,
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0045,
+      "sektorPsiAtAdd": 0.0009,
+      "recheckAt": "2026-12-03",
+      "miss": 0,
+      "factors": {
+        "forwardPe": 22.66,
+        "priceToBook": 5.22,
+        "priceToSales": 6.23,
+        "evEbitda": 17.47,
+        "evRevenue": 5.82,
+        "grossMargin": 58.72,
+        "operatingMargin": 28.34,
+        "profitMargin": 22.43,
+        "ebitdaMargin": 33.3,
+        "roe": 18.16,
+        "roa": 10.09,
+        "revenueGrowth": 2.9,
+        "earningsGrowth": -4.6,
+        "earningsQGrowth": -4.6,
+        "debtToEquity": 0.65,
+        "currentRatio": 2.38,
+        "quickRatio": 1.84,
+        "payoutRatio": 66.3,
+        "heldInsiders": 56.17,
+        "heldInstitutions": 11.57,
+        "marketCap": 29822162482,
+        "beta": 0.16,
+        "distTo52High": -17.07,
+        "pos52Band": 56.2,
+        "distTo50dma": 2.42,
+        "distTo200dma": 9.56,
+        "recMean": null,
+        "targetSpread": 40.9
+      },
+      "sektorHit": 0.2093,
+      "sektorHitAtAdd": 0.0744
+    },
+    {
+      "ticker": "PAFO",
+      "name": "Patanjali Foods Ltd.",
+      "yahoo": "PATANJALI.NS",
+      "sector": "cons_def",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 1,
+        "outperform": 3,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 4,
+      "strongBuyPct": 25,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-11-30",
+      "verifiedSource": "yahoo",
+      "seen": "2026-10-04",
+      "perf6m": -9.45,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 4.84,
+      "upside": 27,
+      "pe": 22.7,
+      "eps": 17.41,
+      "div": 1.02,
+      "factors": {
+        "forwardPe": 22.56,
+        "priceToBook": 3.2,
+        "priceToSales": 0.97,
+        "evEbitda": 24.5,
+        "evRevenue": 1.03,
+        "grossMargin": 12.42,
+        "operatingMargin": 3.68,
+        "profitMargin": 4.23,
+        "ebitdaMargin": 4.19,
+        "roe": 14.66,
+        "roa": 5.42,
+        "revenueGrowth": 15.6,
+        "earningsGrowth": -18.7,
+        "earningsQGrowth": -18.8,
+        "debtToEquity": 22.17,
+        "currentRatio": 2.04,
+        "quickRatio": 0.64,
+        "payoutRatio": 33.72,
+        "heldInsiders": 69.5,
+        "heldInstitutions": 16.6,
+        "marketCap": 4272474354,
+        "beta": -0.18,
+        "distTo52High": -32.12,
+        "pos52Band": 26.4,
+        "distTo50dma": 2.89,
+        "distTo200dma": -3.79,
+        "recMean": null,
+        "targetSpread": 19.9
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.007,
+      "sektorHit": 0.4163,
+      "sektorPsiAtAdd": 0.0325,
+      "sektorHitAtAdd": 0.293,
+      "recheckAt": "2026-11-30",
       "miss": 0
     },
     {
@@ -4985,7 +5180,7 @@
       "eps": 243.04,
       "div": 2.11,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0068,
+      "sektorPsi": 0.0073,
       "sektorPsiAtAdd": 0.0037,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -5019,73 +5214,8 @@
         "recMean": 1.33,
         "targetSpread": 5.8
       },
-      "sektorHit": 0.3353,
+      "sektorHit": 0.3576,
       "sektorHitAtAdd": 0.138
-    },
-    {
-      "ticker": "PAFO",
-      "name": "Patanjali Foods Ltd.",
-      "yahoo": "PATANJALI.NS",
-      "sector": "cons_def",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 1,
-        "outperform": 3,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 4,
-      "strongBuyPct": 25,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-11-30",
-      "verifiedSource": "yahoo",
-      "seen": "2026-10-04",
-      "perf6m": -9.45,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 4.84,
-      "upside": 27,
-      "pe": 22.7,
-      "eps": 17.41,
-      "div": 1.02,
-      "factors": {
-        "forwardPe": 22.56,
-        "priceToBook": 3.2,
-        "priceToSales": 0.97,
-        "evEbitda": 24.5,
-        "evRevenue": 1.03,
-        "grossMargin": 12.42,
-        "operatingMargin": 3.68,
-        "profitMargin": 4.23,
-        "ebitdaMargin": 4.19,
-        "roe": 14.66,
-        "roa": 5.42,
-        "revenueGrowth": 15.6,
-        "earningsGrowth": -18.7,
-        "earningsQGrowth": -18.8,
-        "debtToEquity": 22.17,
-        "currentRatio": 2.04,
-        "quickRatio": 0.64,
-        "payoutRatio": 33.72,
-        "heldInsiders": 69.5,
-        "heldInstitutions": 16.6,
-        "marketCap": 4272474354,
-        "beta": -0.18,
-        "distTo52High": -32.12,
-        "pos52Band": 26.4,
-        "distTo50dma": 2.89,
-        "distTo200dma": -3.79,
-        "recMean": null,
-        "targetSpread": 19.9
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
-      "sektorHit": 0.4163,
-      "sektorPsiAtAdd": 0.0325,
-      "sektorHitAtAdd": 0.293,
-      "recheckAt": "2026-11-30",
-      "miss": 0
     },
     {
       "ticker": "ENENTO",
@@ -5145,77 +5275,12 @@
         "targetSpread": 20.2
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0034,
       "sektorHitAtAdd": 0.2758,
       "recheckAt": "2026-11-29",
       "miss": 0
-    },
-    {
-      "ticker": "300760.SZ",
-      "name": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",
-      "yahoo": null,
-      "sector": "health",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 4,
-        "outperform": 15,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 19,
-      "strongBuyPct": 17,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "yahoo",
-      "seen": "2026-06-21",
-      "perf6m": 23.75,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": -7.78,
-      "upside": 28,
-      "pe": 27.9,
-      "eps": 6.37,
-      "div": 2.36,
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0042,
-      "sektorPsiAtAdd": 0.0009,
-      "recheckAt": "2026-12-03",
-      "miss": 0,
-      "factors": {
-        "forwardPe": 22.66,
-        "priceToBook": 5.22,
-        "priceToSales": 6.23,
-        "evEbitda": 17.47,
-        "evRevenue": 5.82,
-        "grossMargin": 58.72,
-        "operatingMargin": 28.34,
-        "profitMargin": 22.43,
-        "ebitdaMargin": 33.3,
-        "roe": 18.16,
-        "roa": 10.09,
-        "revenueGrowth": 2.9,
-        "earningsGrowth": -4.6,
-        "earningsQGrowth": -4.6,
-        "debtToEquity": 0.65,
-        "currentRatio": 2.38,
-        "quickRatio": 1.84,
-        "payoutRatio": 66.3,
-        "heldInsiders": 56.17,
-        "heldInstitutions": 11.57,
-        "marketCap": 29822162482,
-        "beta": 0.16,
-        "distTo52High": -17.07,
-        "pos52Band": 56.2,
-        "distTo50dma": 2.42,
-        "distTo200dma": 9.56,
-        "recMean": null,
-        "targetSpread": 40.9
-      },
-      "sektorHit": 0.1944,
-      "sektorHitAtAdd": 0.0744
     },
     {
       "ticker": "UNI",
@@ -5275,76 +5340,11 @@
         "targetSpread": 15.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.003,
       "sektorHitAtAdd": 0.2176,
       "recheckAt": "2026-11-29",
-      "miss": 0
-    },
-    {
-      "ticker": "B2I.OL",
-      "name": "B2 Impact ASA",
-      "yahoo": "B2I.OL",
-      "sector": "finance",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 0,
-        "outperform": 3,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 3,
-      "strongBuyPct": 0,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "yahoo",
-      "seen": "2026-11-18",
-      "perf6m": 12.67,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 4.54,
-      "upside": 20,
-      "pe": 11.8,
-      "eps": 2.08,
-      "div": 7.72,
-      "factors": {
-        "forwardPe": 9.55,
-        "priceToBook": 1.76,
-        "priceToSales": 3.1,
-        "evEbitda": null,
-        "evRevenue": 6.61,
-        "grossMargin": 80.9,
-        "operatingMargin": 33.44,
-        "profitMargin": 26.44,
-        "ebitdaMargin": 0,
-        "roe": 14.48,
-        "roa": 4.63,
-        "revenueGrowth": -2.4,
-        "earningsGrowth": 64.9,
-        "earningsQGrowth": 65.7,
-        "debtToEquity": 206.47,
-        "currentRatio": 18.3,
-        "quickRatio": 16.81,
-        "payoutRatio": 90.91,
-        "heldInsiders": 47.15,
-        "heldInstitutions": 24.55,
-        "marketCap": 855228842,
-        "beta": 0.71,
-        "distTo52High": -10.38,
-        "pos52Band": 73.7,
-        "distTo50dma": 3.76,
-        "distTo200dma": 2.17,
-        "recMean": null,
-        "targetSpread": 5.1
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
-      "sektorPsiAtAdd": 0.0028,
-      "sektorHitAtAdd": 0.254,
-      "recheckAt": "2026-12-03",
       "miss": 0
     },
     {
@@ -5405,8 +5405,8 @@
         "targetSpread": 9.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1452,
       "recheckAt": "2026-11-29",
@@ -5543,6 +5543,71 @@
       "miss": 0
     },
     {
+      "ticker": "B2I.OL",
+      "name": "B2 Impact ASA",
+      "yahoo": "B2I.OL",
+      "sector": "finance",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 3,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 3,
+      "strongBuyPct": 0,
+      "via": "gemini",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-11-18",
+      "perf6m": 12.67,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 4.54,
+      "upside": 20,
+      "pe": 11.8,
+      "eps": 2.08,
+      "div": 7.72,
+      "factors": {
+        "forwardPe": 9.55,
+        "priceToBook": 1.76,
+        "priceToSales": 3.1,
+        "evEbitda": null,
+        "evRevenue": 6.61,
+        "grossMargin": 80.9,
+        "operatingMargin": 33.44,
+        "profitMargin": 26.44,
+        "ebitdaMargin": 0,
+        "roe": 14.48,
+        "roa": 4.63,
+        "revenueGrowth": -2.4,
+        "earningsGrowth": 64.9,
+        "earningsQGrowth": 65.7,
+        "debtToEquity": 206.47,
+        "currentRatio": 18.3,
+        "quickRatio": 16.81,
+        "payoutRatio": 90.91,
+        "heldInsiders": 47.15,
+        "heldInstitutions": 24.55,
+        "marketCap": 855228842,
+        "beta": 0.71,
+        "distTo52High": -10.38,
+        "pos52Band": 73.7,
+        "distTo50dma": 3.76,
+        "distTo200dma": 2.17,
+        "recMean": null,
+        "targetSpread": 5.1
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
+      "sektorPsiAtAdd": 0.0028,
+      "sektorHitAtAdd": 0.254,
+      "recheckAt": "2026-12-03",
+      "miss": 0
+    },
+    {
       "ticker": "SL",
       "name": "Sanlorenzo S.p.A.",
       "yahoo": "SL.MI",
@@ -5606,6 +5671,71 @@
       },
       "sektorHit": 0.3535,
       "sektorHitAtAdd": 0.2174
+    },
+    {
+      "ticker": "ALMA",
+      "name": "Alma Media Oyj",
+      "yahoo": "ALMA.HE",
+      "sector": "comm",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 3,
+        "outperform": 0,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 3,
+      "strongBuyPct": 100,
+      "via": "gemini",
+      "source": "stockanalysis+yahoo",
+      "verifiedAt": "2026-11-30",
+      "verifiedSource": "stockanalysis+yahoo",
+      "seen": "2026-11-08",
+      "perf6m": -1.79,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 7.14,
+      "upside": 17,
+      "pe": 17.1,
+      "eps": 0.79,
+      "div": 3.56,
+      "factors": {
+        "forwardPe": 13.92,
+        "priceToBook": 4.24,
+        "priceToSales": 3.26,
+        "evEbitda": 11.43,
+        "evRevenue": 3.55,
+        "grossMargin": 52.25,
+        "operatingMargin": 26.38,
+        "profitMargin": 19.73,
+        "ebitdaMargin": 31.05,
+        "roe": 26.84,
+        "roa": 10.5,
+        "revenueGrowth": 6.2,
+        "earningsGrowth": 20,
+        "earningsQGrowth": 23.5,
+        "debtToEquity": 52.99,
+        "currentRatio": 0.78,
+        "quickRatio": 0.76,
+        "payoutRatio": 60.76,
+        "heldInsiders": 75.63,
+        "heldInstitutions": 11.23,
+        "marketCap": 1109922560,
+        "beta": 0.78,
+        "distTo52High": -10,
+        "pos52Band": 47.4,
+        "distTo50dma": -0.66,
+        "distTo200dma": 0.48,
+        "recMean": 1,
+        "targetSpread": 3.2
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0071,
+      "sektorHit": 0.7078,
+      "sektorPsiAtAdd": 0.0094,
+      "sektorHitAtAdd": 0.5382,
+      "recheckAt": "2026-11-30",
+      "miss": 0
     },
     {
       "ticker": "EXPL",
@@ -5803,71 +5933,6 @@
       "miss": 0
     },
     {
-      "ticker": "ALMA",
-      "name": "Alma Media Oyj",
-      "yahoo": "ALMA.HE",
-      "sector": "comm",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 3,
-        "outperform": 0,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 3,
-      "strongBuyPct": 100,
-      "via": "gemini",
-      "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-11-30",
-      "verifiedSource": "stockanalysis+yahoo",
-      "seen": "2026-11-08",
-      "perf6m": -1.79,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 7.14,
-      "upside": 17,
-      "pe": 17.1,
-      "eps": 0.79,
-      "div": 3.56,
-      "factors": {
-        "forwardPe": 13.92,
-        "priceToBook": 4.24,
-        "priceToSales": 3.26,
-        "evEbitda": 11.43,
-        "evRevenue": 3.55,
-        "grossMargin": 52.25,
-        "operatingMargin": 26.38,
-        "profitMargin": 19.73,
-        "ebitdaMargin": 31.05,
-        "roe": 26.84,
-        "roa": 10.5,
-        "revenueGrowth": 6.2,
-        "earningsGrowth": 20,
-        "earningsQGrowth": 23.5,
-        "debtToEquity": 52.99,
-        "currentRatio": 0.78,
-        "quickRatio": 0.76,
-        "payoutRatio": 60.76,
-        "heldInsiders": 75.63,
-        "heldInstitutions": 11.23,
-        "marketCap": 1109922560,
-        "beta": 0.78,
-        "distTo52High": -10,
-        "pos52Band": 47.4,
-        "distTo50dma": -0.66,
-        "distTo200dma": 0.48,
-        "recMean": 1,
-        "targetSpread": 3.2
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0061,
-      "sektorHit": 0.6073,
-      "sektorPsiAtAdd": 0.0094,
-      "sektorHitAtAdd": 0.5382,
-      "recheckAt": "2026-11-30",
-      "miss": 0
-    },
-    {
       "ticker": "PHN",
       "name": "PharmaNutra S.p.A.",
       "yahoo": "PHN.MI",
@@ -5895,7 +5960,7 @@
       "eps": 2.38,
       "div": 1.4,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
+      "sektorPsi": 0.0045,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -5929,7 +5994,7 @@
         "recMean": null,
         "targetSpread": 11.5
       },
-      "sektorHit": 0.1944,
+      "sektorHit": 0.2093,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -6055,8 +6120,8 @@
         "targetSpread": 4.4
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0061,
-      "sektorHit": 0.6073,
+      "sektorPsi": 0.0071,
+      "sektorHit": 0.7078,
       "sektorPsiAtAdd": 0.011,
       "sektorHitAtAdd": 0.6438,
       "recheckAt": "2026-12-02",
@@ -6185,8 +6250,8 @@
         "targetSpread": 13.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.2026,
       "recheckAt": "2026-11-30",
@@ -6220,7 +6285,7 @@
       "eps": 9.75,
       "div": 3.03,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
+      "sektorPsi": 0.0045,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -6254,7 +6319,7 @@
         "recMean": null,
         "targetSpread": 2.7
       },
-      "sektorHit": 0.1944,
+      "sektorHit": 0.2093,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -6445,8 +6510,8 @@
         "targetSpread": 18.9
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
       "recheckAt": "2026-11-29",
@@ -6669,8 +6734,8 @@
         "targetSpread": 19.3
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.0895,
       "recheckAt": "2026-12-02",
@@ -6797,77 +6862,12 @@
         "targetSpread": 89.5
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.0014,
       "sektorHitAtAdd": 0.1344,
       "recheckAt": "2026-11-28",
       "miss": 0
-    },
-    {
-      "ticker": "8358",
-      "name": "Co-Tech Development Corporation",
-      "yahoo": "8358.TWO",
-      "sector": "hardware",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 2,
-        "outperform": 2,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 4,
-      "strongBuyPct": 50,
-      "via": "gemini",
-      "source": "yahoo",
-      "verifiedAt": "2026-11-29",
-      "verifiedSource": "yahoo",
-      "seen": "2026-11-28",
-      "perf6m": -47.06,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": -39.62,
-      "pe": 42.4,
-      "eps": 8.12,
-      "div": 0.64,
-      "factors": {
-        "forwardPe": 16.31,
-        "priceToBook": 8.65,
-        "priceToSales": 8.14,
-        "evEbitda": 29.72,
-        "evRevenue": 7.43,
-        "grossMargin": 27.26,
-        "operatingMargin": 24.16,
-        "profitMargin": 19.21,
-        "ebitdaMargin": 25.02,
-        "roe": 23.86,
-        "roa": 15.16,
-        "revenueGrowth": 59.6,
-        "earningsGrowth": 140.8,
-        "earningsQGrowth": 140.1,
-        "debtToEquity": 10.78,
-        "currentRatio": 2.24,
-        "quickRatio": 1.62,
-        "payoutRatio": 24.63,
-        "heldInsiders": 17.94,
-        "heldInstitutions": 20.12,
-        "marketCap": 2430515484,
-        "beta": 2.18,
-        "distTo52High": -54.62,
-        "pos52Band": 24,
-        "distTo50dma": -16.06,
-        "distTo200dma": -17.92,
-        "recMean": null,
-        "targetSpread": 90.1
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0762,
-      "sektorHit": 0.5917,
-      "sektorPsiAtAdd": 0.0273,
-      "sektorHitAtAdd": 0.664,
-      "recheckAt": "2026-11-29",
-      "miss": 0,
-      "upside": 98
     },
     {
       "ticker": "1INN.DE",
@@ -6960,7 +6960,7 @@
       "eps": -0.01,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0061,
+      "sektorPsi": 0.0071,
       "sektorPsiAtAdd": 0.0224,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -6994,7 +6994,7 @@
         "recMean": null,
         "targetSpread": 0
       },
-      "sektorHit": 0.6073,
+      "sektorHit": 0.7078,
       "sektorHitAtAdd": 0.2522
     },
     {
@@ -7118,8 +7118,8 @@
         "targetSpread": 67.3
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.1784,
       "recheckAt": "2026-11-30",
@@ -7142,7 +7142,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-03",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-10-12",
       "perf6m": -26.77,
@@ -7182,11 +7182,11 @@
         "targetSpread": 33.4
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.0019,
       "sektorHitAtAdd": 0.1019,
-      "recheckAt": "2026-11-24",
+      "recheckAt": "2026-12-03",
       "miss": 0
     },
     {
@@ -7246,8 +7246,8 @@
         "targetSpread": 11.9
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.0016,
       "sektorHitAtAdd": 0.1588,
       "recheckAt": "2026-11-28",
@@ -7276,8 +7276,8 @@
       "perf1mBefore": null,
       "enrichAt": "2026-12-03",
       "div": null,
-      "sektorPsi": 0.0042,
-      "sektorHit": 0.1944,
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1905,
       "recheckAt": "2026-11-30",
@@ -7306,12 +7306,12 @@
       "perf1mBefore": null,
       "enrichAt": "2026-12-03",
       "div": null,
-      "sektorPsi": 0.0068,
-      "sektorHit": 0.3353,
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
       "sektorPsiAtAdd": 0.0028,
       "sektorHitAtAdd": 0.254,
       "recheckAt": "2026-11-26",
-      "miss": 0
+      "miss": 1
     },
     {
       "ticker": "DANI",
@@ -7341,7 +7341,7 @@
       "sektorPsiAtAdd": 0.0123,
       "sektorHitAtAdd": 0.866,
       "recheckAt": "2026-11-26",
-      "miss": 0
+      "miss": 1
     },
     {
       "ticker": "NTGNT",
@@ -7372,6 +7372,194 @@
       "sektorHitAtAdd": 0.9096,
       "recheckAt": "2026-11-29",
       "miss": 0
+    },
+    {
+      "ticker": "NEU.AX",
+      "name": "Neuren Pharmaceuticals Limited",
+      "yahoo": "NEU.AX",
+      "sector": "health",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 1,
+        "outperform": 5,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 6,
+      "strongBuyPct": 17,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-03",
+      "perf6m": 35.69,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -9.27,
+      "upside": 40,
+      "pe": 127,
+      "eps": 0.15,
+      "div": 1.63,
+      "factors": {
+        "forwardPe": 31.85,
+        "priceToBook": 7.24,
+        "priceToSales": 34.74,
+        "evEbitda": 147.69,
+        "evRevenue": 29.5,
+        "grossMargin": 29.64,
+        "operatingMargin": 19.94,
+        "profitMargin": 29.13,
+        "ebitdaMargin": 19.98,
+        "roe": 6.17,
+        "roa": 2.58,
+        "revenueGrowth": 17.3,
+        "earningsGrowth": -67.3,
+        "earningsQGrowth": -67.7,
+        "debtToEquity": null,
+        "currentRatio": 46.45,
+        "quickRatio": 44.56,
+        "payoutRatio": 0,
+        "heldInsiders": 13.34,
+        "heldInstitutions": 23.12,
+        "marketCap": 1476074891,
+        "beta": 1.59,
+        "distTo52High": -22.4,
+        "pos52Band": 59.4,
+        "distTo50dma": -7.7,
+        "distTo200dma": 13.22,
+        "recMean": 1.17,
+        "targetSpread": 18.8
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0045,
+      "sektorHit": 0.2093,
+      "sektorPsiAtAdd": 0.0045,
+      "sektorHitAtAdd": 0.2093
+    },
+    {
+      "ticker": "1963.HK",
+      "name": "Bank of Chongqing Co., Ltd.",
+      "yahoo": "1963.HK",
+      "sector": "finance",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 1,
+        "outperform": 1,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 2,
+      "strongBuyPct": 50,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-03",
+      "perf6m": -3.64,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -3.06,
+      "upside": 36,
+      "pe": 5.3,
+      "eps": 1.5,
+      "div": 6.41,
+      "factors": {
+        "forwardPe": 4.94,
+        "priceToBook": 0.39,
+        "priceToSales": 2.43,
+        "evEbitda": null,
+        "evRevenue": 18.45,
+        "grossMargin": 0,
+        "operatingMargin": 60.82,
+        "profitMargin": 52.26,
+        "ebitdaMargin": 0,
+        "roe": 9.66,
+        "roa": 0.62,
+        "revenueGrowth": 11.3,
+        "earningsGrowth": 6.9,
+        "earningsQGrowth": 12.5,
+        "debtToEquity": null,
+        "currentRatio": null,
+        "quickRatio": null,
+        "payoutRatio": 13.28,
+        "heldInsiders": 66.73,
+        "heldInstitutions": 14.93,
+        "marketCap": 3393270326,
+        "beta": 0.34,
+        "distTo52High": -9.76,
+        "pos52Band": 50.6,
+        "distTo50dma": -3.26,
+        "distTo200dma": -2.06,
+        "recMean": null,
+        "targetSpread": 4.8
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0073,
+      "sektorHit": 0.3576,
+      "sektorPsiAtAdd": 0.0073,
+      "sektorHitAtAdd": 0.3576
+    },
+    {
+      "ticker": "3308.HK",
+      "name": "Zhongji Innolight Co., Ltd.",
+      "yahoo": "3308.HK",
+      "sector": "comm",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 2,
+        "outperform": 3,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 5,
+      "strongBuyPct": 40,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-03",
+      "perf6m": -41.5,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": -13.01,
+      "pe": 23,
+      "eps": 24.85,
+      "div": 0.47,
+      "factors": {
+        "forwardPe": 7.68,
+        "priceToBook": 6.08,
+        "priceToSales": 8.14,
+        "evEbitda": 18.69,
+        "evRevenue": 7.78,
+        "grossMargin": 45.94,
+        "operatingMargin": 40.54,
+        "profitMargin": 31.29,
+        "ebitdaMargin": 41.64,
+        "roe": 44.15,
+        "roa": 24.75,
+        "revenueGrowth": 171.8,
+        "earningsGrowth": 166.7,
+        "earningsQGrowth": 173.7,
+        "debtToEquity": 1.87,
+        "currentRatio": 4.23,
+        "quickRatio": 3.1,
+        "payoutRatio": 5.33,
+        "heldInsiders": 8.77,
+        "heldInstitutions": 56.85,
+        "marketCap": 79315531139,
+        "beta": 1.7,
+        "distTo52High": -56.73,
+        "pos52Band": 11.7,
+        "distTo50dma": -25.43,
+        "distTo200dma": -37.17,
+        "recMean": null,
+        "targetSpread": 124.7
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0071,
+      "sektorHit": 0.7078,
+      "sektorPsiAtAdd": 0.0071,
+      "sektorHitAtAdd": 0.7078
     }
   ],
   "psiHistory": [
@@ -7636,6 +7824,11 @@
       "v": 0.0045
     },
     {
+      "t": "NEU.AX",
+      "d": "2026-12-03",
+      "v": 0.0045
+    },
+    {
       "t": "GF",
       "d": "2026-06-14",
       "v": 0.0047
@@ -7729,6 +7922,16 @@
       "t": "NOHO",
       "d": "2026-08-03",
       "v": 0.0071
+    },
+    {
+      "t": "3308.HK",
+      "d": "2026-12-03",
+      "v": 0.0071
+    },
+    {
+      "t": "1963.HK",
+      "d": "2026-12-03",
+      "v": 0.0073
     },
     {
       "t": "TVE",
@@ -8606,7 +8809,7 @@
       "cons_cycl": 2255,
       "cons_def": 1196,
       "materials": 1626,
-      "health": 6675,
+      "health": 6676,
       "finance": 4458,
       "energy": 2063,
       "hardware": 1512,
@@ -8622,18 +8825,18 @@
       "cons_cycl": 2263,
       "cons_def": 1201,
       "materials": 1635,
-      "health": 6688,
-      "finance": 4473,
+      "health": 6690,
+      "finance": 4474,
       "energy": 2068,
       "hardware": 1521,
       "software": 4476,
       "industrial": 1999,
       "utilities": 830,
-      "comm": 988,
+      "comm": 989,
       "ai_semi": 910,
       "realestate": 417
     },
-    "heavyAt": "2026-12-03T07:00:49.097Z",
+    "heavyAt": "2026-12-03T11:31:37.708Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-03",
@@ -8812,611 +9015,1029 @@
       "TBBK": "finance",
       "SPG": "materials",
       "LBIRD": "hardware",
-      "SITM": "hardware"
+      "SITM": "hardware",
+      "BRVE": "health"
     },
     "suggested": [
       {
         "name": "HealthEquity, Inc.",
         "at": "2026-11-19T03:41:52.027Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "HQY",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "Monolithic Power Systems, Inc.",
         "at": "2026-11-19T03:41:52.027Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MPWR",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "AcadeMedia AB (publ)",
         "at": "2026-11-19T03:41:52.027Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ACAD.ST",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Ingevity Corporation",
         "at": "2026-11-18T03:44:31.441Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "NGVT",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "Neuren Pharmaceuticals Limited",
         "at": "2026-11-18T03:44:31.441Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "NEU.AX",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "perle"
       },
       {
         "name": "RadNet, Inc.",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "RDNT",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "Bank of Chongqing Co., Ltd.",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1963.HK",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "perle"
       },
       {
         "name": "Guardian Pharmacy Services, Inc.",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GRDN",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "CTF Services Limited",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "0659.HK",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Rengo Co., Ltd.",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3941.T",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "H World Group Limited",
         "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1179.HK",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "GRK Infra Oyj",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GRK.HE",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Braveheart Bio, Inc.",
         "at": "2026-11-26T04:12:47.928Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BRVE",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "Zhongji Innolight Co., Ltd.",
         "at": "2026-11-26T04:12:47.928Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3308.HK",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "perle"
       },
       {
         "name": "K92 Mining Inc.",
         "at": "2026-11-26T04:12:47.928Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "KNT.TO",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Sanoma Oyj",
         "at": "2026-11-26T04:12:47.928Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SANOMA.HE",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Jardine Matheson Holdings Limited",
         "at": "2026-11-26T04:12:47.928Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "J36.SI",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Equinox Gold Corp.",
         "at": "2026-11-21T03:17:51.531Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "EQX",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "abgelehnt"
       },
       {
         "name": "IG Group Holdings plc",
         "at": "2026-11-21T03:17:51.531Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "IGG.L",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "China Railway Signal & Communication Corporation Limited",
         "at": "2026-11-21T03:17:51.531Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3969.HK",
+        "checkedAt": "2026-12-03T11:31:42.321Z",
+        "result": "ohne Sektor"
       },
       {
         "name": "Hexatronic Group AB (publ)",
         "at": "2026-11-21T03:17:51.531Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "HTRO.ST"
       },
       {
         "name": "Maximus, Inc.",
         "at": "2026-11-21T03:17:51.531Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MMS"
       },
       {
         "name": "Aditya Birla Capital Limited",
         "at": "2026-11-18T03:44:31.441Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ABCAPITAL.NS"
       },
       {
         "name": "Stoke Therapeutics, Inc.",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "STOK"
       },
       {
         "name": "APi Group Corporation",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "APG"
       },
       {
         "name": "BioGaia AB (publ)",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BIOG-B.ST"
       },
       {
         "name": "Kingboard Laminates Holdings Limited",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1888.HK"
       },
       {
         "name": "Yankey Engineering Co., Ltd.",
         "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "6691.TW"
       },
       {
         "name": "WPG Holdings Limited",
         "at": "2026-11-15T01:59:34.384Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3702.TW"
       },
       {
         "name": "Kendrion N.V.",
         "at": "2026-11-15T01:59:34.384Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "KENDR.AS"
       },
       {
         "name": "Viohalco S.A.",
         "at": "2026-11-14T02:30:56.870Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "VIO.BR"
       },
       {
         "name": "Chroma ATE Inc.",
         "at": "2026-11-14T02:30:56.870Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "2360.TW"
       },
       {
         "name": "BKV Corporation",
         "at": "2026-11-14T02:30:56.870Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BKV"
       },
       {
         "name": "Churchill Downs Incorporated",
         "at": "2026-11-14T02:30:56.870Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CHDN"
       },
       {
         "name": "Walsin Technology Corporation",
         "at": "2026-11-14T02:30:56.870Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "2492.TW"
       },
       {
         "name": "TCC Group Holdings Co., Ltd.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1101.TW"
       },
       {
         "name": "Interface, Inc.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "TILE"
       },
       {
         "name": "The Japan Steel Works, Ltd.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "5631.T"
       },
       {
         "name": "Griffon Corporation",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GFF"
       },
       {
         "name": "China Mengniu Dairy Company Limited",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "2319.HK"
       },
       {
         "name": "Innodisk Corporation",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "5289.TWO"
       },
       {
         "name": "Odfjell Drilling Ltd.",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ODL.OL"
       },
       {
         "name": "Jio Financial Services Limited",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "JIOFIN.BO"
       },
       {
         "name": "Solaris Energy Infrastructure, Inc.",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SEI"
       },
       {
         "name": "Veradermics, Incorporated",
         "at": "2026-11-27T04:21:03.014Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MANE"
       },
       {
         "name": "Wiwynn Corporation",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "6669.TW"
       },
       {
         "name": "The Brink's Company",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BCO"
       },
       {
         "name": "OEM International AB (publ)",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "OEM-B.ST"
       },
       {
         "name": "DL E&C Co.,Ltd.",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "375500.KS"
       },
       {
         "name": "Vusion S.A.",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "VU.PA"
       },
       {
         "name": "Posco International Corporation",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "047050.KS"
       },
       {
         "name": "Van Lanschot Kempen NV",
         "at": "2026-11-22T02:22:53.124Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "VLK.AS"
       },
       {
         "name": "Mega Union Technology Inc.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "6944.TW"
       },
       {
         "name": "China Communications Construction Company Limited",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1800.HK"
       },
       {
         "name": "ePlus inc.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "PLUS"
       },
       {
         "name": "BrightSpring Health Services, Inc.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BTSG"
       },
       {
         "name": "Enpro Inc.",
         "at": "2026-11-13T02:42:59.814Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "NPO"
       },
       {
         "name": "Guming Holdings Limited",
         "at": "2026-11-12T03:09:44.253Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "1364.HK"
       },
       {
         "name": "Sterling Infrastructure, Inc.",
         "at": "2026-11-12T03:09:44.253Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "STRL"
       },
       {
         "name": "CHAPTERS Group AG",
         "at": "2026-11-12T03:09:44.253Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CHG.DE"
       },
       {
         "name": "Hacksaw AB (publ)",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "HACK.ST"
       },
       {
         "name": "China CITIC Bank Corporation Limited",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "0998.HK"
       },
       {
         "name": "CLERHP Estructuras, S.A.",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CLR.MC"
       },
       {
         "name": "Evli Oyj",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "EVLI.HE"
       },
       {
         "name": "Tri-Continental Corporation",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "TY"
       },
       {
         "name": "Kaori Heat Treatment Co., Ltd.",
         "at": "2026-11-28T04:01:32.816Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "8996.TW"
       },
       {
         "name": "Arendals Fossekompani ASA",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "AFK.OL"
       },
       {
         "name": "Arista Networks, Inc.",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ANET"
       },
       {
         "name": "Techtronic Industries Company Limited",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "0669.HK"
       },
       {
         "name": "MP Materials Corp.",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MP"
       },
       {
         "name": "Granite Real Estate Investment Trust",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GRT-UN.TO"
       },
       {
         "name": "GeneDx Holdings Corp.",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "WGS"
       },
       {
         "name": "Okeanis Eco Tankers Corp.",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ECO"
       },
       {
         "name": "Ubtech Robotics Corp Ltd",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "9880.HK"
       },
       {
         "name": "Adams Diversified Equity Fund, Inc.",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ADX"
       },
       {
         "name": "CMC Markets Plc",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CMCX.L"
       },
       {
         "name": "CoreCivic, Inc.",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CXW"
       },
       {
         "name": "IQM Quantum Computers Oyj",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "IQMX.HE"
       },
       {
         "name": "Sto SE & Co. KGaA",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "STO3.DE"
       },
       {
         "name": "Quaker Chemical Corporation",
         "at": "2026-11-29T03:06:39.607Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "KWR"
       },
       {
         "name": "Aktia Pankki Oyj",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "AKTIA.HE"
       },
       {
         "name": "SOLV Energy, Inc.",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MWH"
       },
       {
         "name": "DB HiTek CO., LTD.",
         "at": "2026-11-23T02:54:54.762Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "000990.KS"
       },
       {
         "name": "Grab Holdings Limited",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GRAB"
       },
       {
         "name": "DEUTZ Aktiengesellschaft",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "DEZ.DE"
       },
       {
         "name": "Holy Stone Enterprise Co.,Ltd.",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3026.TW"
       },
       {
         "name": "Nagase & Co., Ltd.",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "8012.T"
       },
       {
         "name": "Hanwha Engine Co., Ltd.",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "082740.KS"
       },
       {
         "name": "Hanmi Pharm. Co., Ltd.",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "128940.KS"
       },
       {
         "name": "Macquarie Korea Infrastructure Fund",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "088980.KS"
       },
       {
         "name": "Kirby Corporation",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "KEX"
       },
       {
         "name": "Mutares SE & Co. KGaA",
         "at": "2026-11-30T03:34:01.452Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MUX.DE"
       },
       {
         "name": "Southwest Gas Holdings, Inc.",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SWX"
       },
       {
         "name": "Remitly Global, Inc.",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "RELY"
       },
       {
         "name": "Mercury General Corporation",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MCY"
       },
       {
         "name": "Sacyr, S.A.",
         "at": "2026-11-11T01:59:47.932Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SCYR.MC"
       },
       {
         "name": "Plexus Corp.",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "PLXS"
       },
       {
         "name": "Sixt SE",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SIX2.DE"
       },
       {
         "name": "McGrath RentCorp",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "MGRC"
       },
       {
         "name": "Samsung C&T Corporation",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "028260.KS"
       },
       {
         "name": "Royce Small-Cap Trust, Inc.",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "RVT"
       },
       {
         "name": "Kanematsu Corporation",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "8020.T"
       },
       {
         "name": "SSR Mining Inc.",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "SSRM"
       },
       {
         "name": "Samsung E&A Co., Ltd.",
         "at": "2026-12-01T11:00:01.171Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "028050.KS"
       },
       {
         "name": "Hanwha Vision CO.,LTD",
         "at": "2026-11-24T06:10:26.420Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "489790.KS"
       },
       {
         "name": "Grindr Inc.",
         "at": "2026-11-24T06:10:26.420Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "GRND"
       },
       {
         "name": "S-1 Corporation",
         "at": "2026-11-24T06:10:26.420Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "012750.KS"
       },
       {
         "name": "Bonesupport Holding AB (publ)",
         "at": "2026-11-24T06:10:26.420Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "BONEX.ST"
       },
       {
         "name": "Aris Mining Corporation",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ARIS"
       },
       {
         "name": "TORM plc",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "TRMD"
       },
       {
         "name": "Wistron Corporation",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "3231.TW"
       },
       {
         "name": "Greencoat UK Wind",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "UKW.L"
       },
       {
         "name": "Synnex Technology International Corporation",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "2347.TW"
       },
       {
         "name": "Hermes Testing Solutions Inc.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "7856.TWO"
       },
       {
         "name": "Hansol Chemical Co., Ltd.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "014680.KS"
       },
       {
         "name": "Cellebrite DI Ltd.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "CLBT"
       },
       {
         "name": "Imricor Medical Systems, Inc.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "IMR.AX"
       },
       {
         "name": "Hemab Therapeutics Holdings, Inc.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "COAG"
       },
       {
         "name": "ACEA S.p.A.",
         "at": "2026-12-02T17:38:15.233Z",
-        "src": "atlas"
+        "src": "atlas",
+        "yahoo": "ACE.MI"
       },
       {
         "name": "WinWay Technology Co., Ltd.",
         "at": "2026-12-02T17:38:15.233Z",
+        "src": "atlas",
+        "yahoo": "6515.TW"
+      },
+      {
+        "name": "AUB Group Limited",
+        "yahoo": "AUB.AX",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "SiTime Corporation",
+        "yahoo": "SITM",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "MilDef Group AB (publ)",
+        "yahoo": "MILDEF.ST",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Protector Forsikring ASA",
+        "yahoo": "PROT.OL",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "NOF Corporation",
+        "yahoo": "4403.T",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Trekor Metals Limited",
+        "yahoo": "TKO.TO",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "HD Construction Equipment Co., Ltd.",
+        "yahoo": "267270.KS",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Coats Group plc",
+        "yahoo": "COA.L",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Chery Automobile Co., Ltd.",
+        "yahoo": "9973.HK",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Trevi Therapeutics, Inc.",
+        "yahoo": "TRVI",
+        "at": "2026-11-24T06:10:26.420Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Vicor Corporation",
+        "yahoo": "VICR",
+        "at": "2026-11-24T06:10:26.420Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Mueller Industries, Inc.",
+        "yahoo": "MLI",
+        "at": "2026-11-20T03:34:48.736Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Daiei Kankyo Co., Ltd.",
+        "yahoo": "9336.T",
+        "at": "2026-11-20T03:34:48.736Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Garofalo Health Care S.p.A.",
+        "yahoo": "GHC.MI",
+        "at": "2026-11-20T03:34:48.736Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Ferrotec Corporation",
+        "yahoo": "6890.T",
+        "at": "2026-11-19T03:41:52.027Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Popular, Inc.",
+        "yahoo": "BPOP",
+        "at": "2026-11-17T04:38:27.590Z",
+        "src": "atlas"
+      },
+      {
+        "name": "The Andersons, Inc.",
+        "yahoo": "ANDE",
+        "at": "2026-11-17T04:38:27.590Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Elite Material Co., Ltd.",
+        "yahoo": "2383.TW",
+        "at": "2026-11-17T04:38:27.590Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Standard Nuclear, Inc.",
+        "yahoo": "STDN",
+        "at": "2026-11-17T04:38:27.590Z",
+        "src": "atlas"
+      },
+      {
+        "name": "SL Corporation",
+        "yahoo": "005850.KS",
+        "at": "2026-11-17T04:38:27.590Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Brady Corporation",
+        "yahoo": "BRC",
+        "at": "2026-11-16T02:15:06.107Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Grupo Empresarial San José, S.A.",
+        "yahoo": "GSJ.MC",
+        "at": "2026-11-16T02:15:06.107Z",
+        "src": "atlas"
+      },
+      {
+        "name": "TSK Electrónica y Electricidad, S.A.",
+        "yahoo": "TSK.MC",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Universal Microwave Technology, Inc.",
+        "yahoo": "3491.TWO",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Verbio SE",
+        "yahoo": "VBK.DE",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Sanki Engineering Co., Ltd.",
+        "yahoo": "1961.T",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Caledonia Investments Ord",
+        "yahoo": "CLDN.L",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "First Tracks Biotherapeutics, Inc.",
+        "yahoo": "TRAX",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Kailera Therapeutics, Inc.",
+        "yahoo": "KLRA",
+        "at": "2026-11-10T04:12:19.842Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Galaxy Entertainment Group Limited",
+        "yahoo": "0027.HK",
+        "at": "2026-11-09T01:47:00.854Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Enova International, Inc.",
+        "yahoo": "ENVA",
+        "at": "2026-11-09T01:47:00.854Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Smurfit Westrock Plc",
+        "yahoo": "SW",
+        "at": "2026-11-09T01:47:00.854Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Sdiptech AB (publ)",
+        "yahoo": "SDIP-B.ST",
+        "at": "2026-11-08T01:33:50.285Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Huron Consulting Group Inc.",
+        "yahoo": "HURN",
+        "at": "2026-11-08T01:33:50.285Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Columbia Financial, Inc.",
+        "yahoo": "CLBK",
+        "at": "2026-11-08T01:33:50.285Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Momenta Global Limited",
+        "yahoo": "6880.HK",
+        "at": "2026-11-07T02:03:49.012Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Tamburi Investment Partners S.p.A.",
+        "yahoo": "TIP.MI",
+        "at": "2026-11-07T02:03:49.012Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Rithm Capital Corp.",
+        "yahoo": "RITM",
+        "at": "2026-11-07T02:03:49.012Z",
+        "src": "atlas"
+      },
+      {
+        "name": "SG Micro Corp",
+        "yahoo": "3661.HK",
+        "at": "2026-11-07T02:03:49.012Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Workiva Inc.",
+        "yahoo": "WK",
+        "at": "2026-11-07T02:03:49.012Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Wan Hai Lines Ltd.",
+        "yahoo": "2615.TW",
+        "at": "2026-11-06T02:36:07.540Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Origin Enterprises plc",
+        "yahoo": "OIZ.IR",
+        "at": "2026-11-05T02:36:24.402Z",
+        "src": "atlas"
+      },
+      {
+        "name": "Brookdale Senior Living Inc.",
+        "yahoo": "BKD",
+        "at": "2026-11-05T02:36:24.402Z",
         "src": "atlas"
       }
     ]
   },
-  "blacklist": {},
-  "yahooAt": "2026-12-03T11:00:49.920Z"
+  "blacklist": {}
 }
