@@ -39,6 +39,22 @@ async function gen(key, prompt, useSearch = false) {
     lastErr = 'leer' + (cand?.finishReason ? ' (' + cand.finishReason + ')' : '');
     await new Promise(r => setTimeout(r, 600));     // kurz warten vor erneutem Versuch
   }
+  // Diagnose (seit 2026-12-03): scheitert ein Aufruf MIT Websuche am Kontingent,
+  // einmal je Lauf kurz OHNE Websuche und mit einem zweiten Modell nachfragen —
+  // zeigt, ob der Schlüssel grundsätzlich geht und nur die Websuche fehlt.
+  if (useSearch && /429/.test(lastErr) && !gen.probed) {
+    gen.probed = true;
+    for (const [m, tools] of [[MODEL, false], ['gemini-2.5-flash', true], ['gemini-2.5-flash', false]]) {
+      const pl = { contents: [{ parts: [{ text: 'Sag nur: ok' }] }] };
+      if (tools) pl.tools = [{ google_search: {} }];
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${key}`,
+          { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(pl) });
+        const t = r.ok ? '' : (await r.text()).replace(/\s+/g, ' ').slice(0, 300);
+        console.log(`Gemini-Probe ${m}${tools ? ' mit' : ' ohne'} Websuche: HTTP ${r.status} ${t}`);
+      } catch (e) { console.log(`Gemini-Probe ${m}: ${e.message}`); }
+    }
+  }
   throw new Error(lastErr);
 }
 
