@@ -4,9 +4,11 @@ on:
   schedule:
     # Yahoo-Kurse macht der Cloudflare-Worker STÜNDLICH. Diese Action deckt
     # zwei getrennte Takte ab (Details in scripts/update-sectors.mjs):
-    #   • PERLENSUCHE  — rund alle 12 h, AUCH am Wochenende (wie früher).
-    #   • Finnhub-Scan, Markt-News, Inflationsprognose — nur 1× pro WERKTAG,
-    #     da sich am Wochenende keine Kurse bewegen.
+    #   • PERLENSUCHE  — rund alle 12 h, AUCH am Wochenende: prüft NUR die
+    #     Atlas-Vorschläge (100 % Kauf) gegen kostenlose Quellen, plus Schlagzeilen.
+    #   • Inflationsprognose — höchstens 1× im Monat.
+    # Gemini (seit 2026-12-02): NUR Schlagzeilen + Inflation, ≤ 2 Aufrufe je Lauf,
+    # Gratis-Kontingent. Der Key muss aus einem Projekt OHNE Abrechnung stammen.
     # Daher wieder Slots an allen sieben Tagen; welcher Teil tatsächlich läuft,
     # entscheidet das Skript über scan.heavyAt (12 h) bzw. scan.heavyDay (Tag).
     # Je Zeitfenster zwei Slots als Reserve gegen GitHubs Cron-Jitter.
@@ -15,11 +17,11 @@ on:
   workflow_dispatch:         # manueller Start möglich
     inputs:
       force_heavy:
-        description: 'Vollen Lauf erzwingen (Gemini+Finnhub, ignoriert 6h-Takt)'
+        description: 'Vollen Lauf erzwingen (ignoriert 12h-Takt)'
         type: boolean
         default: false
       debug:
-        description: 'Gemini-Debug-Logging (rohe Antworten/Verwerfungsgründe)'
+        description: 'Debug-Logging'
         type: boolean
         default: false
 
@@ -36,7 +38,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Sektordaten aktualisieren (Yahoo + Finnhub + Gemini)
+      - name: Sektordaten aktualisieren (Yahoo + Atlas-Perlen + Gemini-Schlagzeilen)
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

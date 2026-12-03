@@ -1,5 +1,12 @@
 # SektorScope – tägliche Datenaktualisierung
 
+> **Stand 2026-12-02:** Argus sucht keine Perlen mehr selbst. Neue Perlen kommen
+> NUR aus Atlas (`atlas.json` → `suggest`, 100 % Kaufempfehlung) und werden gegen
+> stockanalysis/Yahoo/Finnhub geprüft. Gemini schreibt nur noch die Schlagzeilen
+> und die monatliche Inflationsprognose (≤ 2 Aufrufe je Lauf, Gratis-Kontingent —
+> Key aus einem Google-Projekt OHNE Abrechnung). Der Rest unten ist Altstand
+> (Finnhub-Scan, Gemini-Discovery/-Kandidatencheck sind abgeschaltet).
+
 Die Seite lädt ihre Daten aus `sectordata.json` (Projekt-Root). Diese Datei wird
 **täglich automatisch** per GitHub Action aktualisiert.
 

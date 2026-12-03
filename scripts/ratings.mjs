@@ -18,7 +18,10 @@ import { fetchFinnhubRatings } from './finnhub.mjs';
 const SOURCES = [
   { name: 'stockanalysis', fn: (t, y) => saRatings(t, y) },
   { name: 'yahoo',         fn: (t, y) => fetchYahooRatings(y || t) },
-  { name: 'finnhub',       fn: (t, y) => fetchFinnhubRatings((y || t).replace(/\..*$/, '')) },  // Finnhub: US-Ticker ohne Suffix
+  // Finnhub (Gratis) kennt nur US-Aktien. Ein Yahoo-Symbol mit Börsen-Endung
+  // (DEZ.DE) ohne Endung abzufragen träfe eine ANDERE US-Firma — seit 2026-12-02
+  // (Atlas liefert fast nur solche Symbole) nur noch reine US-Symbole.
+  { name: 'finnhub',       fn: (t, y) => { const s = y || t; return /\./.test(s) ? null : fetchFinnhubRatings(s); } },
 ];
 
 /* Prüft eine Aktie über ALLE Quellen. Rückgabe:

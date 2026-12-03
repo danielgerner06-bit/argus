@@ -1,12 +1,14 @@
 // Aktualisiert sectordata.json mit ECHTEN Daten.
 //
 // Datenquellen:
-//  - Finnhub  (FINNHUB_API_KEY): 30-Tage-Sektor-Performance über Sektor-ETFs
-//    + Analystenratings, rollierend über das US-Aktien-Universum gescannt.
-//  - Gemini + Google-Search-Grounding (GEMINI_API_KEY):
-//      * prüft eine wachsende Kandidatenliste (Nebenwerte) per Websuche,
-//      * schlägt täglich NEUE unbekannte Treffer vor (kennt die bereits gefundenen),
-//      * schreibt den kurzen Marktlage-Text.
+//  - Yahoo (kein Key): Sektor-/Regions-Performance, Kurse, Kennzahlen.
+//  - PERLENSUCHE NUR NOCH ÜBER ATLAS (seit 2026-12-02, Wunsch des Nutzers):
+//    Atlas (scripts/atlas.mjs) nimmt zufällig den ganzen Markt auf; eine Aktie
+//    mit 100 % Kaufempfehlung landet in atlas.json → suggest und wird hier
+//    gegen die harten, kostenlosen Quellen (stockanalysis/Yahoo/Finnhub)
+//    geprüft. Keine Gemini-Suche, kein Finnhub-Scan, keine App-Vorschläge mehr.
+//  - Gemini (GEMINI_API_KEY, NUR Gratis-Kontingent): Markt-Schlagzeilen
+//    (~2×/Tag) und die monatliche Inflationsprognose — sonst nichts.
 //
 // Alle Analysten-Treffer landen in einer gemeinsamen, über Tage gepflegten DB.
 // Robust: fehlende Keys / Fehler lassen den jeweils alten Stand erhalten.
@@ -15,9 +17,8 @@ import fs from 'node:fs';
 import { SECTORS, REGIONS, sectorForFinnhub } from './sectors.mjs';
 import { buildNews } from './insight.mjs';
 import { fetchInflationForecast, inflationDue } from './inflation.mjs';
-import { scanAnalystStocks } from './finnhub.mjs';
 import { fetchSectorPerformance, fetchRegionPerformance, fetchStockPerf6m, enrichStock, fetchSectorOf, perfBetween } from './prices.mjs';
-import { checkCandidates, discoverNew, verifyNoHold, MIN_BUY_PCT } from './gemini-stocks.mjs';
+import { MIN_BUY_PCT } from './gemini-stocks.mjs';
 import { verifyAcrossSources } from './ratings.mjs';
 import { SEED_CANDIDATES } from './candidates.mjs';
 import { SEED_SECTOR_NOTES, SEED_REGION_NOTES } from './seed-notes.mjs';
@@ -27,17 +28,12 @@ const OUT = 'sectordata.json';
 const FINNHUB_KEY = process.env.FINNHUB_API_KEY;
 const GEMINI_KEY = process.env.GEMINI_API_KEY;
 
-const SCAN_BUDGET = Number(process.env.SCAN_BUDGET || 300);   // Finnhub-Symbole pro Lauf (kostet KEIN Gemini)
-const CAND_BUDGET = Number(process.env.CAND_BUDGET || 8);     // Kandidaten je Lauf
-// Vorschläge aus der App (Plus in Argus → Worker /suggest → scan.suggested) haben
-// VORRANG: sie ersetzen im nächsten Perlenlauf die reihum fälligen Kandidaten, kein
-// Extra-Lauf. Bis zu SUGG_BUDGET je Lauf (Rest beim nächsten).
-const SUGG_BUDGET = Number(process.env.SUGG_BUDGET || 12);
+// Atlas-Vorschläge je Perlenlauf (~2×/Tag), Rest beim nächsten Lauf.
+const SUGG_BUDGET = Number(process.env.SUGG_BUDGET || 20);
 
-// Gemini-Budget pro Lauf. Paid Tier (1.500 grounded Calls/Tag frei). verifyNoHold prüft
-// jetzt EINZELN (1 Call/Aktie) -> höheres Budget nötig, damit die Gegenprüfung nicht
-// mitten in einem Batch abgewürgt wird. Reihenfolge im Code = Priorität.
-const GEMINI_BUDGET = Number(process.env.GEMINI_BUDGET || 60);
+// Gemini-Budget pro Lauf: höchstens Schlagzeilen + Inflation (= 2 Aufrufe).
+// Bleibt weit im Gratis-Kontingent (seit 2026-12-02).
+const GEMINI_BUDGET = Number(process.env.GEMINI_BUDGET || 2);
 let geminiUsed = 0;
 let geminiDailyDead = false;   // gesetzt, sobald ein Call trotz Backoff am 429 scheitert (Tageslimit)
 const geminiBudgetLeft = () => geminiUsed < GEMINI_BUDGET && !geminiDailyDead;
@@ -54,10 +50,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 (async () => {
   const prev = readPrev();
 
-  if (!FINNHUB_KEY && !GEMINI_KEY) {
-    console.error('Weder FINNHUB_API_KEY noch GEMINI_API_KEY gesetzt. Bestehende Datei bleibt.');
-    process.exit(1);
-  }
+  if (!GEMINI_KEY) console.log('Kein GEMINI_API_KEY: Schlagzeilen und Inflation bleiben beim alten Stand.');
 
   // Zeit-Konstanten früh definieren (werden in mehreren Schritten genutzt).
   const STALE = 5 * 86400000; // 5 Tage
@@ -242,25 +235,9 @@ const today = () => new Date().toISOString().slice(0, 10);
     catch (e) { noteGeminiError(e); console.error('News fehlgeschlagen, behalte alte:', e.message); }
   }
 
-  /* 2a) Finnhub-Analysten-Scan (US, rollierend) ---------------------- */
+  /* 2a) Finnhub-Analysten-Scan: ENTFERNT (2026-12-02) — Perlen kommen nur aus Atlas. */
   scan.seenBySector = scan.seenBySector || {};   // geprüfte Aktien je Sektor (für Trefferquote)
-  scan.pendingReject = scan.pendingReject || []; // abgelehnte Ticker, deren Sektor noch via Yahoo zu klären ist
-  if (FINNHUB_KEY && heavyDue) {
-    try {
-      const state = { scan, db };
-      const r = await scanAnalystStocks(FINNHUB_KEY, state, SCAN_BUDGET);
-      Object.assign(scan, r.scan);
-      // abgelehnte Ticker zur Sektor-Auflösung vormerken (max. 300 in der Queue)
-      for (const t of (state._rejected || [])) if (!scan.pendingReject.includes(t)) scan.pendingReject.push(t);
-      if (scan.pendingReject.length > 2000) scan.pendingReject = scan.pendingReject.slice(-2000);
-      // Finnhub-Funde NICHT direkt aufnehmen -> als Kandidaten vorne einreihen, damit sie
-      // der Multi-Quellen-Konsens prüft (gleiches strenges Kriterium wie überall).
-      let fhNew = 0;
-      for (const c of (state._finnhubCandidates || [])) if (!candidates.includes(c)) { candidates.unshift(c); fhNew++; }
-      if (fhNew) scan.candCursor = 0;   // neue Finnhub-Kandidaten stehen vorne -> zuerst prüfen
-      console.log(`Finnhub-Scan: ${scan.scanned}/${scan.universe} geprüft, ${(state._finnhubCandidates || []).length} Treffer -> ${fhNew} neue Kandidaten, ${(state._rejected || []).length} abgelehnt.`);
-    } catch (e) { console.error('Finnhub-Scan fehlgeschlagen:', e.message); }
-  }
+  scan.pendingReject = scan.pendingReject || []; // Altlast: wird unten noch abgearbeitet
 
   /* 2a2) Sektor abgelehnter Aktien via Yahoo klären (kein Kontingent) -> Trefferquote.
      Yahoo hat kein Tageslimit, daher großzügiges Budget pro Lauf. */
@@ -294,38 +271,10 @@ const today = () => new Date().toISOString().slice(0, 10);
     }
   }
 
-  /* 2c) Gemini: neue unbekannte Werte entdecken (1 Fokus/Lauf, rotierend) -- */
-  const FOCI = [
-    'deutsche Small- und Mid-Caps (XETRA, SDAX, TecDAX)',
-    'europäische Nebenwerte (Skandinavien, Benelux, Frankreich, Italien)',
-    'US-amerikanische Small-Caps abseits der Mega-Caps',
-    'asiatische Aktien (Japan, Südkorea, Taiwan, Indien)',
-    'Technologie, Software und Halbleiter weltweit',
-    'Gesundheit, Biotech und Medizintechnik weltweit',
-    'Industrie, Energie und Rohstoffe weltweit',
-    'Finanzwerte und Versorger weltweit',
-  ];
-  if (GEMINI_KEY && pearlDue && geminiBudgetLeft()) {
-    useGemini();
-    const focus = FOCI[(scan.focusCursor || 0) % FOCI.length];
-    scan.focusCursor = ((scan.focusCursor || 0) + 1) % FOCI.length;
-    try {
-      const knownNames = Object.values(db).map(s => s.name).concat(candidates);
-      const found = await discoverNew(GEMINI_KEY, knownNames, focus);
-      // Discovery erzeugt NIE direkt Perlen — nur Kandidaten. Aufnahme erst über
-      // checkCandidates + unabhängige Gegenprüfung (verifyNoHold). "Im Zweifel raus".
-      let queued = 0;
-      for (const f of found) {
-        if (f.name && !candidates.includes(f.name)) { candidates.push(f.name); queued++; }
-      }
-      console.log(`Gemini-Discovery (${focus}): ${found.length} Vorschläge, ${queued} als Kandidat vorgemerkt (Aufnahme erst nach Gegenprüfung).`);
-    } catch (e) { noteGeminiError(e); console.error('Discovery fehlgeschlagen:', e.message); }
-  }
-
   /* Zentrale Verifizierung: Multi-Quellen-Konsens (stockanalysis + Yahoo + Finnhub).
      Eine Aktie wird nur bestätigt, wenn ALLE Quellen, die sie kennen, übereinstimmend
-     0 Hold/0 Sell zeigen. Widerspricht eine seriöse Quelle -> raus. Gemini-Gegenprüfung
-     nur als LETZTER Fallback, wenn KEINE harte Quelle die Aktie kennt ("im Zweifel raus"). */
+     0 Hold/0 Sell zeigen. Widerspricht eine seriöse Quelle -> raus. Kennt KEINE harte
+     Quelle die Aktie -> raus (seit 2026-12-02 ohne Gemini-Rückfall, "im Zweifel raus"). */
   const verifyStock = async (h) => {
     const v = await verifyAcrossSources(h.ticker, h.yahoo);
     if (v.sources.length) {   // mind. eine harte Quelle kannte die Aktie -> deren Urteil zählt
@@ -333,12 +282,7 @@ const today = () => new Date().toISOString().slice(0, 10);
         ? { ok: true, counts: v.counts, analysts: v.analysts, verifiedSource: v.sources.join('+') }
         : { ok: false, reason: v.reason };
     }
-    // keine harte Quelle kennt sie -> Geminis Mehrquellen-Gegenprüfung als Fallback
-    if (!GEMINI_KEY || !geminiBudgetLeft()) return { ok: false, reason: 'keine-quelle' };
-    useGemini();
-    const conf = await verifyNoHold(GEMINI_KEY, [h]);
-    return conf.has(String(h.ticker).toUpperCase())
-      ? { ok: true, verifiedSource: 'gemini' } : { ok: false, reason: 'gemini-abgelehnt' };
+    return { ok: false, reason: 'keine-quelle' };
   };
 
   // Firmenname auf Vergleichskern reduzieren (für Meta-Zuordnung Gemini <-> Kandidat).
@@ -368,9 +312,8 @@ const today = () => new Date().toISOString().slice(0, 10);
      Quelle die Aktie kennt. */
   /* 2a2) Vorschläge aus Atlas (scripts/atlas.mjs) -------------------------
      Atlas nimmt zufällig Aktien des ganzen Marktes auf; hat eine dabei 100 %
-     Kaufempfehlung (≥ 3 Analysten), steht sie in atlas.json → suggest. Sie wird
-     wie ein Vorschlag aus der App behandelt, aber HINTEN angehängt — die
-     eigenen Vorschläge aus der App gehen immer vor. Schon bekannte Perlen,
+     Kaufempfehlung, steht sie in atlas.json → suggest (mit Yahoo-Symbol). Das ist
+     seit 2026-12-02 die EINZIGE Quelle neuer Perlen. Schon bekannte Perlen,
      gesperrte und in den letzten 90 Tagen geprüfte fallen weg. */
   if (pearlDue) {
     try {
@@ -384,11 +327,17 @@ const today = () => new Date().toISOString().slice(0, 10);
         const recent = new Set(scan.suggested
           .filter(sg => sg && (!sg.checkedAt || Date.parse(sg.checkedAt) > cutoff))
           .map(sg => nameKeyOf(sg.name)));
+        // Ältere offene Atlas-Vorschläge ohne Yahoo-Symbol nachtragen.
+        const yahooByKey = {};
+        for (const a of (atlas.suggest || [])) if (a.yahoo) yahooByKey[nameKeyOf(a.name)] = a.yahoo;
+        for (const sg of scan.suggested) {
+          if (sg && !sg.checkedAt && sg.src === 'atlas' && !sg.yahoo) sg.yahoo = yahooByKey[nameKeyOf(sg.name)] || null;
+        }
         let added = 0;
         for (const a of (atlas.suggest || [])) {
           const k = nameKeyOf(a.name);
           if (!k || known.has(k) || recent.has(k)) continue;
-          scan.suggested.push({ name: a.name, at: a.at || new Date().toISOString(), src: 'atlas' });
+          scan.suggested.push({ name: a.name, yahoo: a.yahoo || null, at: a.at || new Date().toISOString(), src: 'atlas' });
           recent.add(k);
           added++;
         }
@@ -397,117 +346,59 @@ const today = () => new Date().toISOString().slice(0, 10);
     } catch (e) { console.log('Atlas-Vorschläge nicht lesbar:', e.message); }
   }
 
-  if (pearlDue && candidates.length) {
+  // Nur offene Atlas-Vorschläge prüfen — mit dem Yahoo-Symbol aus Atlas, ohne
+  // Gemini. Alte App-Vorschläge ohne Atlas-Herkunft werden still abgehakt.
+  if (pearlDue && Array.isArray(scan.suggested) && scan.suggested.length) {
     try {
-      // Erst die offenen Vorschläge aus der App (noch nicht geprüft), dann reihum.
-      // Ein Vorschlag, der nicht (mehr) in der Kandidatenliste steht, wird trotzdem
-      // geprüft — die Liste wurde früher vorne gekürzt und verlor so Vorschläge.
-      const candByKey = {};
-      for (const c of candidates) {
-        const k = nameKeyOf(c.replace(/\s*\([^)]*\)\s*$/, ''));
-        if (!(k in candByKey)) candByKey[k] = c;
-      }
-      const prio = [];
-      for (const sg of (scan.suggested || [])) {
-        if (!sg || sg.checkedAt || !sg.name) continue;
-        const c = candByKey[nameKeyOf(sg.name)] || sg.name;
-        if (!prio.includes(c)) prio.push(c);
-        if (prio.length >= SUGG_BUDGET) break;
-      }
-      const n = candidates.length;
-      const start = (scan.candCursor || 0) % n;
-      const slice = prio.slice();
-      let taken = 0;
-      for (let i = 0; slice.length < Math.max(CAND_BUDGET, prio.length) && i < n; i++) {
-        const c = candidates[(start + i) % n];
-        taken = i + 1;
-        if (!slice.includes(c)) slice.push(c);
-      }
-      scan.candCursor = (start + taken) % n;
-      if (prio.length) console.log(`Vorschläge aus der App zuerst: ${prio.join(', ')}`);
-      const outcome = {};   // Kandidat -> 'perle' | 'abgelehnt' | 'ohne Sektor' | 'unbekannt'
-
-      // Gemini-Metadaten (Sektor/Yahoo/Name) holen — optional, scheitert bei 503 still.
-      let hits = [];
-      if (GEMINI_KEY && geminiBudgetLeft()) {
-        useGemini();
-        try { hits = await checkCandidates(GEMINI_KEY, slice); }
-        catch (e) { noteGeminiError(e); console.error('Gemini-Kandidatencheck fehlgeschlagen:', e.message); }
-      }
-      const byKey = {};
-      hits.forEach(h => { byKey[nameKeyOf(h.name)] = h; if (h.ticker) byKey[h.ticker.toUpperCase()] = h; });
-
-      // Aus jedem Kandidaten-String Name + (Ticker) ziehen.
-      let kept = 0, tried = 0;
-      for (const cand of slice) {
-        const m = cand.match(/^(.*?)\s*\(([^)]+)\)\s*$/);
-        const name = (m ? m[1] : cand).trim();
-        const ticker = (m ? m[2] : '').trim().toUpperCase();
-        const meta = byKey[ticker] || byKey[nameKeyOf(name)] || {};
-        const yahoo = meta.yahoo || (/\.[A-Z]+$/.test(ticker) ? ticker : null);
-        const probe = { ticker: meta.ticker || ticker || name, name, yahoo, sector: meta.sector,
-                        ratingCounts: meta.ratingCounts, countsBad: meta.countsBad };
-        if (!probe.ticker) { outcome[cand] = 'unbekannt'; continue; }
-        tried++;
-        const v = await verifyStock(probe);
-        if (process.env.GEMINI_DEBUG) console.log(`  [verify] ${probe.ticker}: ${v.ok ? 'OK ('+v.verifiedSource+')' : 'raus ('+v.reason+')'}`);
-
-        // Sektor IMMER bestimmen — auch für abgelehnte Kandidaten.
-        // Bisher wurde bei !v.ok sofort abgebrochen, sodass geprüfte, aber nicht
-        // 100 % Buy bewertete Titel NIRGENDS gezählt wurden. Damit fehlten sie im
-        // Nenner der Trefferquote: nur Finnhubs Ablehnungen landeten dort, Geminis
-        // nicht. Die Quote war dadurch systematisch zu hoch.
-        let sector = meta.sector;
-        const symForSector = yahoo || (/^[A-Z]{1,5}$/.test(ticker) ? ticker : null);
-        if (!sector && symForSector) { const info = await fetchSectorOf(symForSector); sector = info ? sectorForFinnhub(info.industry || info.sector) : null; }
-
-        if (!v.ok) {
-          // Geprüft und durchgefallen -> als geprüfte Aktie des Sektors zählen.
-          // Je Ticker nur EINMAL, damit wiederholte Prüfungen desselben Kandidaten
-          // die Quote nicht verwässern.
-          noteRejected({ ticker: probe.ticker, sector });
-          outcome[cand] = 'abgelehnt';
-          continue;
-        }
-        if (!sector) { outcome[cand] = 'ohne Sektor'; continue; }   // ohne Sektor nicht aufnehmen
-        const counts = v.counts || meta.ratingCounts;
-        const analysts = v.analysts ?? meta.analysts;
-        db[probe.ticker] = {
-          ...db[probe.ticker],
-          ticker: probe.ticker, name, yahoo: yahoo || symForSector || null, sector,
-          buyPct: 100, ratingCounts: counts, analysts,
-          strongBuyPct: counts ? Math.round((counts.buy / analysts) * 100) : null,
-          via: 'gemini', source: v.verifiedSource,
-          verifiedAt: today(), verifiedSource: v.verifiedSource,
-          seen: db[probe.ticker]?.seen || today(),
-        };
-        kept++;
-        outcome[cand] = 'perle';
-      }
-      // Geprüfte Vorschläge abhaken (mit Ergebnis), damit sie nicht jeden Lauf vorn stehen.
       const stamp = new Date().toISOString();
-      for (const sg of (scan.suggested || [])) {
-        if (!sg || sg.checkedAt) continue;
-        const c = candByKey[nameKeyOf(sg.name)] || sg.name;
-        if (prio.includes(c) && outcome[c]) { sg.checkedAt = stamp; sg.result = outcome[c]; }
+      for (const sg of scan.suggested) {
+        if (sg && !sg.checkedAt && sg.src !== 'atlas') { sg.checkedAt = stamp; sg.result = 'nur Atlas'; }
       }
-      if (Array.isArray(scan.suggested) && scan.suggested.length > 120) {
-        // Offene behalten (App-Vorschläge vorn), von den geprüften die jüngsten.
+      const todo = scan.suggested.filter(sg => sg && !sg.checkedAt && sg.src === 'atlas').slice(0, SUGG_BUDGET);
+      let kept = 0;
+      for (const sg of todo) {
+        const yahoo = sg.yahoo || null;
+        if (!yahoo) { sg.checkedAt = stamp; sg.result = 'unbekannt'; continue; }
+        // Ticker = Yahoo-Symbol (eindeutig, nennt die Börse; die Dubletten-Stufe
+        // unten fängt dieselbe Firma unter anderer Schreibweise ab).
+        const ticker = yahoo.toUpperCase();
+        const v = await verifyStock({ ticker, name: sg.name, yahoo });
+        const info = await fetchSectorOf(yahoo);
+        const sector = info ? sectorForFinnhub(info.industry || info.sector) : null;
+        sg.checkedAt = stamp;
+        if (!v.ok) { noteRejected({ ticker, sector }); sg.result = 'abgelehnt'; continue; }
+        if (!sector) { sg.result = 'ohne Sektor'; continue; }
+        const counts = v.counts;
+        const analysts = v.analysts;
+        db[ticker] = {
+          ...db[ticker],
+          ticker, name: sg.name, yahoo, sector,
+          buyPct: 100, ratingCounts: counts, analysts,
+          strongBuyPct: counts && analysts ? Math.round((counts.buy / analysts) * 100) : null,
+          via: 'atlas', source: v.verifiedSource,
+          verifiedAt: today(), verifiedSource: v.verifiedSource,
+          seen: db[ticker]?.seen || today(),
+        };
+        sg.result = 'perle';
+        kept++;
+      }
+      if (scan.suggested.length > 200) {
         const open = scan.suggested.filter(sg => sg && !sg.checkedAt);
         const done = scan.suggested.filter(sg => sg && sg.checkedAt);
-        scan.suggested = [...open, ...done].slice(0, 120);
+        scan.suggested = [...open, ...done.slice(-Math.max(0, 200 - open.length))];
       }
-      console.log(`Kandidaten: ${slice.length} im Slice, ${tried} geprüft, ${kept} nach Multi-Quellen-Konsens aufgenommen.`);
-    } catch (e) { console.error('Kandidatenprüfung fehlgeschlagen:', e.message); }
+      console.log(`Atlas-Vorschläge: ${todo.length} geprüft, ${kept} als Perle aufgenommen.`);
+    } catch (e) { console.error('Prüfung der Atlas-Vorschläge fehlgeschlagen:', e.message); }
   }
 
-  /* 2b2) Bestehende Gemini-Perlen RE-VALIDIEREN — nur 1× pro WOCHE je Perle.
+  /* 2b2) Bestehende Perlen RE-VALIDIEREN — nur 1× pro WOCHE je Perle, nur über
+     die harten, kostenlosen Quellen (kein Gemini mehr, seit 2026-12-02).
      Analysten-Kaufempfehlungen ändern sich langsam; häufiger zu prüfen wäre
      verschwendetes Kontingent. Nur Perlen ohne/mit >7 Tage altem recheckAt. */
   const RECHECK_AGE = 7 * 86400000;
-  if (GEMINI_KEY && pearlDue && geminiBudgetLeft()) {
+  if (pearlDue) {
     const allDue = Object.values(db)
-      .filter(s => s.via && s.via.startsWith('gemini'))
+      .filter(s => s.via && (s.via.startsWith('gemini') || s.via === 'atlas'))
       // GERADE in diesem Lauf gegengeprüfte (verifiedAt = heute) NICHT erneut prüfen —
       // sonst löscht ein zufällig leerer Zweit-Call die frisch aufgenommene Perle sofort.
       .filter(s => s.verifiedAt !== today())
@@ -519,7 +410,7 @@ const today = () => new Date().toISOString().slice(0, 10);
     const ROUNDS = Number(process.env.RECHECK_ROUNDS || 3);       // Batches pro Lauf (Paid Tier -> schnellerer Abbau des Rückstands)
     const MAX_MISS = Number(process.env.RECHECK_MAX_MISS || 3);
     let checked = 0, dropped = 0, round = 0;
-    while (round < ROUNDS && geminiBudgetLeft()) {
+    while (round < ROUNDS) {
       const due = allDue.slice(round * BATCH, round * BATCH + BATCH);
       if (!due.length) break;
       round++;
@@ -547,7 +438,7 @@ const today = () => new Date().toISOString().slice(0, 10);
           }
           checked++;
         }
-      } catch (e) { noteGeminiError(e); console.error('Re-Validierung fehlgeschlagen:', e.message); break; }
+      } catch (e) { console.error('Re-Validierung fehlgeschlagen:', e.message); break; }
     }
     if (checked) console.log(`Re-Validierung: ${checked} geprüft (${round} Batches), ${dropped} entfernt, ${Math.max(0, allDue.length - checked)} verbleibend.`);
     else console.log('Re-Validierung: keine Perle fällig.');
@@ -814,7 +705,7 @@ const today = () => new Date().toISOString().slice(0, 10);
   const out = {
     updated: today(),
     updatedAt: new Date().toISOString(),
-    source: [FINNHUB_KEY && 'Finnhub', GEMINI_KEY && 'Gemini (Websuche & Analyse)'].filter(Boolean).join(' · '),
+    source: ['Atlas', 'Yahoo', FINNHUB_KEY && 'Finnhub', GEMINI_KEY && 'Gemini (Schlagzeilen)'].filter(Boolean).join(' · '),
     sectors: SECTORS,
     regions: REGIONS,
     bars30,
