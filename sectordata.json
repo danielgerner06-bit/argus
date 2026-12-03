@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T14:35:50.312Z",
+  "updatedAt": "2026-12-03T15:00:49.870Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,15 +153,15 @@
     },
     {
       "id": "ai_semi",
-      "perf": -7.57,
-      "avg30": 4.15,
-      "perf6m": -28.96
+      "perf": -7,
+      "avg30": 4.16,
+      "perf6m": -28.52
     },
     {
       "id": "hardware",
-      "perf": -6.67,
+      "perf": -6.21,
       "avg30": 1.58,
-      "perf6m": -16.05
+      "perf6m": -15.64
     },
     {
       "id": "comm",
@@ -171,9 +171,9 @@
     },
     {
       "id": "health",
-      "perf": -1.2,
+      "perf": -1.12,
       "avg30": 1.73,
-      "perf6m": 23.61
+      "perf6m": 23.71
     },
     {
       "id": "finance",
@@ -189,9 +189,9 @@
     },
     {
       "id": "cons_def",
-      "perf": 1.63,
-      "avg30": 1.49,
-      "perf6m": 10.78
+      "perf": 1.85,
+      "avg30": 1.5,
+      "perf6m": 11.01
     },
     {
       "id": "industrial",
@@ -201,15 +201,15 @@
     },
     {
       "id": "energy",
-      "perf": -5.85,
+      "perf": -6.05,
       "avg30": 3.28,
-      "perf6m": 7.84
+      "perf6m": 7.61
     },
     {
       "id": "materials",
-      "perf": -2.07,
+      "perf": -1.97,
       "avg30": 1.37,
-      "perf6m": 0.06
+      "perf6m": 0.15
     },
     {
       "id": "utilities",
@@ -219,9 +219,9 @@
     },
     {
       "id": "realestate",
-      "perf": 0.02,
+      "perf": 0.34,
       "avg30": 0.79,
-      "perf6m": 0.32
+      "perf6m": 0.64
     }
   ],
   "bars30Region": [
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -1.61,
+      "perf": -1.46,
       "avg30": 0.51,
-      "perf6m": -3.1
+      "perf6m": -2.96
     },
     {
       "id": "germany",
@@ -257,9 +257,9 @@
     },
     {
       "id": "em",
-      "perf": -1.54,
-      "avg30": 0.98,
-      "perf6m": -13.96
+      "perf": -1.45,
+      "avg30": 0.99,
+      "perf6m": -13.88
     },
     {
       "id": "apac",
@@ -13425,5 +13425,6 @@
       }
     ]
   },
-  "blacklist": {}
+  "blacklist": {},
+  "yahooAt": "2026-12-03T15:00:49.870Z"
 }
