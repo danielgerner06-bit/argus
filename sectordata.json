@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-02",
-  "updatedAt": "2026-12-03T03:00:49.914Z",
+  "updatedAt": "2026-12-03T04:00:49.796Z",
   "source": "Finnhub · Gemini (Websuche & Analyse)",
   "sectors": [
     {
@@ -6824,8 +6824,8 @@
       "verifiedAt": "2026-11-29",
       "verifiedSource": "yahoo",
       "seen": "2026-11-28",
-      "perf6m": -53.39,
-      "perf6mAt": "2026-11-28",
+      "perf6m": -47.06,
+      "perf6mAt": "2026-12-03",
       "perf1mBefore": -39.62,
       "pe": 32.1,
       "eps": 8.12,
@@ -9430,5 +9430,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-03T03:00:49.914Z"
+  "yahooAt": "2026-12-03T04:00:49.796Z"
 }
