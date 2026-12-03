@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T14:00:49.874Z",
+  "updatedAt": "2026-12-03T14:25:42.277Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -5952,6 +5952,69 @@
       "sektorHitAtAdd": 1.1466
     },
     {
+      "ticker": "DAN.MI",
+      "name": "Danieli & C. Officine Meccaniche S.p.A.",
+      "yahoo": "DAN.MI",
+      "sector": "industrial",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 4,
+        "outperform": 3,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 7,
+      "strongBuyPct": 57,
+      "via": "atlas",
+      "source": "stockanalysis+yahoo",
+      "verifiedAt": "2026-12-03",
+      "verifiedSource": "stockanalysis+yahoo",
+      "seen": "2026-12-03",
+      "perf6m": -28.61,
+      "perf6mAt": "2026-12-03",
+      "perf1mBefore": 1.92,
+      "upside": 33,
+      "pe": 16.7,
+      "eps": 3.21,
+      "div": 0.6,
+      "factors": {
+        "forwardPe": 12.82,
+        "priceToBook": 1.34,
+        "priceToSales": 0.97,
+        "evEbitda": null,
+        "evRevenue": null,
+        "grossMargin": 53.47,
+        "operatingMargin": 5.76,
+        "profitMargin": 6.01,
+        "ebitdaMargin": 8.24,
+        "roe": 8.04,
+        "roa": 1.68,
+        "revenueGrowth": -4.8,
+        "earningsGrowth": null,
+        "earningsQGrowth": 4.8,
+        "debtToEquity": 29.4,
+        "currentRatio": 1.43,
+        "quickRatio": 0.72,
+        "payoutRatio": 9.65,
+        "heldInsiders": 68.22,
+        "heldInstitutions": 11.54,
+        "marketCap": 3736699136,
+        "beta": 1.18,
+        "distTo52High": -30.84,
+        "pos52Band": 22.3,
+        "distTo50dma": 4.25,
+        "distTo200dma": -13.68,
+        "recMean": 1.43,
+        "targetSpread": 22.5
+      },
+      "enrichAt": "2026-12-03",
+      "sektorPsi": 0.0265,
+      "sektorHit": 1.3433,
+      "sektorPsiAtAdd": 0.0265,
+      "sektorHitAtAdd": 1.3433
+    },
+    {
       "ticker": "CWC",
       "name": "CEWE Stiftung & Co. KGaA",
       "yahoo": "CWC.DE",
@@ -10322,69 +10385,6 @@
       "sektorHit": 0.2232,
       "sektorPsiAtAdd": 0.0078,
       "sektorHitAtAdd": 0.2232
-    },
-    {
-      "ticker": "DAN.MI",
-      "name": "Danieli & C. Officine Meccaniche S.p.A.",
-      "yahoo": "DAN.MI",
-      "sector": "industrial",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 4,
-        "outperform": 3,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 7,
-      "strongBuyPct": 57,
-      "via": "atlas",
-      "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-03",
-      "verifiedSource": "stockanalysis+yahoo",
-      "seen": "2026-12-03",
-      "perf6m": -28.61,
-      "perf6mAt": "2026-12-03",
-      "perf1mBefore": 1.92,
-      "upside": 33,
-      "pe": 16.7,
-      "eps": 3.21,
-      "div": 0.6,
-      "factors": {
-        "forwardPe": 12.82,
-        "priceToBook": 1.34,
-        "priceToSales": 0.97,
-        "evEbitda": null,
-        "evRevenue": null,
-        "grossMargin": 53.47,
-        "operatingMargin": 5.76,
-        "profitMargin": 6.01,
-        "ebitdaMargin": 8.24,
-        "roe": 8.04,
-        "roa": 1.68,
-        "revenueGrowth": -4.8,
-        "earningsGrowth": null,
-        "earningsQGrowth": 4.8,
-        "debtToEquity": 29.4,
-        "currentRatio": 1.43,
-        "quickRatio": 0.72,
-        "payoutRatio": 9.65,
-        "heldInsiders": 68.22,
-        "heldInstitutions": 11.54,
-        "marketCap": 3736699136,
-        "beta": 1.18,
-        "distTo52High": -30.84,
-        "pos52Band": 22.3,
-        "distTo50dma": 4.25,
-        "distTo200dma": -13.68,
-        "recMean": 1.43,
-        "targetSpread": 22.5
-      },
-      "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0265,
-      "sektorHit": 1.3433,
-      "sektorPsiAtAdd": 0.0265,
-      "sektorHitAtAdd": 1.3433
     }
   ],
   "psiHistory": [
@@ -11423,27 +11423,27 @@
   "news": {
     "items": [
       {
-        "text": "Bitcoin bricht wegen Quanten-Sicherheits sorgen um 13% ein",
+        "text": "Bitcoin bricht um 13 Prozent ein wegen Quantensicherheit",
         "stamp": "03.12.26"
       },
       {
-        "text": "Strompreis in Deutschland steigt auf Rekordhoch",
+        "text": "Nvidia-Chips für KI im Iran-Angriff auf USA genutzt",
         "stamp": "03.12.26"
       },
       {
-        "text": "Salesforce-Aktie bricht nach schwachem Ausblick um 10% ein",
+        "text": "Salesforce-Aktie stürzt nach schwachem Ausblick um 10 Prozent ab",
         "stamp": "03.12.26"
       },
       {
-        "text": "Ford ruft 700.000 SUVs wegen Abgasen im Innenraum zurück",
+        "text": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbung",
         "stamp": "03.12.26"
       },
       {
-        "text": "Kryptowährung: Bitcoin fällt auf Zwei-Jahres-Tief",
+        "text": "Lockheed Martin stellt günstigere Rakete für Waffenbestände vor",
         "stamp": "03.12.26"
       },
       {
-        "text": "US-Kongress stimmt über Ausschluss chinesischer Automobiler ab",
+        "text": "Ifo-Umfrage: Stimmung in deutscher Autoindustrie verschlechtert sich",
         "stamp": "03.12.26"
       }
     ],
@@ -11899,7 +11899,7 @@
       "ai_semi": 915,
       "realestate": 417
     },
-    "heavyAt": "2026-12-03T12:28:22.534Z",
+    "heavyAt": "2026-12-03T14:25:29.845Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-03",
@@ -13425,6 +13425,5 @@
       }
     ]
   },
-  "blacklist": {},
-  "yahooAt": "2026-12-03T14:00:49.874Z"
+  "blacklist": {}
 }
