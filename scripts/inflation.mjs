@@ -130,7 +130,10 @@ export async function fetchInflationForecast(key, year) {
   ].join('\n');
 
   const raw = await gen(key, prompt);
-  if (/RATE\s*=\s*NONE/i.test(raw)) throw new Error('keine Prognose in den Meldungen');
+  if (/RATE\s*=\s*NONE/i.test(raw)) {
+    console.log('Inflation: Titel ohne Jahresprognose —\n' + news.slice(0, 25).map(x => `  ${day(x.ms)}: ${x.title}`).join('\n'));
+    throw new Error('keine Prognose in den Meldungen');
+  }
   const m = /RATE\s*=\s*([0-9]+(?:[.,][0-9]+)?)/i.exec(raw);
   if (!m) throw new Error('keine Rate erkannt: ' + raw.slice(0, 160));
   const rate = parseFloat(m[1].replace(',', '.'));
