@@ -229,9 +229,10 @@ const today = () => new Date().toISOString().slice(0, 10);
      veralten schnell, und am Wochenende passiert weiterhin genug, das die App
      im Cockpit anzeigen soll. */
   let news = prev?.news || null;
-  if (GEMINI_KEY && pearlDue && geminiBudgetLeft()) {
-    useGemini();
-    try { news = await buildNews(GEMINI_KEY); console.log(`News: ${news.items.length} Schlagzeilen.`); }
+  // Läuft auch OHNE Key (dann die Feed-Titel direkt).
+  if (pearlDue) {
+    if (GEMINI_KEY && geminiBudgetLeft()) useGemini();
+    try { news = await buildNews(GEMINI_KEY && !geminiDailyDead ? GEMINI_KEY : null); console.log(`News: ${news.items.length} Schlagzeilen.`); }
     catch (e) { noteGeminiError(e); console.error('News fehlgeschlagen, behalte alte:', e.message); }
   }
 
@@ -259,7 +260,10 @@ const today = () => new Date().toISOString().slice(0, 10);
   let inflation = prev?.inflation || null;
   {
     const inflYear = new Date().getFullYear();
-    if (GEMINI_KEY && heavyDue && geminiBudgetLeft() && inflationDue(prev, inflYear)) {
+    // Abgeschaltet (2026-12-03): die Prognose braucht Geminis Websuche, die im
+    // Gratis-Kontingent nicht frei ist. Der zuletzt gespeicherte Wert bleibt.
+    // Mit einem bezahlten Schlüssel: INFLATION_SEARCH=1 setzen.
+    if (process.env.INFLATION_SEARCH === '1' && GEMINI_KEY && heavyDue && geminiBudgetLeft() && inflationDue(prev, inflYear)) {
       useGemini();
       try {
         inflation = await fetchInflationForecast(GEMINI_KEY, inflYear);
