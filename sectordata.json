@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T14:25:42.277Z",
+  "updatedAt": "2026-12-03T14:28:15.141Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -11423,15 +11423,19 @@
   "news": {
     "items": [
       {
-        "text": "Bitcoin bricht um 13 Prozent ein wegen Quantensicherheit",
+        "text": "Bitcoin bricht um 13 Prozent wegen Quantensorgen ein",
         "stamp": "03.12.26"
       },
       {
-        "text": "Nvidia-Chips für KI im Iran-Angriff auf USA genutzt",
+        "text": "Salesforce-Aktie sinkt um 10 Prozent nach schwacher Prognose",
         "stamp": "03.12.26"
       },
       {
-        "text": "Salesforce-Aktie stürzt nach schwachem Ausblick um 10 Prozent ab",
+        "text": "Russland fordert Diplomaten zum Verlassen von Kiew auf",
+        "stamp": "03.12.26"
+      },
+      {
+        "text": "Microsoft-Abfindungsangebot für 60.000 Mitarbeiter läuft aus",
         "stamp": "03.12.26"
       },
       {
@@ -11439,11 +11443,7 @@
         "stamp": "03.12.26"
       },
       {
-        "text": "Lockheed Martin stellt günstigere Rakete für Waffenbestände vor",
-        "stamp": "03.12.26"
-      },
-      {
-        "text": "Ifo-Umfrage: Stimmung in deutscher Autoindustrie verschlechtert sich",
+        "text": "Tesla und SpaceX vor möglicher Mega-Fusion",
         "stamp": "03.12.26"
       }
     ],
@@ -11899,7 +11899,7 @@
       "ai_semi": 915,
       "realestate": 417
     },
-    "heavyAt": "2026-12-03T14:25:29.845Z",
+    "heavyAt": "2026-12-03T14:27:53.148Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-03",
