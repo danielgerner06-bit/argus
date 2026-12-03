@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T16:00:49.888Z",
+  "updatedAt": "2026-12-03T17:00:50.012Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -171,9 +171,9 @@
     },
     {
       "id": "health",
-      "perf": -1.75,
+      "perf": -1.67,
       "avg30": 1.73,
-      "perf6m": 22.92
+      "perf6m": 23.02
     },
     {
       "id": "finance",
@@ -189,9 +189,9 @@
     },
     {
       "id": "cons_def",
-      "perf": 1.9,
+      "perf": 2.06,
       "avg30": 1.5,
-      "perf6m": 11.07
+      "perf6m": 11.24
     },
     {
       "id": "industrial",
@@ -201,9 +201,9 @@
     },
     {
       "id": "energy",
-      "perf": -6.14,
+      "perf": -6,
       "avg30": 3.28,
-      "perf6m": 7.51
+      "perf6m": 7.67
     },
     {
       "id": "materials",
@@ -219,29 +219,29 @@
     },
     {
       "id": "realestate",
-      "perf": 0.05,
+      "perf": 0.14,
       "avg30": 0.79,
-      "perf6m": 0.34
+      "perf6m": 0.44
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -2.05,
+      "perf": -2.03,
       "avg30": 0.75,
-      "perf6m": -2.41
+      "perf6m": -2.38
     },
     {
       "id": "europe",
-      "perf": -1.42,
+      "perf": -1.41,
       "avg30": 0.51,
-      "perf6m": -2.91
+      "perf6m": -2.9
     },
     {
       "id": "germany",
-      "perf": -3.8,
+      "perf": -3.73,
       "avg30": -0.01,
-      "perf6m": -6.06
+      "perf6m": -5.99
     },
     {
       "id": "japan",
@@ -281,9 +281,9 @@
     },
     {
       "id": "world",
-      "perf": -1.97,
-      "avg30": 0.7,
-      "perf6m": -2.64
+      "perf": -1.83,
+      "avg30": 0.71,
+      "perf6m": -2.49
     }
   ],
   "topStocks": [
@@ -13426,5 +13426,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-03T16:00:49.888Z"
+  "yahooAt": "2026-12-03T17:00:50.012Z"
 }
