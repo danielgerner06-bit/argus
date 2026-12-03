@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T14:33:16.910Z",
+  "updatedAt": "2026-12-03T14:35:50.312Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,15 +153,15 @@
     },
     {
       "id": "ai_semi",
-      "perf": -8.02,
+      "perf": -7.57,
       "avg30": 4.15,
-      "perf6m": -29.31
+      "perf6m": -28.96
     },
     {
       "id": "hardware",
-      "perf": -6.96,
+      "perf": -6.67,
       "avg30": 1.58,
-      "perf6m": -16.31
+      "perf6m": -16.05
     },
     {
       "id": "comm",
@@ -171,9 +171,9 @@
     },
     {
       "id": "health",
-      "perf": -0.76,
+      "perf": -1.2,
       "avg30": 1.73,
-      "perf6m": 24.15
+      "perf6m": 23.61
     },
     {
       "id": "finance",
@@ -189,9 +189,9 @@
     },
     {
       "id": "cons_def",
-      "perf": 1.71,
+      "perf": 1.63,
       "avg30": 1.49,
-      "perf6m": 10.86
+      "perf6m": 10.78
     },
     {
       "id": "industrial",
@@ -201,15 +201,15 @@
     },
     {
       "id": "energy",
-      "perf": -5.65,
+      "perf": -5.85,
       "avg30": 3.28,
-      "perf6m": 8.07
+      "perf6m": 7.84
     },
     {
       "id": "materials",
-      "perf": -1.97,
+      "perf": -2.07,
       "avg30": 1.37,
-      "perf6m": 0.15
+      "perf6m": 0.06
     },
     {
       "id": "utilities",
@@ -219,9 +219,9 @@
     },
     {
       "id": "realestate",
-      "perf": 0.13,
+      "perf": 0.02,
       "avg30": 0.79,
-      "perf6m": 0.43
+      "perf6m": 0.32
     }
   ],
   "bars30Region": [
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -1.62,
+      "perf": -1.61,
       "avg30": 0.51,
-      "perf6m": -3.12
+      "perf6m": -3.1
     },
     {
       "id": "germany",
@@ -257,9 +257,9 @@
     },
     {
       "id": "em",
-      "perf": -1.72,
+      "perf": -1.54,
       "avg30": 0.98,
-      "perf6m": -14.12
+      "perf6m": -13.96
     },
     {
       "id": "apac",
@@ -275,9 +275,9 @@
     },
     {
       "id": "latam",
-      "perf": -2.45,
-      "avg30": 0.47,
-      "perf6m": -9.39
+      "perf": -2.65,
+      "avg30": 0.45,
+      "perf6m": -8.11
     },
     {
       "id": "world",
@@ -318,7 +318,7 @@
       "eps": -0.49,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -386,7 +386,7 @@
       "eps": 4.55,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -451,7 +451,7 @@
       "eps": -0.11,
       "div": 9.56,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0162,
+      "sektorPsi": 0.0169,
       "sektorPsiAtAdd": 0.0076,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -516,7 +516,7 @@
       "eps": 4.55,
       "div": 3.11,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorPsiAtAdd": 0.0031,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -581,7 +581,7 @@
       "eps": 0.03,
       "div": 3.16,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorPsiAtAdd": 0.0082,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -675,7 +675,7 @@
         "targetSpread": 90.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.0273,
       "sektorHitAtAdd": 0.664,
@@ -711,7 +711,7 @@
       "eps": 0.67,
       "div": 0,
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.0344,
       "recheckAt": "2026-11-30",
       "miss": 0,
@@ -839,7 +839,7 @@
       "eps": 0.46,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorPsiAtAdd": 0.0019,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -967,7 +967,7 @@
       "eps": -0.42,
       "div": 0,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorPsiAtAdd": 0.0037,
       "recheckAt": "2026-11-30",
       "miss": 0,
@@ -1062,7 +1062,7 @@
         "targetSpread": 35.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995
@@ -1094,7 +1094,7 @@
       "pe": null,
       "div": 2.29,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.015,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -1189,7 +1189,7 @@
         "targetSpread": 111
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.02,
       "sektorHitAtAdd": 0.5698,
@@ -1316,7 +1316,7 @@
         "targetSpread": 61
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
@@ -1352,7 +1352,7 @@
       "eps": 0.11,
       "div": 0,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.007,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -1447,7 +1447,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0345,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -1512,7 +1512,7 @@
         "targetSpread": 69
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.1097,
       "sektorHitAtAdd": 0.8525
@@ -1545,7 +1545,7 @@
       "eps": 336.09,
       "div": 0.41,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorPsiAtAdd": 0.0133,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -1639,7 +1639,7 @@
         "targetSpread": 54.7
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.4415
@@ -1672,7 +1672,7 @@
       "eps": 1.83,
       "div": 2.47,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorPsiAtAdd": 0.0078,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -1767,7 +1767,7 @@
         "targetSpread": 20.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0122,
       "sektorHitAtAdd": 0.5456,
@@ -1802,7 +1802,7 @@
       "eps": 2.59,
       "div": 5.04,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.004,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -1960,7 +1960,7 @@
         "targetSpread": 98.6
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorHit": 0.2897,
       "sektorPsiAtAdd": 0.0016,
       "sektorHitAtAdd": 0.1026,
@@ -2090,7 +2090,7 @@
         "targetSpread": 79.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.1512,
       "sektorHitAtAdd": 1.1742
@@ -2153,7 +2153,7 @@
         "targetSpread": 35
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.034,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -2411,7 +2411,7 @@
         "targetSpread": 40.8
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorPsiAtAdd": 0.0016,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -2475,7 +2475,7 @@
         "targetSpread": 36.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorHit": 0.2897,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.2016,
@@ -2540,7 +2540,7 @@
         "targetSpread": 60.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.1263,
       "sektorHitAtAdd": 0.981
@@ -2602,7 +2602,7 @@
         "targetSpread": 60.3
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5534,
@@ -2637,7 +2637,7 @@
       "eps": 31.17,
       "div": 3.32,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorPsiAtAdd": 0.0017,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -2732,7 +2732,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.093,
       "sektorHitAtAdd": 0.7223
@@ -2795,7 +2795,7 @@
         "targetSpread": 71.7
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.143,
       "sektorHitAtAdd": 1.1104
@@ -2857,7 +2857,7 @@
         "targetSpread": 43.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942
@@ -2920,7 +2920,7 @@
         "targetSpread": 66.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.118,
       "sektorHitAtAdd": 0.9168
@@ -2982,7 +2982,7 @@
         "targetSpread": 32.7
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0066,
       "sektorHitAtAdd": 0.4397,
@@ -3047,7 +3047,7 @@
         "targetSpread": 43
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.4415
@@ -3109,7 +3109,7 @@
         "targetSpread": 46.7
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.7922
@@ -3142,7 +3142,7 @@
       "eps": 0.11,
       "div": 0,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -3301,7 +3301,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0167,
       "sektorHitAtAdd": 0.672
@@ -3363,7 +3363,7 @@
         "targetSpread": 31.9
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0105,
       "sektorHitAtAdd": 0.7231,
@@ -3428,7 +3428,7 @@
         "targetSpread": 57.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
@@ -3493,7 +3493,7 @@
         "targetSpread": 82.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.1097,
       "sektorHitAtAdd": 0.8525
@@ -3556,7 +3556,7 @@
         "targetSpread": 28.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0037,
       "sektorHitAtAdd": 0.2661,
@@ -3621,7 +3621,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorHit": 0.4988,
       "sektorPsiAtAdd": 0.0406,
       "sektorHitAtAdd": 0.381,
@@ -3656,7 +3656,7 @@
       "eps": 1.08,
       "div": 3.43,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorPsiAtAdd": 0.008,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -3750,7 +3750,7 @@
         "targetSpread": 50
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.01,
       "sektorHitAtAdd": 0.6828,
@@ -3815,7 +3815,7 @@
         "targetSpread": 7.9
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5534,
@@ -3944,7 +3944,7 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorHit": 0.2232,
       "sektorPsiAtAdd": 0.0024,
       "sektorHitAtAdd": 0.2417,
@@ -4074,7 +4074,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0036,
       "sektorHitAtAdd": 0.3129,
@@ -4139,7 +4139,7 @@
         "targetSpread": 28.6
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3324,
@@ -4204,7 +4204,7 @@
         "targetSpread": 27.5
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0104,
       "sektorHitAtAdd": 0.7684,
@@ -4269,7 +4269,7 @@
         "targetSpread": 54.7
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.0246,
       "sektorHitAtAdd": 0.598,
@@ -4334,7 +4334,7 @@
         "targetSpread": 85.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1905,
@@ -4461,7 +4461,7 @@
         "targetSpread": 23.3
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3378,
@@ -4495,7 +4495,7 @@
       "pe": null,
       "div": 4.98,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0123,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -4560,7 +4560,7 @@
       "eps": 0.84,
       "div": 0,
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorPsiAtAdd": 0.0045,
       "recheckAt": "2026-11-27",
       "miss": 0,
@@ -4655,7 +4655,7 @@
         "targetSpread": 7.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0027,
       "sektorHitAtAdd": 0.1961,
@@ -4720,7 +4720,7 @@
         "targetSpread": 21.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.143,
       "sektorHitAtAdd": 1.1104
@@ -4783,7 +4783,7 @@
         "targetSpread": 23.2
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorHit": 0.2897,
       "sektorPsiAtAdd": 0.0074,
       "sektorHitAtAdd": 0.2472,
@@ -4848,7 +4848,7 @@
         "targetSpread": 47.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0081,
       "sektorHitAtAdd": 0.5013,
@@ -4913,7 +4913,7 @@
         "targetSpread": 16.9
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.0013,
       "sektorHitAtAdd": 0.118,
@@ -4948,7 +4948,7 @@
       "eps": 15.84,
       "div": 0.58,
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorPsiAtAdd": 0.0112,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -5043,7 +5043,7 @@
         "targetSpread": 18.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.0045,
       "sektorHitAtAdd": 0.2093
@@ -5106,7 +5106,7 @@
         "targetSpread": 16.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0212,
       "sektorHitAtAdd": 0.8521
@@ -5139,7 +5139,7 @@
       "eps": 166.94,
       "div": 3.24,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.0052,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5234,7 +5234,7 @@
         "targetSpread": 3.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
@@ -5269,7 +5269,7 @@
       "eps": 0.55,
       "div": 5.44,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorPsiAtAdd": 0.0071,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -5333,7 +5333,7 @@
       "pe": null,
       "div": 1.52,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0102,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5428,7 +5428,7 @@
         "targetSpread": 47.5
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0057,
       "sektorHitAtAdd": 0.3778,
@@ -5493,7 +5493,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorHit": 0.722,
       "sektorPsiAtAdd": 0.0064,
       "sektorHitAtAdd": 0.6158,
@@ -5528,7 +5528,7 @@
       "eps": 1.93,
       "div": 6.63,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorPsiAtAdd": 0.0047,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5623,7 +5623,7 @@
         "targetSpread": 4.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0073,
       "sektorHitAtAdd": 0.3576
@@ -5721,7 +5721,7 @@
       "eps": 1.85,
       "div": 2.62,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.025,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -5786,7 +5786,7 @@
       "eps": 23.76,
       "div": 4.46,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorPsiAtAdd": 0.004,
       "recheckAt": "2026-12-02",
       "miss": 0,
@@ -5881,7 +5881,7 @@
         "targetSpread": 105.8
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorHit": 0.722,
       "sektorPsiAtAdd": 0.1116,
       "sektorHitAtAdd": 0.5579,
@@ -5946,7 +5946,7 @@
         "targetSpread": 80.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
@@ -6009,7 +6009,7 @@
         "targetSpread": 22.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0265,
       "sektorHitAtAdd": 1.3433
@@ -6072,7 +6072,7 @@
         "targetSpread": 11.3
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0041,
       "sektorHitAtAdd": 0.3575,
@@ -6137,7 +6137,7 @@
         "targetSpread": 7.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorHit": 0.722,
       "sektorPsiAtAdd": 0.0131,
       "sektorHitAtAdd": 0.722
@@ -6170,7 +6170,7 @@
       "eps": 1.26,
       "div": 0.49,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0109,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -6329,7 +6329,7 @@
         "targetSpread": 41.8
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0061,
       "sektorHitAtAdd": 0.1513,
@@ -6394,7 +6394,7 @@
         "targetSpread": 1.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0039,
       "sektorHitAtAdd": 0.1644,
@@ -6459,7 +6459,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorHit": 0.4988,
       "sektorPsiAtAdd": 0.0045,
       "sektorHitAtAdd": 0.4448,
@@ -6494,7 +6494,7 @@
       "eps": 6.37,
       "div": 2.36,
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorPsiAtAdd": 0.0009,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -6589,7 +6589,7 @@
         "targetSpread": 19.9
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorHit": 0.4988,
       "sektorPsiAtAdd": 0.0325,
       "sektorHitAtAdd": 0.293,
@@ -6654,7 +6654,7 @@
         "targetSpread": 2.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995
@@ -6717,7 +6717,7 @@
         "targetSpread": 24.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0029,
       "sektorHitAtAdd": 0.2692,
@@ -6752,7 +6752,7 @@
       "eps": 243.04,
       "div": 2.11,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorPsiAtAdd": 0.0037,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -6847,7 +6847,7 @@
         "targetSpread": 20.2
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0034,
       "sektorHitAtAdd": 0.2758,
@@ -6912,7 +6912,7 @@
         "targetSpread": 7.7
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3798
@@ -6975,7 +6975,7 @@
         "targetSpread": 3.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorHit": 0.2232,
       "sektorPsiAtAdd": 0.007,
       "sektorHitAtAdd": 0.201
@@ -7038,7 +7038,7 @@
         "targetSpread": 15.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.003,
       "sektorHitAtAdd": 0.2176,
@@ -7103,7 +7103,7 @@
         "targetSpread": 30.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9985
@@ -7166,7 +7166,7 @@
         "targetSpread": 9.7
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1452,
@@ -7231,7 +7231,7 @@
         "targetSpread": 23.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0082,
       "sektorHitAtAdd": 0.4021
@@ -7264,7 +7264,7 @@
       "eps": 2.41,
       "div": 0.79,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -7359,7 +7359,7 @@
         "targetSpread": 13.1
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.3235,
@@ -7424,7 +7424,7 @@
         "targetSpread": 5.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0028,
       "sektorHitAtAdd": 0.254,
@@ -7459,7 +7459,7 @@
       "eps": 3.1,
       "div": 2.73,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorPsiAtAdd": 0.0029,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -7554,7 +7554,7 @@
         "targetSpread": 9.9
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorHit": 0.2897,
       "sektorPsiAtAdd": 0.0295,
       "sektorHitAtAdd": 0.2899
@@ -7682,7 +7682,7 @@
         "targetSpread": 8.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0167,
       "sektorHitAtAdd": 0.672
@@ -7745,7 +7745,7 @@
         "targetSpread": 4.1
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0075,
       "sektorHitAtAdd": 0.5621,
@@ -7810,7 +7810,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorHit": 0.2232,
       "sektorPsiAtAdd": 0.0036,
       "sektorHitAtAdd": 0.2458,
@@ -7875,7 +7875,7 @@
         "targetSpread": 14.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0224,
+      "sektorPsi": 0.0301,
       "sektorHit": 0.2897,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.2016,
@@ -7940,7 +7940,7 @@
         "targetSpread": 21
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3799
@@ -7973,7 +7973,7 @@
       "eps": 2.38,
       "div": 1.4,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -8131,7 +8131,7 @@
         "targetSpread": 7.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
@@ -8194,7 +8194,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0182,
       "sektorHitAtAdd": 0.7317
@@ -8227,7 +8227,7 @@
       "eps": 0.69,
       "div": 2.04,
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorPsiAtAdd": 0.0112,
       "recheckAt": "2026-12-03",
       "miss": 0,
@@ -8322,7 +8322,7 @@
         "targetSpread": 13.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686
@@ -8450,7 +8450,7 @@
         "targetSpread": 13.3
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0162,
+      "sektorPsi": 0.0169,
       "sektorHit": 0.7194,
       "sektorPsiAtAdd": 0.0082,
       "sektorHitAtAdd": 0.7692,
@@ -8515,7 +8515,7 @@
         "targetSpread": 30.8
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0094,
+      "sektorPsi": 0.0097,
       "sektorHit": 0.4988,
       "sektorPsiAtAdd": 0.0084,
       "sektorHitAtAdd": 0.4992
@@ -8578,7 +8578,7 @@
         "targetSpread": 13.9
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.2026,
@@ -8643,7 +8643,7 @@
         "targetSpread": 17.1
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686
@@ -8706,7 +8706,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0086,
       "sektorHitAtAdd": 0.4243
@@ -8802,7 +8802,7 @@
       "eps": 9.75,
       "div": 3.03,
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -8897,7 +8897,7 @@
         "targetSpread": 5.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942
@@ -8960,7 +8960,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.0162,
+      "sektorPsi": 0.0169,
       "sektorHit": 0.7194,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5141,
@@ -9025,7 +9025,7 @@
         "targetSpread": 57.3
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0037,
       "sektorHitAtAdd": 0.2661,
@@ -9090,7 +9090,7 @@
         "targetSpread": 18.9
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
@@ -9155,7 +9155,7 @@
         "targetSpread": 3.4
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0071,
+      "sektorPsi": 0.0072,
       "sektorHit": 0.4415,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.3235,
@@ -9220,7 +9220,7 @@
         "targetSpread": null
       },
       "enrichAt": "2026-11-29",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.0051,
       "recheckAt": "2026-11-29",
       "miss": 0,
@@ -9250,7 +9250,7 @@
       "perf1mBefore": null,
       "enrichAt": "2026-11-30",
       "div": null,
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0123,
       "sektorHitAtAdd": 0.866,
@@ -9314,7 +9314,7 @@
         "targetSpread": 19.3
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.0895,
@@ -9442,7 +9442,7 @@
         "targetSpread": 89.5
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.0014,
       "sektorHitAtAdd": 0.1344,
@@ -9476,7 +9476,7 @@
       "eps": 5.13,
       "div": 9.22,
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorPsiAtAdd": 0.0015,
       "recheckAt": "2026-11-28",
       "miss": 0,
@@ -9634,7 +9634,7 @@
         "targetSpread": 23
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0126,
+      "sektorPsi": 0.0128,
       "sektorHit": 0.722,
       "sektorPsiAtAdd": 0.1116,
       "sektorHitAtAdd": 0.5579,
@@ -9698,7 +9698,7 @@
         "targetSpread": 67.3
       },
       "enrichAt": "2026-11-30",
-      "sektorPsi": 0.0116,
+      "sektorPsi": 0.012,
       "sektorHit": 0.4684,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.1784,
@@ -9762,7 +9762,7 @@
         "targetSpread": 33.4
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.0019,
       "sektorHitAtAdd": 0.1019,
@@ -9826,7 +9826,7 @@
         "targetSpread": 11.9
       },
       "enrichAt": "2026-12-02",
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.0016,
       "sektorHitAtAdd": 0.1588,
@@ -9856,7 +9856,7 @@
       "perf1mBefore": null,
       "enrichAt": "2026-12-03",
       "div": null,
-      "sektorPsi": 0.0053,
+      "sektorPsi": 0.0059,
       "sektorHit": 0.2091,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1905,
@@ -9886,7 +9886,7 @@
       "perf1mBefore": null,
       "enrichAt": "2026-12-03",
       "div": null,
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0128,
       "sektorHitAtAdd": 0.9096,
@@ -10012,7 +10012,7 @@
         "targetSpread": 76.9
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.2027,
+      "sektorPsi": 0.2329,
       "sektorHit": 1.1742,
       "sektorPsiAtAdd": 0.093,
       "sektorHitAtAdd": 0.7223
@@ -10074,7 +10074,7 @@
         "targetSpread": 73.5
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466
@@ -10196,7 +10196,7 @@
         "targetSpread": 74.6
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0282,
+      "sektorPsi": 0.029,
       "sektorHit": 1.3433,
       "sektorPsiAtAdd": 0.0236,
       "sektorHitAtAdd": 1.1958
@@ -10319,7 +10319,7 @@
         "targetSpread": 38.3
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.0276,
+      "sektorPsi": 0.0296,
       "sektorHit": 0.9124,
       "sektorPsiAtAdd": 0.0227,
       "sektorHitAtAdd": 0.9124
@@ -10381,7 +10381,7 @@
         "targetSpread": 59.2
       },
       "enrichAt": "2026-12-03",
-      "sektorPsi": 0.007,
+      "sektorPsi": 0.0074,
       "sektorHit": 0.2232,
       "sektorPsiAtAdd": 0.0078,
       "sektorHitAtAdd": 0.2232
@@ -11423,27 +11423,27 @@
   "news": {
     "items": [
       {
-        "text": "Bitcoin bricht um 13 Prozent wegen Quantensicherheits-Sorgen ein",
+        "text": "Bitcoin bricht wegen Quantensicherheits-Sorgen um 13 Prozent ein",
         "stamp": "03.12.26"
       },
       {
-        "text": "Salesforce-Aktie bricht nach schwacher Prognose um 10 Prozent ein",
+        "text": "Salesforce-Aktie bricht nach schwachen Zahlen und Prognose ein",
         "stamp": "03.12.26"
       },
       {
-        "text": "Nvidia-Chips für chinesischen Satelliten bei Angriff auf die USA",
+        "text": "Nvidia-Affäre: Aussage von Tim Teter bringt Jensen Huang unter Druck",
         "stamp": "03.12.26"
       },
       {
-        "text": "Krypto-Spender leihen Trump Media 450 Millionen US-Dollar",
+        "text": "Gaskraftwerke kosten 800 Millionen Euro, Großteil für RWE und Leag",
         "stamp": "03.12.26"
       },
       {
-        "text": "Ifo-Umfrage: Stimmung in deutscher Autoindustrie verschlechtert sich",
+        "text": "Teure Energie treibt die Erzeugerpreise in die Höhe",
         "stamp": "03.12.26"
       },
       {
-        "text": "Strompreis steigt in Deutschland auf ein Rekordhoch",
+        "text": "Ifo-Umfrage zeigt Verschlechterung der Stimmung in deutscher Autoindustrie",
         "stamp": "03.12.26"
       }
     ],
@@ -11451,10 +11451,10 @@
   },
   "inflation": {
     "year": 2026,
-    "rate": 2.9,
+    "rate": 2.78,
     "month": "2026-12",
-    "sources": "Bundesbank, ifo-Institut, EU-Kommission",
-    "fetchedAt": "2026-12-02T02:13:00.592Z"
+    "sources": "Monatsmittel aus 8 Destatis-Meldungen",
+    "fetchedAt": "2026-12-03T14:35:46.917Z"
   },
   "scan": {
     "universe": 8820,
@@ -11899,7 +11899,7 @@
       "ai_semi": 915,
       "realestate": 417
     },
-    "heavyAt": "2026-12-03T14:33:01.992Z",
+    "heavyAt": "2026-12-03T14:35:33.564Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-03",
