@@ -1,7 +1,7 @@
 // Gemini-Texte: knappe Lage-Notizen je Sektor/Region (rollierend) + Markt-News-Ticker.
 import { SECTORS, REGIONS } from './sectors.mjs';
 
-const MODEL0 = process.env.GEMINI_MODEL || 'gemini-2.5-flash-lite';
+const MODEL0 = process.env.GEMINI_MODEL || 'gemini-flash-lite-latest';   // 2.5 ist für neue Schlüssel weg (404)
 // Google schaltet alte Modelle ab (dann 404). Einmal je Lauf auf den
 // laufend gepflegten Namen wechseln statt still keine Texte mehr zu liefern
 // (seit 2026-10-31). Fest waehlbar ueber die Umgebung GEMINI_MODEL.
@@ -16,7 +16,8 @@ const nameOf = id => (SECTORS.find(s => s.id === id) || REGIONS.find(s => s.id =
 async function gen(key, prompt, useSearch = false) {
   const payload = {
     contents: [{ parts: [{ text: prompt }] }],
-    generationConfig: { temperature: 0.6, maxOutputTokens: 6144, thinkingConfig: { thinkingBudget: 0 } },
+    // Kein thinkingConfig: neuere Modelle lehnen thinkingBudget 0 mit 400 ab.
+    generationConfig: { temperature: 0.6, maxOutputTokens: 6144 },
   };
   if (useSearch) payload.tools = [{ google_search: {} }];
   const body = JSON.stringify(payload);
@@ -112,7 +113,6 @@ const NEWS_FEEDS = [
   { url: 'https://www.tagesschau.de/wirtschaft/index~rss2.xml', de: true },
   { url: 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=de&gl=DE&ceid=DE:de', de: true },
   { url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html', de: false },
-  { url: 'https://finance.yahoo.com/news/rssindex', de: false },
 ];
 
 const decodeXml = (t) => String(t || '')
