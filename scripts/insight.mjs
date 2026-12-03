@@ -44,7 +44,7 @@ async function gen(key, prompt, useSearch = false) {
   // zeigt, ob der Schlüssel grundsätzlich geht und nur die Websuche fehlt.
   if (useSearch && /429/.test(lastErr) && !gen.probed) {
     gen.probed = true;
-    for (const [m, tools] of [[MODEL, false], ['gemini-2.5-flash', true], ['gemini-2.5-flash', false]]) {
+    for (const [m, tools] of [[MODEL, false], ['gemini-3.5-flash-lite', true], ['gemini-3.5-flash-lite', false], ['gemini-flash-latest', true]]) {
       const pl = { contents: [{ parts: [{ text: 'Sag nur: ok' }] }] };
       if (tools) pl.tools = [{ google_search: {} }];
       try {
