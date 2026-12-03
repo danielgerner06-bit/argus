@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T21:00:49.826Z",
+  "updatedAt": "2026-12-03T22:00:49.914Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -171,9 +171,9 @@
     },
     {
       "id": "health",
-      "perf": -1.14,
+      "perf": -1.13,
       "avg30": 1.73,
-      "perf6m": 23.69
+      "perf6m": 23.7
     },
     {
       "id": "finance",
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -1.28,
+      "perf": -1.27,
       "avg30": 0.49,
-      "perf6m": -2.78
+      "perf6m": -2.77
     },
     {
       "id": "germany",
@@ -13426,5 +13426,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-03T21:00:49.826Z"
+  "yahooAt": "2026-12-03T22:00:49.914Z"
 }
