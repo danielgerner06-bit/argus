@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "updatedAt": "2026-12-08T10:00:49.832Z",
+  "updatedAt": "2026-12-08T11:00:49.875Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -8158,8 +8158,8 @@
       "verifiedAt": "2026-12-07",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-08",
-      "perf6m": -1.79,
-      "perf6mAt": "2026-12-03",
+      "perf6m": 1.47,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": 7.14,
       "upside": 17,
       "pe": 17.1,
@@ -8223,8 +8223,8 @@
       "verifiedAt": "2026-12-05",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
-      "perf6m": 2.45,
-      "perf6mAt": "2026-12-03",
+      "perf6m": 2.09,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": -9.66,
       "upside": 17,
       "pe": 86.2,
@@ -8353,8 +8353,8 @@
       "verifiedAt": "2026-11-29",
       "verifiedSource": "yahoo",
       "seen": "2026-10-24",
-      "perf6m": 12.56,
-      "perf6mAt": "2026-12-03",
+      "perf6m": 15.05,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": -4.08,
       "upside": 15,
       "pe": 13.7,
@@ -8418,8 +8418,8 @@
       "verifiedAt": "2026-12-05",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
-      "perf6m": 16.7,
-      "perf6mAt": "2026-12-03",
+      "perf6m": 20.64,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": 8.46,
       "upside": 15,
       "pe": 24.7,
@@ -14853,5 +14853,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-08T10:00:49.832Z"
+  "yahooAt": "2026-12-08T11:00:49.875Z"
 }
