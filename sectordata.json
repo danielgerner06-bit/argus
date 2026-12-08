@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "updatedAt": "2026-12-08T16:00:49.902Z",
+  "updatedAt": "2026-12-08T17:00:49.854Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -159,9 +159,9 @@
     },
     {
       "id": "hardware",
-      "perf": -4.07,
+      "perf": -3.56,
       "avg30": 1.49,
-      "perf6m": -12.58
+      "perf6m": -12.11
     },
     {
       "id": "comm",
@@ -201,9 +201,9 @@
     },
     {
       "id": "energy",
-      "perf": 1.4,
+      "perf": 1.5,
       "avg30": 3.26,
-      "perf6m": 8.36
+      "perf6m": 8.47
     },
     {
       "id": "materials",
@@ -227,21 +227,21 @@
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -1.92,
+      "perf": -1.75,
       "avg30": 0.71,
-      "perf6m": -2.22
+      "perf6m": -2.05
     },
     {
       "id": "europe",
-      "perf": -2.38,
+      "perf": -2.22,
       "avg30": 0.43,
-      "perf6m": -1.37
+      "perf6m": -1.21
     },
     {
       "id": "germany",
-      "perf": -5.05,
+      "perf": -4.87,
       "avg30": -0.13,
-      "perf6m": -3.61
+      "perf6m": -3.42
     },
     {
       "id": "japan",
@@ -251,15 +251,15 @@
     },
     {
       "id": "china",
-      "perf": -9.52,
+      "perf": -9.44,
       "avg30": -2.03,
-      "perf6m": -13.54
+      "perf6m": -13.46
     },
     {
       "id": "em",
-      "perf": -2.19,
+      "perf": -1.98,
       "avg30": 0.9,
-      "perf6m": -11.74
+      "perf6m": -11.55
     },
     {
       "id": "apac",
@@ -281,9 +281,9 @@
     },
     {
       "id": "world",
-      "perf": -1.46,
+      "perf": -1.45,
       "avg30": 0.66,
-      "perf6m": -1.81
+      "perf6m": -1.8
     }
   ],
   "topStocks": [
@@ -10774,8 +10774,8 @@
       "verifiedAt": "2026-12-05",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
-      "perf6m": -41.94,
-      "perf6mAt": "2026-12-03",
+      "perf6m": -49.36,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": 0.16,
       "pe": null,
       "eps": -1.37,
@@ -14853,5 +14853,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-08T16:00:49.902Z"
+  "yahooAt": "2026-12-08T17:00:49.854Z"
 }
