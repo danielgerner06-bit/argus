@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "updatedAt": "2026-12-08T17:00:49.854Z",
+  "updatedAt": "2026-12-08T18:00:49.892Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -159,9 +159,9 @@
     },
     {
       "id": "hardware",
-      "perf": -3.56,
-      "avg30": 1.49,
-      "perf6m": -12.11
+      "perf": -3.11,
+      "avg30": 1.5,
+      "perf6m": -11.71
     },
     {
       "id": "comm",
@@ -201,9 +201,9 @@
     },
     {
       "id": "energy",
-      "perf": 1.5,
-      "avg30": 3.26,
-      "perf6m": 8.47
+      "perf": 1.7,
+      "avg30": 3.27,
+      "perf6m": 8.68
     },
     {
       "id": "materials",
@@ -227,21 +227,21 @@
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -1.75,
+      "perf": -1.58,
       "avg30": 0.71,
-      "perf6m": -2.05
+      "perf6m": -1.88
     },
     {
       "id": "europe",
-      "perf": -2.22,
+      "perf": -2.14,
       "avg30": 0.43,
-      "perf6m": -1.21
+      "perf6m": -1.14
     },
     {
       "id": "germany",
-      "perf": -4.87,
+      "perf": -4.71,
       "avg30": -0.13,
-      "perf6m": -3.42
+      "perf6m": -3.27
     },
     {
       "id": "japan",
@@ -257,15 +257,15 @@
     },
     {
       "id": "em",
-      "perf": -1.98,
+      "perf": -1.75,
       "avg30": 0.9,
-      "perf6m": -11.55
+      "perf6m": -11.35
     },
     {
       "id": "apac",
-      "perf": 1.11,
+      "perf": 1.14,
       "avg30": 1.36,
-      "perf6m": -6.19
+      "perf6m": -6.16
     },
     {
       "id": "india",
@@ -281,9 +281,9 @@
     },
     {
       "id": "world",
-      "perf": -1.45,
-      "avg30": 0.66,
-      "perf6m": -1.8
+      "perf": -1.22,
+      "avg30": 0.67,
+      "perf6m": -1.57
     }
   ],
   "topStocks": [
@@ -10838,8 +10838,8 @@
       "verifiedAt": "2026-12-05",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
-      "perf6m": -55.58,
-      "perf6mAt": "2026-12-03",
+      "perf6m": -52.77,
+      "perf6mAt": "2026-12-08",
       "perf1mBefore": -17.69,
       "pe": null,
       "div": 1.05,
@@ -14853,5 +14853,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-08T17:00:49.854Z"
+  "yahooAt": "2026-12-08T18:00:49.892Z"
 }
