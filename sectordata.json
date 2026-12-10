@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-09",
-  "updatedAt": "2026-12-10T20:00:49.846Z",
+  "updatedAt": "2026-12-10T21:00:49.879Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -148,19 +148,19 @@
     {
       "id": "software",
       "perf": 0.9,
-      "avg30": -0.23,
+      "avg30": -0.21,
       "perf6m": 10.54
     },
     {
       "id": "ai_semi",
       "perf": -10.67,
-      "avg30": 3.92,
+      "avg30": 3.93,
       "perf6m": -30.12
     },
     {
       "id": "hardware",
       "perf": -5.54,
-      "avg30": 1.47,
+      "avg30": 1.49,
       "perf6m": -11.74
     },
     {
@@ -178,37 +178,37 @@
     {
       "id": "finance",
       "perf": -3.09,
-      "avg30": 0.36,
+      "avg30": 0.35,
       "perf6m": 7.13
     },
     {
       "id": "cons_cycl",
       "perf": -3.55,
-      "avg30": -0.1,
+      "avg30": -0.11,
       "perf6m": 0.72
     },
     {
       "id": "cons_def",
       "perf": 0.55,
-      "avg30": 1.53,
+      "avg30": 1.52,
       "perf6m": 7.18
     },
     {
       "id": "industrial",
       "perf": -1.16,
-      "avg30": 0.61,
+      "avg30": 0.59,
       "perf6m": -4.78
     },
     {
       "id": "energy",
       "perf": 1.16,
-      "avg30": 3.26,
+      "avg30": 3.27,
       "perf6m": 9.18
     },
     {
       "id": "materials",
       "perf": -3.25,
-      "avg30": 1.16,
+      "avg30": 1.13,
       "perf6m": 0.71
     },
     {
@@ -234,13 +234,13 @@
     {
       "id": "europe",
       "perf": -3.21,
-      "avg30": 0.37,
+      "avg30": 0.36,
       "perf6m": -1.26
     },
     {
       "id": "germany",
       "perf": -4.84,
-      "avg30": -0.21,
+      "avg30": -0.23,
       "perf6m": -2.78
     },
     {
@@ -252,19 +252,19 @@
     {
       "id": "china",
       "perf": -8.4,
-      "avg30": -2.11,
+      "avg30": -2.13,
       "perf6m": -13.09
     },
     {
       "id": "em",
       "perf": -3.55,
-      "avg30": 0.84,
+      "avg30": 0.82,
       "perf6m": -11.24
     },
     {
       "id": "apac",
       "perf": -0.69,
-      "avg30": 1.34,
+      "avg30": 1.33,
       "perf6m": -5.95
     },
     {
@@ -276,7 +276,7 @@
     {
       "id": "latam",
       "perf": -6.82,
-      "avg30": 0.29,
+      "avg30": 0.28,
       "perf6m": -9.12
     },
     {
@@ -15154,5 +15154,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-10T20:00:49.846Z"
+  "yahooAt": "2026-12-10T21:00:49.879Z"
 }
