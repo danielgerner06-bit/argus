@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-10",
-  "updatedAt": "2026-12-11T00:00:50.535Z",
+  "updatedAt": "2026-12-11T01:00:49.860Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -147,142 +147,142 @@
   "bars30": [
     {
       "id": "software",
-      "perf": 0.9,
-      "avg30": -0.21,
-      "perf6m": 10.54
+      "perf": 2.24,
+      "avg30": -0.22,
+      "perf6m": 8.91
     },
     {
       "id": "ai_semi",
-      "perf": -10.67,
-      "avg30": 3.93,
-      "perf6m": -30.12
+      "perf": -3.42,
+      "avg30": 3.99,
+      "perf6m": -29.63
     },
     {
       "id": "hardware",
-      "perf": -5.54,
-      "avg30": 1.49,
+      "perf": -3.15,
+      "avg30": 1.52,
       "perf6m": -11.74
     },
     {
       "id": "comm",
-      "perf": 3.71,
-      "avg30": -0.73,
-      "perf6m": -0.13
+      "perf": 6.25,
+      "avg30": -0.75,
+      "perf6m": 0.23
     },
     {
       "id": "health",
-      "perf": -2.4,
-      "avg30": 1.65,
-      "perf6m": 19.29
+      "perf": 0.1,
+      "avg30": 1.66,
+      "perf6m": 21.1
     },
     {
       "id": "finance",
-      "perf": -3.09,
-      "avg30": 0.35,
-      "perf6m": 7.13
+      "perf": -2.17,
+      "avg30": 0.36,
+      "perf6m": 7.7
     },
     {
       "id": "cons_cycl",
-      "perf": -3.55,
-      "avg30": -0.11,
-      "perf6m": 0.72
+      "perf": -0.38,
+      "avg30": -0.1,
+      "perf6m": 1.56
     },
     {
       "id": "cons_def",
-      "perf": 0.55,
-      "avg30": 1.52,
-      "perf6m": 7.18
+      "perf": 1.2,
+      "avg30": 1.53,
+      "perf6m": 9.37
     },
     {
       "id": "industrial",
-      "perf": -1.16,
-      "avg30": 0.59,
-      "perf6m": -4.78
+      "perf": 2.61,
+      "avg30": 0.6,
+      "perf6m": -3.87
     },
     {
       "id": "energy",
-      "perf": 1.16,
-      "avg30": 3.27,
-      "perf6m": 9.18
+      "perf": 1.67,
+      "avg30": 3.28,
+      "perf6m": 7.57
     },
     {
       "id": "materials",
-      "perf": -3.25,
-      "avg30": 1.13,
-      "perf6m": 0.71
+      "perf": -1.17,
+      "avg30": 1.15,
+      "perf6m": 3.52
     },
     {
       "id": "utilities",
-      "perf": -0.02,
-      "avg30": 0.31,
-      "perf6m": -0.64
+      "perf": 0.97,
+      "avg30": 0.32,
+      "perf6m": -0.59
     },
     {
       "id": "realestate",
-      "perf": -1.14,
-      "avg30": 0.81,
-      "perf6m": -2
+      "perf": -0.25,
+      "avg30": 0.82,
+      "perf6m": -1.73
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -3.41,
-      "avg30": 0.68,
+      "perf": -1.49,
+      "avg30": 0.7,
       "perf6m": -1.72
     },
     {
       "id": "europe",
-      "perf": -3.21,
-      "avg30": 0.36,
-      "perf6m": -1.26
+      "perf": -1.76,
+      "avg30": 0.37,
+      "perf6m": -0.75
     },
     {
       "id": "germany",
-      "perf": -4.84,
-      "avg30": -0.23,
+      "perf": -4.4,
+      "avg30": -0.21,
       "perf6m": -2.78
     },
     {
       "id": "japan",
-      "perf": -0.82,
+      "perf": 1.57,
       "avg30": 0.93,
       "perf6m": -1.43
     },
     {
       "id": "china",
-      "perf": -8.4,
-      "avg30": -2.13,
-      "perf6m": -13.09
+      "perf": -9.06,
+      "avg30": -2.1,
+      "perf6m": -12.79
     },
     {
       "id": "em",
-      "perf": -3.55,
-      "avg30": 0.82,
-      "perf6m": -11.24
+      "perf": -1.53,
+      "avg30": 0.84,
+      "perf6m": -11.15
     },
     {
       "id": "apac",
-      "perf": -0.69,
-      "avg30": 1.33,
+      "perf": 1.38,
+      "avg30": 1.34,
       "perf6m": -5.95
     },
     {
       "id": "india",
-      "perf": 3.27,
-      "avg30": -0.09,
-      "perf6m": 11.67
+      "perf": 4.32,
+      "avg30": -0.11,
+      "perf6m": 12.24
     },
     {
       "id": "latam",
-      "perf": -6.82,
-      "avg30": 0.28,
-      "perf6m": -9.12
+      "perf": -5.54,
+      "avg30": 0.31,
+      "perf6m": -8.28
     },
     {
       "id": "world",
-      "perf": -3.08,
-      "avg30": 0.63,
+      "perf": -1.05,
+      "avg30": 0.65,
       "perf6m": -1.4
     }
   ],
@@ -3485,8 +3485,8 @@
       "verifiedAt": "2026-12-06",
       "verifiedSource": "yahoo",
       "seen": "2026-11-21",
-      "perf6m": -28.91,
-      "perf6mAt": "2026-12-06",
+      "perf6m": -31.06,
+      "perf6mAt": "2026-12-11",
       "perf1mBefore": -27.68,
       "pe": 34,
       "eps": 15.28,
@@ -3550,8 +3550,8 @@
       "verifiedAt": "2026-12-10",
       "verifiedSource": "yahoo",
       "seen": "2026-06-14",
-      "perf6m": -20.37,
-      "perf6mAt": "2026-12-06",
+      "perf6m": -16.51,
+      "perf6mAt": "2026-12-11",
       "perf1mBefore": -17.12,
       "upside": 69,
       "pe": 15.6,
@@ -3745,8 +3745,8 @@
       "verifiedAt": "2026-12-09",
       "verifiedSource": "yahoo",
       "seen": "2026-11-16",
-      "perf6m": -42.34,
-      "perf6mAt": "2026-12-06",
+      "perf6m": -41.94,
+      "perf6mAt": "2026-12-11",
       "perf1mBefore": -27.48,
       "pe": 14.8,
       "eps": 118.3,
@@ -3810,8 +3810,8 @@
       "verifiedAt": "2026-12-10",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-06-14",
-      "perf6m": -3.84,
-      "perf6mAt": "2026-12-06",
+      "perf6m": -4.04,
+      "perf6mAt": "2026-12-11",
       "perf1mBefore": 0.26,
       "upside": 59,
       "pe": 13.6,
@@ -15224,5 +15224,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-11T00:00:50.535Z"
+  "yahooAt": "2026-12-11T01:00:49.860Z"
 }
