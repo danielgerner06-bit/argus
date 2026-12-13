@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "updatedAt": "2026-12-13T15:00:49.820Z",
+  "updatedAt": "2026-12-13T16:00:49.972Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -11954,8 +11954,8 @@
       "verifiedAt": "2026-12-08",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
-      "perf6m": -39.45,
-      "perf6mAt": "2026-12-08",
+      "perf6m": -49.05,
+      "perf6mAt": "2026-12-13",
       "perf1mBefore": 33.38,
       "pe": null,
       "eps": -88.96,
@@ -15885,5 +15885,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-13T15:00:49.820Z"
+  "yahooAt": "2026-12-13T16:00:49.972Z"
 }
