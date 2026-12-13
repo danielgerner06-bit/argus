@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-13",
-  "updatedAt": "2026-12-13T21:21:56.229Z",
+  "updatedAt": "2026-12-13T22:00:49.789Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -15925,5 +15925,6 @@
       }
     ]
   },
-  "blacklist": {}
+  "blacklist": {},
+  "yahooAt": "2026-12-13T22:00:49.789Z"
 }
