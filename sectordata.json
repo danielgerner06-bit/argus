@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-13",
-  "updatedAt": "2026-12-14T20:00:49.929Z",
+  "updatedAt": "2026-12-14T21:00:49.828Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,15 +153,15 @@
     },
     {
       "id": "ai_semi",
-      "perf": -14.46,
-      "avg30": 3.74,
-      "perf6m": -33.29
+      "perf": -16.59,
+      "avg30": 3.73,
+      "perf6m": -34.95
     },
     {
       "id": "hardware",
-      "perf": -10.77,
+      "perf": -11.26,
       "avg30": 1.39,
-      "perf6m": -16.1
+      "perf6m": -16.56
     },
     {
       "id": "comm",
@@ -195,9 +195,9 @@
     },
     {
       "id": "industrial",
-      "perf": -3.63,
-      "avg30": 0.53,
-      "perf6m": -7.32
+      "perf": -4.12,
+      "avg30": 0.52,
+      "perf6m": -7.79
     },
     {
       "id": "energy",
@@ -213,9 +213,9 @@
     },
     {
       "id": "utilities",
-      "perf": -3.12,
+      "perf": -3.74,
       "avg30": 0.29,
-      "perf6m": -4.68
+      "perf6m": -5.3
     },
     {
       "id": "realestate",
@@ -251,9 +251,9 @@
     },
     {
       "id": "china",
-      "perf": -7.49,
+      "perf": -7.63,
       "avg30": -2.22,
-      "perf6m": -14.47
+      "perf6m": -14.61
     },
     {
       "id": "em",
@@ -269,9 +269,9 @@
     },
     {
       "id": "india",
-      "perf": 3.26,
+      "perf": 3.33,
       "avg30": -0.06,
-      "perf6m": 10.22
+      "perf6m": 10.3
     },
     {
       "id": "latam",
@@ -15926,5 +15926,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-14T20:00:49.929Z"
+  "yahooAt": "2026-12-14T21:00:49.828Z"
 }
