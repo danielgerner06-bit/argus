@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-13",
-  "updatedAt": "2026-12-14T17:00:49.856Z",
+  "updatedAt": "2026-12-14T18:00:49.834Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -147,27 +147,27 @@
   "bars30": [
     {
       "id": "software",
-      "perf": -4.05,
+      "perf": -4.3,
       "avg30": -0.19,
-      "perf6m": 7.06
+      "perf6m": 6.79
     },
     {
       "id": "ai_semi",
-      "perf": -14.37,
+      "perf": -15.09,
       "avg30": 3.74,
-      "perf6m": -33.22
+      "perf6m": -33.79
     },
     {
       "id": "hardware",
-      "perf": -10.27,
-      "avg30": 1.4,
-      "perf6m": -15.62
+      "perf": -11.07,
+      "avg30": 1.39,
+      "perf6m": -16.38
     },
     {
       "id": "comm",
-      "perf": 1.85,
+      "perf": 1.64,
       "avg30": -0.71,
-      "perf6m": -2.11
+      "perf6m": -2.31
     },
     {
       "id": "health",
@@ -195,9 +195,9 @@
     },
     {
       "id": "industrial",
-      "perf": -3.82,
+      "perf": -3.98,
       "avg30": 0.52,
-      "perf6m": -7.5
+      "perf6m": -7.65
     },
     {
       "id": "energy",
@@ -213,9 +213,9 @@
     },
     {
       "id": "utilities",
-      "perf": -3.44,
+      "perf": -3.5,
       "avg30": 0.29,
-      "perf6m": -5
+      "perf6m": -5.06
     },
     {
       "id": "realestate",
@@ -227,9 +227,9 @@
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -7.02,
+      "perf": -7.08,
       "avg30": 0.61,
-      "perf6m": -5.09
+      "perf6m": -5.16
     },
     {
       "id": "europe",
@@ -251,9 +251,9 @@
     },
     {
       "id": "china",
-      "perf": -7.37,
+      "perf": -7.44,
       "avg30": -2.22,
-      "perf6m": -14.36
+      "perf6m": -14.43
     },
     {
       "id": "em",
@@ -269,9 +269,9 @@
     },
     {
       "id": "india",
-      "perf": 3.33,
+      "perf": 3.28,
       "avg30": -0.06,
-      "perf6m": 10.3
+      "perf6m": 10.24
     },
     {
       "id": "latam",
@@ -15926,5 +15926,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-14T17:00:49.856Z"
+  "yahooAt": "2026-12-14T18:00:49.834Z"
 }
