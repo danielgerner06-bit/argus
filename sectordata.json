@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "updatedAt": "2026-12-15T19:00:49.808Z",
+  "updatedAt": "2026-12-15T20:00:49.908Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,15 +153,15 @@
     },
     {
       "id": "ai_semi",
-      "perf": -15.96,
+      "perf": -15.72,
       "avg30": 3.65,
-      "perf6m": -34.47
+      "perf6m": -34.27
     },
     {
       "id": "hardware",
-      "perf": -11.84,
-      "avg30": 1.33,
-      "perf6m": -17.83
+      "perf": -11.61,
+      "avg30": 1.34,
+      "perf6m": -17.61
     },
     {
       "id": "comm",
@@ -16030,5 +16030,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-15T19:00:49.808Z"
+  "yahooAt": "2026-12-15T20:00:49.908Z"
 }
