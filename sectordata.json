@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "updatedAt": "2026-12-15T15:00:49.862Z",
+  "updatedAt": "2026-12-15T16:00:49.883Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -147,27 +147,27 @@
   "bars30": [
     {
       "id": "software",
-      "perf": -5.26,
-      "avg30": -0.22,
-      "perf6m": 5.19
+      "perf": -4.65,
+      "avg30": -0.21,
+      "perf6m": 5.87
     },
     {
       "id": "ai_semi",
-      "perf": -15.82,
-      "avg30": 3.65,
-      "perf6m": -34.35
+      "perf": -16.26,
+      "avg30": 3.64,
+      "perf6m": -34.7
     },
     {
       "id": "hardware",
-      "perf": -11.71,
+      "perf": -11.84,
       "avg30": 1.33,
-      "perf6m": -17.71
+      "perf6m": -17.83
     },
     {
       "id": "comm",
-      "perf": 0.76,
+      "perf": 0.23,
       "avg30": -0.71,
-      "perf6m": -2.46
+      "perf6m": -2.98
     },
     {
       "id": "health",
@@ -183,9 +183,9 @@
     },
     {
       "id": "cons_cycl",
-      "perf": -4.18,
-      "avg30": -0.19,
-      "perf6m": -2.56
+      "perf": -4.31,
+      "avg30": -0.2,
+      "perf6m": -2.69
     },
     {
       "id": "cons_def",
@@ -227,9 +227,9 @@
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -7.81,
+      "perf": -7.88,
       "avg30": 0.57,
-      "perf6m": -6.97
+      "perf6m": -7.05
     },
     {
       "id": "europe",
@@ -239,9 +239,9 @@
     },
     {
       "id": "germany",
-      "perf": -8.65,
+      "perf": -8.67,
       "avg30": -0.36,
-      "perf6m": -6.33
+      "perf6m": -6.36
     },
     {
       "id": "japan",
@@ -269,9 +269,9 @@
     },
     {
       "id": "india",
-      "perf": 3.41,
+      "perf": 3.39,
       "avg30": -0.05,
-      "perf6m": 8.22
+      "perf6m": 8.2
     },
     {
       "id": "latam",
@@ -16030,5 +16030,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-15T15:00:49.862Z"
+  "yahooAt": "2026-12-15T16:00:49.883Z"
 }
