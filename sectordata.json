@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18",
-  "updatedAt": "2026-12-18T21:00:49.813Z",
+  "updatedAt": "2026-12-18T21:53:19.735Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,9 +153,9 @@
     },
     {
       "id": "ai_semi",
-      "perf": 5.02,
+      "perf": 5.15,
       "avg30": 3.33,
-      "perf6m": -30.3
+      "perf6m": -30.22
     },
     {
       "id": "hardware",
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -5.02,
+      "perf": -5,
       "avg30": 0.1,
-      "perf6m": -6.42
+      "perf6m": -6.4
     },
     {
       "id": "germany",
@@ -257,9 +257,9 @@
     },
     {
       "id": "em",
-      "perf": -2.03,
+      "perf": -2.09,
       "avg30": 0.46,
-      "perf6m": -19.35
+      "perf6m": -19.41
     },
     {
       "id": "apac",
@@ -269,9 +269,9 @@
     },
     {
       "id": "india",
-      "perf": 2.71,
+      "perf": 2.64,
       "avg30": 0.01,
-      "perf6m": 6.81
+      "perf6m": 6.74
     },
     {
       "id": "latam",
@@ -607,7 +607,7 @@
         "targetSpread": 70.2
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1651,
       "sektorHitAtAdd": 0.8255,
@@ -671,7 +671,7 @@
         "targetSpread": 28.9
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1225,
       "sektorHitAtAdd": 0.6127,
@@ -931,7 +931,7 @@
         "targetSpread": 5.5
       },
       "enrichAt": "2026-12-18",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.2626,
       "sektorHitAtAdd": 1.3129,
@@ -996,7 +996,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-18",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.2842,
       "sektorHitAtAdd": 1.4208,
@@ -1061,7 +1061,7 @@
         "targetSpread": 98.7
       },
       "enrichAt": "2026-12-18",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.241,
       "sektorHitAtAdd": 1.2048,
@@ -2692,6 +2692,68 @@
       "miss": 0
     },
     {
+      "ticker": "214450.KQ",
+      "name": "PharmaResearch Co., Ltd.",
+      "yahoo": "214450.KQ",
+      "sector": "health",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 6,
+        "outperform": 10,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 16,
+      "strongBuyPct": 38,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-18",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-18",
+      "perf6m": -17.18,
+      "perf6mAt": "2026-12-18",
+      "perf1mBefore": -10.38,
+      "upside": 81,
+      "pe": null,
+      "div": 1.52,
+      "factors": {
+        "forwardPe": 10.84,
+        "priceToBook": null,
+        "priceToSales": 3.74,
+        "evEbitda": 8.35,
+        "evRevenue": 3.33,
+        "grossMargin": 76.58,
+        "operatingMargin": 37.07,
+        "profitMargin": 26.05,
+        "ebitdaMargin": 39.85,
+        "roe": 23.19,
+        "roa": 13.87,
+        "revenueGrowth": 26.7,
+        "earningsGrowth": -38,
+        "earningsQGrowth": -38.8,
+        "debtToEquity": 29.33,
+        "currentRatio": 7.73,
+        "quickRatio": 6.37,
+        "payoutRatio": 24.58,
+        "heldInsiders": 34.97,
+        "heldInstitutions": 18.81,
+        "marketCap": 1664369637,
+        "beta": 0.52,
+        "distTo52High": -59,
+        "pos52Band": 6.2,
+        "distTo50dma": -9.7,
+        "distTo200dma": -26.48,
+        "recMean": 1.38,
+        "targetSpread": 49.4
+      },
+      "enrichAt": "2026-12-18",
+      "sektorPsi": 0.0079,
+      "sektorHit": 0.2089,
+      "sektorPsiAtAdd": 0.0079,
+      "sektorHitAtAdd": 0.2089
+    },
+    {
       "ticker": "DEZ",
       "name": "Deutz AG",
       "yahoo": "DEZ.DE",
@@ -3007,7 +3069,7 @@
         "targetSpread": 7.4
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1225,
       "sektorHitAtAdd": 0.6127,
@@ -3524,7 +3586,7 @@
         "targetSpread": 47.9
       },
       "enrichAt": "2026-12-17",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1808,
       "sektorHitAtAdd": 0.904,
@@ -3590,7 +3652,7 @@
         "targetSpread": 39.1
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.3264,
       "sektorHitAtAdd": 1.6322,
@@ -4886,7 +4948,7 @@
         "targetSpread": 52.8
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorPsiAtAdd": 0.012,
       "recheckAt": "2026-12-16",
       "miss": 0,
@@ -5146,7 +5208,7 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.3264,
       "sektorHitAtAdd": 1.6322,
@@ -5341,7 +5403,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-17",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.2835,
       "sektorHitAtAdd": 1.4177,
@@ -5932,6 +5994,69 @@
       "sektorHitAtAdd": 0.1193
     },
     {
+      "ticker": "TNIE.DE",
+      "name": "tonies SE",
+      "yahoo": "TNIE.DE",
+      "sector": "cons_cycl",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 1,
+        "outperform": 4,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 5,
+      "strongBuyPct": 20,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-18",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-18",
+      "perf6m": -1.44,
+      "perf6mAt": "2026-12-18",
+      "perf1mBefore": 3.53,
+      "upside": 46,
+      "pe": null,
+      "eps": -0.13,
+      "div": 0,
+      "factors": {
+        "forwardPe": 21.45,
+        "priceToBook": 4.2,
+        "priceToSales": 2.19,
+        "evEbitda": 36.73,
+        "evRevenue": 2.06,
+        "grossMargin": 50.54,
+        "operatingMargin": 2.77,
+        "profitMargin": -1.88,
+        "ebitdaMargin": 5.62,
+        "roe": -3.86,
+        "roa": 2.19,
+        "revenueGrowth": 37.5,
+        "earningsGrowth": null,
+        "earningsQGrowth": null,
+        "debtToEquity": 11.81,
+        "currentRatio": 1.51,
+        "quickRatio": 0.51,
+        "payoutRatio": 0,
+        "heldInsiders": 36.42,
+        "heldInstitutions": 20.84,
+        "marketCap": 1524607104,
+        "beta": 0.8,
+        "distTo52High": -15.62,
+        "pos52Band": 55,
+        "distTo50dma": -5.06,
+        "distTo200dma": 5.01,
+        "recMean": null,
+        "targetSpread": 16.7
+      },
+      "enrichAt": "2026-12-18",
+      "sektorPsi": 0.0188,
+      "sektorHit": 0.7482,
+      "sektorPsiAtAdd": 0.0188,
+      "sektorHitAtAdd": 0.7482
+    },
+    {
       "ticker": "5434",
       "name": "Topco Scientific Co.,Ltd.",
       "yahoo": "5434.TW",
@@ -5989,7 +6114,7 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-17",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1796,
       "sektorHitAtAdd": 0.8979,
@@ -8779,7 +8904,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-15",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorPsiAtAdd": 0.012,
       "recheckAt": "2026-12-16",
       "miss": 0,
@@ -9494,7 +9619,7 @@
         "targetSpread": 98.9
       },
       "enrichAt": "2026-12-17",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.3474,
       "sektorHitAtAdd": 1.7372,
@@ -12344,7 +12469,7 @@
         "targetSpread": 52.9
       },
       "enrichAt": "2026-12-16",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.1976,
       "sektorHitAtAdd": 0.9879,
@@ -12470,7 +12595,7 @@
         "targetSpread": 129.9
       },
       "enrichAt": "2026-12-16",
-      "sektorPsi": 0.0216,
+      "sektorPsi": 0.0175,
       "sektorHit": 1.7372,
       "sektorPsiAtAdd": 0.241,
       "sektorHitAtAdd": 1.2048,
@@ -12857,131 +12982,6 @@
       "sektorHit": 1.6353,
       "sektorPsiAtAdd": 0.0331,
       "sektorHitAtAdd": 1.5873
-    },
-    {
-      "ticker": "214450.KQ",
-      "name": "PharmaResearch Co., Ltd.",
-      "yahoo": "214450.KQ",
-      "sector": "health",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 6,
-        "outperform": 10,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 16,
-      "strongBuyPct": 38,
-      "via": "atlas",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-18",
-      "verifiedSource": "yahoo",
-      "seen": "2026-12-18",
-      "perf6m": -17.18,
-      "perf6mAt": "2026-12-18",
-      "perf1mBefore": -10.38,
-      "upside": 81,
-      "pe": null,
-      "div": 1.52,
-      "factors": {
-        "forwardPe": 10.84,
-        "priceToBook": null,
-        "priceToSales": 3.74,
-        "evEbitda": 8.35,
-        "evRevenue": 3.33,
-        "grossMargin": 76.58,
-        "operatingMargin": 37.07,
-        "profitMargin": 26.05,
-        "ebitdaMargin": 39.85,
-        "roe": 23.19,
-        "roa": 13.87,
-        "revenueGrowth": 26.7,
-        "earningsGrowth": -38,
-        "earningsQGrowth": -38.8,
-        "debtToEquity": 29.33,
-        "currentRatio": 7.73,
-        "quickRatio": 6.37,
-        "payoutRatio": 24.58,
-        "heldInsiders": 34.97,
-        "heldInstitutions": 18.81,
-        "marketCap": 1664369637,
-        "beta": 0.52,
-        "distTo52High": -59,
-        "pos52Band": 6.2,
-        "distTo50dma": -9.7,
-        "distTo200dma": -26.48,
-        "recMean": 1.38,
-        "targetSpread": 49.4
-      },
-      "enrichAt": "2026-12-18",
-      "sektorPsi": 0.0079,
-      "sektorHit": 0.2089,
-      "sektorPsiAtAdd": 0.0079,
-      "sektorHitAtAdd": 0.2089
-    },
-    {
-      "ticker": "TNIE.DE",
-      "name": "tonies SE",
-      "yahoo": "TNIE.DE",
-      "sector": "cons_cycl",
-      "buyPct": 100,
-      "ratingCounts": {
-        "buy": 1,
-        "outperform": 4,
-        "hold": 0,
-        "underperform": 0,
-        "sell": 0
-      },
-      "analysts": 5,
-      "strongBuyPct": 20,
-      "via": "atlas",
-      "source": "yahoo",
-      "verifiedAt": "2026-12-18",
-      "verifiedSource": "yahoo",
-      "seen": "2026-12-18",
-      "perf6m": -1.44,
-      "perf6mAt": "2026-12-18",
-      "perf1mBefore": 3.53,
-      "upside": 46,
-      "pe": null,
-      "eps": -0.13,
-      "div": 0,
-      "factors": {
-        "forwardPe": 21.45,
-        "priceToBook": 4.2,
-        "priceToSales": 2.19,
-        "evEbitda": 36.73,
-        "evRevenue": 2.06,
-        "grossMargin": 50.54,
-        "operatingMargin": 2.77,
-        "profitMargin": -1.88,
-        "ebitdaMargin": 5.62,
-        "roe": -3.86,
-        "roa": 2.19,
-        "revenueGrowth": 37.5,
-        "earningsGrowth": null,
-        "earningsQGrowth": null,
-        "debtToEquity": 11.81,
-        "currentRatio": 1.51,
-        "quickRatio": 0.51,
-        "payoutRatio": 0,
-        "heldInsiders": 36.42,
-        "heldInstitutions": 20.84,
-        "marketCap": 1524607104,
-        "beta": 0.8,
-        "distTo52High": -15.62,
-        "pos52Band": 55,
-        "distTo50dma": -5.06,
-        "distTo200dma": 5.01,
-        "recMean": null,
-        "targetSpread": 16.7
-      },
-      "enrichAt": "2026-12-18",
-      "sektorPsi": 0.0188,
-      "sektorHit": 0.7482,
-      "sektorPsiAtAdd": 0.0188,
-      "sektorHitAtAdd": 0.7482
     }
   ],
   "psiHistory": [
@@ -16573,6 +16573,5 @@
       }
     ]
   },
-  "blacklist": {},
-  "yahooAt": "2026-12-18T21:00:49.813Z"
+  "blacklist": {}
 }
