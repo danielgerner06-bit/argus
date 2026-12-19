@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-19",
-  "updatedAt": "2026-12-19T11:00:49.848Z",
+  "updatedAt": "2026-12-19T11:55:05.141Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -309,7 +309,7 @@
       "via": "gemini",
       "source": "stockanalysis+yahoo",
       "seen": "2026-06-05",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "perf6m": -40.81,
       "perf6mAt": "2026-12-17",
@@ -320,7 +320,7 @@
       "enrichAt": "2026-12-17",
       "sektorPsi": 0.0289,
       "sektorPsiAtAdd": 0.0085,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": -38.64,
@@ -437,7 +437,7 @@
       "strongBuyPct": 80,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-07-24",
       "perf6m": -26.25,
@@ -450,7 +450,7 @@
       "enrichAt": "2026-12-17",
       "sektorPsi": 0.0173,
       "sektorPsiAtAdd": 0.0076,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": 24.78,
@@ -1603,7 +1603,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-06-05",
       "perf6m": -37.97,
@@ -1616,7 +1616,7 @@
       "enrichAt": "2026-12-17",
       "sektorPsi": 0.0272,
       "sektorPsiAtAdd": 0.0078,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": 11.64,
@@ -1993,7 +1993,7 @@
       "strongBuyPct": 100,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-04",
       "perf6m": -44.32,
@@ -2038,7 +2038,7 @@
       "sektorHit": 1.3317,
       "sektorPsiAtAdd": 0.0358,
       "sektorHitAtAdd": 0.9721,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -2063,7 +2063,7 @@
       "via": "gemini",
       "source": "stockanalysis+yahoo",
       "seen": "2026-06-05",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "perf6m": 5.59,
       "perf6mAt": "2026-12-17",
@@ -2074,7 +2074,7 @@
       "enrichAt": "2026-12-17",
       "sektorPsi": 0.0289,
       "sektorPsiAtAdd": 0.0085,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": 15.81,
@@ -2708,7 +2708,7 @@
       "strongBuyPct": 38,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-18",
       "perf6m": -17.18,
@@ -2751,7 +2751,9 @@
       "sektorPsi": 0.0079,
       "sektorHit": 0.2089,
       "sektorPsiAtAdd": 0.0079,
-      "sektorHitAtAdd": 0.2089
+      "sektorHitAtAdd": 0.2089,
+      "recheckAt": "2026-12-19",
+      "miss": 0
     },
     {
       "ticker": "DEZ",
@@ -3158,7 +3160,7 @@
       "strongBuyPct": 75,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-08-07",
       "perf6m": -20.3,
@@ -3171,7 +3173,7 @@
       "enrichAt": "2026-12-15",
       "sektorPsi": 0.0024,
       "sektorPsiAtAdd": 0.004,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": 9.05,
@@ -3417,7 +3419,7 @@
       "strongBuyPct": 33,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-11-27",
       "perf6m": -26.21,
@@ -3462,7 +3464,7 @@
       "sektorHit": 1.8111,
       "sektorPsiAtAdd": 0.0246,
       "sektorHitAtAdd": 0.598,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -5427,7 +5429,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-05",
       "perf6m": -13.55,
@@ -5472,7 +5474,7 @@
       "sektorHit": 1.6353,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -5815,7 +5817,7 @@
       "strongBuyPct": 50,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-04",
       "perf6m": -3.49,
@@ -5860,7 +5862,7 @@
       "sektorHit": 0.557,
       "sektorPsiAtAdd": 0.0139,
       "sektorHitAtAdd": 0.4906,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -5945,7 +5947,7 @@
       "strongBuyPct": 80,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-07-02",
       "perf6m": -17.61,
@@ -5958,7 +5960,7 @@
       "enrichAt": "2026-12-15",
       "sektorPsi": 0.0579,
       "sektorPsiAtAdd": 0.0045,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0,
       "factors": {
         "forwardPe": 17.26,
@@ -6010,7 +6012,7 @@
       "strongBuyPct": 20,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-18",
       "perf6m": -1.44,
@@ -6054,7 +6056,9 @@
       "sektorPsi": 0.0188,
       "sektorHit": 0.7482,
       "sektorPsiAtAdd": 0.0188,
-      "sektorHitAtAdd": 0.7482
+      "sektorHitAtAdd": 0.7482,
+      "recheckAt": "2026-12-19",
+      "miss": 0
     },
     {
       "ticker": "5434",
@@ -6397,7 +6401,7 @@
       "strongBuyPct": 25,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -27.01,
@@ -6442,7 +6446,7 @@
       "sektorHit": 1.6353,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -6720,7 +6724,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-10-15",
       "perf6m": 2.96,
@@ -6765,7 +6769,7 @@
       "sektorHit": 0.2089,
       "sektorPsiAtAdd": 0.0013,
       "sektorHitAtAdd": 0.118,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -6785,7 +6789,7 @@
       "strongBuyPct": 67,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-10",
       "perf6m": 2.56,
@@ -6830,7 +6834,7 @@
         "targetSpread": 20.8
       },
       "enrichAt": "2026-12-16",
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -6915,7 +6919,7 @@
       "strongBuyPct": 33,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -21.84,
@@ -6960,7 +6964,7 @@
       "sektorHit": 1.8111,
       "sektorPsiAtAdd": 0.143,
       "sektorHitAtAdd": 1.1104,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -6980,7 +6984,7 @@
       "strongBuyPct": 40,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -4.28,
@@ -7025,7 +7029,7 @@
       "sektorHit": 1.3317,
       "sektorPsiAtAdd": 0.0212,
       "sektorHitAtAdd": 0.8521,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -7110,7 +7114,7 @@
       "strongBuyPct": 100,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-10",
       "perf6m": -6.16,
@@ -7155,7 +7159,7 @@
         "targetSpread": 10.1
       },
       "enrichAt": "2026-12-16",
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -7434,7 +7438,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-27",
       "perf6m": -2.5,
@@ -7479,7 +7483,7 @@
       "sektorHit": 0.7482,
       "sektorPsiAtAdd": 0.0036,
       "sektorHitAtAdd": 0.3129,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -7629,7 +7633,7 @@
       "strongBuyPct": 50,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -0.68,
@@ -7674,7 +7678,7 @@
       "sektorHit": 0.557,
       "sektorPsiAtAdd": 0.0073,
       "sektorHitAtAdd": 0.3576,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -7954,7 +7958,7 @@
       "strongBuyPct": 100,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 3.45,
@@ -7999,7 +8003,7 @@
       "sektorHit": 1.3317,
       "sektorPsiAtAdd": 0.0182,
       "sektorHitAtAdd": 0.7317,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -8474,7 +8478,7 @@
       "strongBuyPct": 83,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-03",
       "perf6m": -11.42,
@@ -8519,7 +8523,7 @@
       "sektorHit": 0.6017,
       "sektorPsiAtAdd": 0.0131,
       "sektorHitAtAdd": 0.722,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -9123,7 +9127,7 @@
       "strongBuyPct": 57,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-03",
       "perf6m": -29.5,
@@ -9168,7 +9172,7 @@
       "sektorHit": 1.6353,
       "sektorPsiAtAdd": 0.0265,
       "sektorHitAtAdd": 1.3433,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -11982,7 +11986,7 @@
       "strongBuyPct": 17,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-19",
       "verifiedSource": "yahoo",
       "seen": "2026-10-16",
       "perf6m": -5.56,
@@ -12026,7 +12030,7 @@
       "sektorHit": 0.2089,
       "sektorPsiAtAdd": 0.0014,
       "sektorHitAtAdd": 0.1344,
-      "recheckAt": "2026-12-12",
+      "recheckAt": "2026-12-19",
       "miss": 0
     },
     {
@@ -14265,31 +14269,31 @@
   "news": {
     "items": [
       {
-        "text": "Brent-Ölpreis hält sich bei 90 Dollar nach Tankerangriffen",
+        "text": "Wall Street feiert Hexensabbat mit Tech-Rally",
         "stamp": "18.12.26"
       },
       {
-        "text": "Micron-Enttäuschung reißt Tech-Aktien mit ins Minus",
+        "text": "Ölpreise steigen stark nach Tankerangriffen im Nahen Osten",
         "stamp": "18.12.26"
       },
       {
-        "text": "New York Fed: KI-Inflation erfordert höhere Zinsen",
+        "text": "Fed-Präsident Williams warnt vor KI-getriebener Inflation",
         "stamp": "18.12.26"
       },
       {
-        "text": "US-Repräsentantenhaus beschließt Importverbot für chinesische Autos",
+        "text": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
         "stamp": "18.12.26"
       },
       {
-        "text": "Rheinmetall verliert nach neuem Bundeswehr-Rahmenvertrag",
+        "text": "Anthropic schließt erstmals über zwei Billionen Dollar Marktkapitalisierung",
         "stamp": "18.12.26"
       },
       {
-        "text": "EZB bleibt beim Zinsausblick vorsichtig",
-        "stamp": "18.12.26"
+        "text": "Ratingagentur Moody's blickt düster in die VW-Zukunft",
+        "stamp": "19.12.26"
       }
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "inflation": {
     "year": 2026,
@@ -14741,7 +14745,7 @@
       "ai_semi": 921,
       "realestate": 419
     },
-    "heavyAt": "2026-12-18T15:56:48.929Z",
+    "heavyAt": "2026-12-19T11:54:52.399Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-18",
@@ -14971,38 +14975,6 @@
       "3308.HK": "comm"
     },
     "suggested": [
-      {
-        "name": "Elite Material Co., Ltd.",
-        "yahoo": "2383.TW",
-        "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-03T12:23:16.095Z",
-        "result": "perle"
-      },
-      {
-        "name": "Standard Nuclear, Inc.",
-        "yahoo": "STDN",
-        "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-03T12:23:16.095Z",
-        "result": "abgelehnt"
-      },
-      {
-        "name": "SL Corporation",
-        "yahoo": "005850.KS",
-        "at": "2026-11-17T04:38:27.590Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-03T12:23:16.095Z",
-        "result": "perle"
-      },
-      {
-        "name": "Brady Corporation",
-        "yahoo": "BRC",
-        "at": "2026-11-16T02:15:06.107Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-03T12:25:59.835Z",
-        "result": "abgelehnt"
-      },
       {
         "name": "Grupo Empresarial San José, S.A.",
         "yahoo": "GSJ.MC",
@@ -16570,9 +16542,40 @@
         "src": "atlas",
         "checkedAt": "2026-12-18T15:56:59.983Z",
         "result": "ohne Sektor"
+      },
+      {
+        "name": "Zhongji Innolight Co., Ltd.",
+        "yahoo": "3308.HK",
+        "at": "2026-11-26T04:12:47.928Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-19T11:54:57.274Z",
+        "result": "abgelehnt"
+      },
+      {
+        "name": "Coats Group plc",
+        "yahoo": "COA.L",
+        "at": "2026-11-25T04:56:42.271Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-19T11:54:57.274Z",
+        "result": "ohne Sektor"
+      },
+      {
+        "name": "Trevi Therapeutics, Inc.",
+        "yahoo": "TRVI",
+        "at": "2026-11-24T06:10:26.420Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-19T11:54:57.274Z",
+        "result": "abgelehnt"
+      },
+      {
+        "name": "Vicor Corporation",
+        "yahoo": "VICR",
+        "at": "2026-11-24T06:10:26.420Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-19T11:54:57.274Z",
+        "result": "abgelehnt"
       }
     ]
   },
-  "blacklist": {},
-  "yahooAt": "2026-12-19T11:00:49.848Z"
+  "blacklist": {}
 }
