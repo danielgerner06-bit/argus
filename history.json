@@ -148,7 +148,9 @@
       "seen": "2026-11-21",
       "seenMs": 1795219200000,
       "startPrice": 444.75,
-      "perf": [],
+      "perf": [
+        41.29
+      ],
       "highAt": "2026-12-20",
       "peakPerf": 45.18,
       "peakDay": "2026-12-18",
@@ -188,7 +190,8 @@
       "ctxEcbLast": 0,
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
-      "ctxCountryRisk": 74.4
+      "ctxCountryRisk": 74.4,
+      "prov": false
     },
     "2160": {
       "ticker": "2160",
@@ -244,6 +247,7 @@
       "seenMs": 1790035200000,
       "startPrice": 1.2799999713897705,
       "perf": [
+        0,
         0,
         0
       ],
@@ -979,7 +983,9 @@
       "seen": "2026-11-21",
       "seenMs": 1795219200000,
       "startPrice": 411,
-      "perf": [],
+      "perf": [
+        2.28
+      ],
       "highAt": "2026-12-20",
       "peakPerf": 12.92,
       "peakDay": "2026-12-03",
@@ -1019,7 +1025,8 @@
       "ctxEcbLast": 0,
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
-      "ctxCountryRisk": 74.4
+      "ctxCountryRisk": 74.4,
+      "prov": false
     },
     "5805": {
       "ticker": "5805",
@@ -2241,7 +2248,7 @@
       "peakPerf": 2.65,
       "peakDay": "2026-08-10",
       "peakMs": 1786323600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 18.77,
       "ctxVixChg1m": 2.36,
       "ctxFearGreed": 37,
@@ -2333,7 +2340,7 @@
       "seenMs": 1795910400000,
       "startPrice": 145150,
       "perf": [],
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 23.81,
       "ctxVixChg1m": 6.61,
       "ctxFearGreed": 24.89,
@@ -2429,14 +2436,16 @@
       "startPrice": 133900,
       "perf": [
         -11.43,
-        -36.41
+        -36.41,
+        -31.67
       ],
       "peakPerf": 18.26,
       "peakDay": "2026-10-01",
       "peakMs": 1790812800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
+        18.26,
         18.26,
         18.26
       ],
@@ -2556,7 +2565,7 @@
       "peakPerf": 60.42,
       "peakDay": "2026-06-22",
       "peakMs": 1782086400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 19.87,
       "ctxVixChg1m": 1.49,
       "ctxFearGreed": 33.77,
@@ -2650,7 +2659,7 @@
       "perf": [
         13.99
       ],
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "peakPerf": 21.62,
       "peakDay": "2026-12-03",
       "peakMs": 1796256000000,
@@ -2751,7 +2760,7 @@
       "perf": [
         -1.85
       ],
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "peakPerf": 0,
       "peakDay": "2026-11-09",
       "peakMs": 1794187800000,
@@ -2852,7 +2861,7 @@
       "perf": [
         15.78
       ],
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "peakPerf": 17.29,
       "peakDay": "2026-11-19",
       "peakMs": 1795051800000,
@@ -2958,7 +2967,7 @@
       "peakPerf": 2.45,
       "peakDay": "2026-11-04",
       "peakMs": 1793755800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 20.83,
       "ctxVixChg1m": 5.31,
       "ctxFearGreed": 23.54,
@@ -3068,7 +3077,7 @@
       "peakPerf": 3.91,
       "peakDay": "2026-08-14",
       "peakMs": 1786690800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.06,
       "ctxVixChg1m": -1.32,
       "ctxFearGreed": 54.63,
@@ -3173,7 +3182,7 @@
       "peakPerf": 4.6,
       "peakDay": "2026-09-30",
       "peakMs": 1790751600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.06,
       "ctxVixChg1m": -1.32,
       "ctxFearGreed": 54.63,
@@ -3291,7 +3300,7 @@
       "peakPerf": 21.28,
       "peakDay": "2026-11-10",
       "peakMs": 1794297600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.4,
       "ctxVixChg1m": -1.99,
       "ctxFearGreed": 54.57,
@@ -3406,7 +3415,7 @@
       "peakPerf": 0,
       "peakDay": "2026-06-05",
       "peakMs": 1780642800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1,
       "ctxVix": 15.4,
       "ctxVixChg1m": -1.99,
@@ -3522,7 +3531,7 @@
       "peakPerf": 148.47,
       "peakDay": "2026-10-28",
       "peakMs": 1793174400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.4,
       "ctxVixChg1m": -1.99,
       "ctxFearGreed": 54.57,
@@ -3640,7 +3649,7 @@
       "peakPerf": 2.53,
       "peakDay": "2026-06-12",
       "peakMs": 1781247600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.4,
       "ctxVixChg1m": -1.99,
       "ctxFearGreed": 54.57,
@@ -3757,7 +3766,7 @@
       "peakPerf": 48.19,
       "peakDay": "2026-06-25",
       "peakMs": 1782345600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 19.87,
       "ctxVixChg1m": 1.49,
       "ctxFearGreed": 33.77,
@@ -3876,7 +3885,7 @@
       "peakPerf": 4.09,
       "peakDay": "2026-10-06",
       "peakMs": 1791270000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "earningsGrowth": 76.3,
       "ctxVix": 17.68,
       "ctxVixChg1m": 0.42,
@@ -3995,7 +4004,7 @@
       "peakPerf": 9.62,
       "peakDay": "2026-07-13",
       "peakMs": 1783926000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 17.68,
       "ctxVixChg1m": 0.42,
       "ctxFearGreed": 33.51,
@@ -4111,7 +4120,7 @@
       "peakPerf": 6.81,
       "peakDay": "2026-07-01",
       "peakMs": 1782889200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1,
       "ctxVix": 17.68,
       "ctxVixChg1m": 0.42,
@@ -4227,7 +4236,7 @@
       "peakPerf": 25,
       "peakDay": "2026-08-04",
       "peakMs": 1785826800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "earningsQGrowth": -58.9,
       "recMean": 1,
       "ctxVix": 17.68,
@@ -4347,7 +4356,7 @@
       "peakPerf": 29.56,
       "peakDay": "2026-10-21",
       "peakMs": 1792566000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "targetHitMonth": 5,
       "targetHitDay": "2026-10-21",
       "ctxVix": 17.68,
@@ -4466,7 +4475,7 @@
       "peakPerf": 10.42,
       "peakDay": "2026-10-08",
       "peakMs": 1791442800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 17.68,
       "ctxVixChg1m": 0.42,
       "ctxFearGreed": 33.51,
@@ -4584,7 +4593,7 @@
       "peakPerf": 12.7,
       "peakDay": "2026-08-27",
       "peakMs": 1787814000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.2,
       "ctxVixChg1m": -2.23,
       "ctxFearGreed": 40.14,
@@ -4700,7 +4709,7 @@
       "peakPerf": 1.23,
       "peakDay": "2026-06-19",
       "peakMs": 1781852400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.2,
       "ctxVixChg1m": -2.23,
       "ctxFearGreed": 40.14,
@@ -4817,10 +4826,10 @@
       "targetHitMonth": 1,
       "targetHitDay": "2026-07-14",
       "sektorHitAtAdd": 0.3161,
-      "peakPerf": 44.18,
-      "peakDay": "2026-12-10",
-      "peakMs": 1796860800000,
-      "highAt": "2026-12-19",
+      "peakPerf": 47.82,
+      "peakDay": "2026-12-21",
+      "peakMs": 1797811200000,
+      "highAt": "2026-12-21",
       "ctxVix": 16.41,
       "ctxVixChg1m": -1.41,
       "ctxFearGreed": 39.51,
@@ -4938,7 +4947,7 @@
       "peakPerf": 34.7,
       "peakDay": "2026-12-07",
       "peakMs": 1796607000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "targetHitMonth": 5,
       "targetHitDay": "2026-10-23",
       "ctxVix": 16.4,
@@ -5052,7 +5061,7 @@
       "peakPerf": 2.57,
       "peakDay": "2026-06-29",
       "peakMs": 1782716400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 18.41,
       "ctxVixChg1m": 2.12,
       "ctxFearGreed": 24.66,
@@ -5168,7 +5177,7 @@
       "peakPerf": 9.25,
       "peakDay": "2026-07-06",
       "peakMs": 1783321200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.59,
       "ctxVixChg1m": 0.54,
       "ctxFearGreed": 31.63,
@@ -5283,7 +5292,7 @@
       "peakPerf": 7.56,
       "peakDay": "2026-08-11",
       "peakMs": 1786431600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 16.15,
       "ctxVixChg1m": 0.38,
       "ctxFearGreed": 32.54,
@@ -5397,7 +5406,7 @@
       "peakPerf": 52.43,
       "peakDay": "2026-12-18",
       "peakMs": 1797565500000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.84,
       "ctxVixChg1m": -3.08,
       "ctxFearGreed": 44.71,
@@ -5511,7 +5520,7 @@
       "peakPerf": 25.34,
       "peakDay": "2026-10-09",
       "peakMs": 1791529200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.03,
       "ctxVixChg1m": -4.84,
       "ctxFearGreed": 46.83,
@@ -5625,7 +5634,7 @@
       "peakPerf": 4.87,
       "peakDay": "2026-07-20",
       "peakMs": 1784530800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.03,
       "ctxVixChg1m": -4.84,
       "ctxFearGreed": 46.83,
@@ -5740,7 +5749,7 @@
       "peakPerf": 0.61,
       "peakDay": "2026-07-15",
       "peakMs": 1784073600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 17.16,
       "ctxVixChg1m": -5.06,
       "ctxFearGreed": 40.86,
@@ -5800,7 +5809,8 @@
         -2.44,
         -3.8,
         -7.15,
-        -10.33
+        -10.33,
+        -22.19
       ],
       "outperformPct": null,
       "prov": false,
@@ -5846,13 +5856,14 @@
         0.57,
         0.57,
         0.57,
+        0.57,
         0.57
       ],
       "sektorHitAtAdd": 0.4016,
       "peakPerf": 0.57,
       "peakDay": "2026-07-24",
       "peakMs": 1784876400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "earningsGrowth": -33.3,
       "earningsQGrowth": -30,
       "ctxVix": 18.7,
@@ -5962,7 +5973,7 @@
       "peakPerf": 6.38,
       "peakDay": "2026-08-25",
       "peakMs": 1787641200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "earningsQGrowth": 166,
       "ctxVix": 15.99,
       "ctxVixChg1m": -0.6,
@@ -6077,7 +6088,7 @@
       "peakPerf": 6.84,
       "peakDay": "2026-08-04",
       "peakMs": 1785826800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.99,
       "ctxVixChg1m": -0.6,
       "ctxFearGreed": 39.57,
@@ -6191,7 +6202,7 @@
       "peakPerf": 9.11,
       "peakDay": "2026-12-18",
       "peakMs": 1797580800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "ctxVix": 15.99,
       "ctxVixChg1m": -0.6,
       "ctxFearGreed": 39.57,
@@ -6306,7 +6317,7 @@
       "peakPerf": 2.02,
       "peakDay": "2026-08-27",
       "peakMs": 1787814000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1,
       "ctxVix": 15.86,
       "ctxVixChg1m": -0.29,
@@ -6417,7 +6428,7 @@
       "peakPerf": 8.22,
       "peakDay": "2026-08-11",
       "peakMs": 1786406400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "beta": 1.41,
       "recMean": 1,
       "ctxVix": 16.5,
@@ -6533,7 +6544,7 @@
       "peakPerf": 59.73,
       "peakDay": "2026-12-07",
       "peakMs": 1796630400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "targetHitMonth": 1,
       "targetHitDay": "2026-08-21",
       "ctxVix": 15.15,
@@ -6648,7 +6659,7 @@
       "peakPerf": 9.34,
       "peakDay": "2026-12-18",
       "peakMs": 1797580800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1,
       "ctxVix": 15.15,
       "ctxVixChg1m": -1.75,
@@ -6764,7 +6775,7 @@
       "peakPerf": 1.33,
       "peakDay": "2026-08-17",
       "peakMs": 1786950000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1.25,
       "ctxVix": 15.15,
       "ctxVixChg1m": -1.75,
@@ -6878,7 +6889,7 @@
       "peakPerf": 5.04,
       "peakDay": "2026-11-30",
       "peakMs": 1796025600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "recMean": 1,
       "ctxVix": 14.9,
       "ctxVixChg1m": -0.94,
@@ -6983,7 +6994,7 @@
       "peakPerf": 29.88,
       "peakDay": "2026-12-18",
       "peakMs": 1797580800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         3.98,
@@ -7100,7 +7111,7 @@
       "peakPerf": 15.01,
       "peakDay": "2026-10-05",
       "peakMs": 1791183600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         7.85,
@@ -7214,7 +7225,7 @@
       "peakPerf": 14.67,
       "peakDay": "2026-11-11",
       "peakMs": 1794384000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         8.22,
@@ -7327,7 +7338,7 @@
       "peakPerf": 7.51,
       "peakDay": "2026-09-15",
       "peakMs": 1789455600000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         7.51,
@@ -7433,7 +7444,7 @@
       "peakPerf": 4.63,
       "peakDay": "2026-09-09",
       "peakMs": 1788937200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         4.63,
@@ -7539,7 +7550,7 @@
       "peakPerf": 27.07,
       "peakDay": "2026-12-14",
       "peakMs": 1797206400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         12.03,
@@ -7647,7 +7658,7 @@
       "peakPerf": 10.24,
       "peakDay": "2026-10-05",
       "peakMs": 1791162000000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         7.63,
@@ -7753,7 +7764,7 @@
       "peakPerf": 5.3,
       "peakDay": "2026-10-06",
       "peakMs": 1791248400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         1.99,
@@ -7859,7 +7870,7 @@
       "peakPerf": 4.47,
       "peakDay": "2026-12-14",
       "peakMs": 1797235200000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0.36,
@@ -7964,7 +7975,7 @@
       "peakPerf": 1.31,
       "peakDay": "2026-09-16",
       "peakMs": 1789565400000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         1.31,
@@ -8069,7 +8080,7 @@
       "peakDay": "2026-12-16",
       "peakMs": 1797408000000,
       "sektorHitAtAdd": 0.2174,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0.7,
@@ -8174,7 +8185,7 @@
       "peakPerf": 38.07,
       "peakDay": "2026-11-25",
       "peakMs": 1795578300000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0.26,
@@ -8281,7 +8292,7 @@
       "peakPerf": 0,
       "peakDay": "2026-09-11",
       "peakMs": 1789098300000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0,
@@ -8386,7 +8397,7 @@
       "peakPerf": 34.09,
       "peakDay": "2026-11-18",
       "peakMs": 1794973500000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0.37,
@@ -8394,7 +8405,7 @@
         34.09
       ],
       "targetHitMonth": 3,
-      "targetHitDay": "2026-11-16",
+      "targetHitDay": "2026-11-13",
       "ctxVix": 17.84,
       "ctxVixChg1m": 3.29,
       "ctxFearGreed": 31.91,
@@ -8493,7 +8504,7 @@
       "peakPerf": 1.7,
       "peakDay": "2026-10-26",
       "peakMs": 1792986300000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         0,
@@ -8595,7 +8606,7 @@
         5.38,
         3.73
       ],
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "peakPerf": 11.52,
       "peakDay": "2026-10-22",
       "peakMs": 1792652400000,
@@ -8703,11 +8714,12 @@
       "peakPerf": 11.81,
       "peakDay": "2026-12-18",
       "peakMs": 1797580800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
         5.09,
-        5.09
+        5.09,
+        11.81
       ],
       "ctxVix": 14.81,
       "ctxVixChg1m": -1.2,
@@ -8801,14 +8813,16 @@
       "startPrice": 149100,
       "perf": [
         -23.5,
-        -43.65
+        -43.65,
+        -29.75
       ],
       "peakPerf": 22.93,
       "peakDay": "2026-10-01",
       "peakMs": 1790812800000,
-      "highAt": "2026-12-19",
+      "highAt": "2026-12-21",
       "prov": false,
       "perfHigh": [
+        22.93,
         22.93,
         22.93
       ],
@@ -11846,7 +11860,9 @@
       "seen": "2026-11-21",
       "seenMs": 1795219200000,
       "startPrice": 11.614999771118164,
-      "perf": [],
+      "perf": [
+        4.68
+      ],
       "highAt": "2026-12-20",
       "peakPerf": 10.21,
       "peakDay": "2026-12-03",
@@ -11886,7 +11902,8 @@
       "ctxEcbLast": 0,
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
-      "ctxCountryRisk": 76.3
+      "ctxCountryRisk": 76.3,
+      "prov": false
     },
     "ENENTO": {
       "ticker": "ENENTO",
@@ -11941,7 +11958,9 @@
       "seen": "2026-11-21",
       "seenMs": 1795219200000,
       "startPrice": 16.399999618530273,
-      "perf": [],
+      "perf": [
+        3.62
+      ],
       "highAt": "2026-12-20",
       "peakPerf": 4.79,
       "peakDay": "2026-12-18",
@@ -11981,7 +12000,8 @@
       "ctxEcbLast": 0,
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
-      "ctxCountryRisk": 71.1
+      "ctxCountryRisk": 71.1,
+      "prov": false
     },
     "WAGA": {
       "ticker": "WAGA",
@@ -12036,7 +12056,9 @@
       "seen": "2026-11-21",
       "seenMs": 1795219200000,
       "startPrice": 21.824999809265137,
-      "perf": [],
+      "perf": [
+        0
+      ],
       "highAt": "2026-12-20",
       "peakPerf": 2.51,
       "peakDay": "2026-11-30",
@@ -12076,7 +12098,8 @@
       "ctxEcbLast": 0,
       "ctxEcbRate": 2.5,
       "ctxEcb12m": 50,
-      "ctxCountryRisk": 55.9
+      "ctxCountryRisk": 55.9,
+      "prov": false
     },
     "002380.KS": {
       "ticker": "002380.KS",
@@ -14020,7 +14043,7 @@
       "pos52Band": 85.6,
       "distTo50dma": 4.4,
       "distTo200dma": 11.29,
-      "recMean": null,
+      "recMean": 1.25,
       "targetSpread": 9.9,
       "perf12mBefore": 20.92,
       "vol12m": 28.06,
@@ -19760,7 +19783,8 @@
       "pos52Band": 98.8,
       "distTo50dma": 22.65,
       "distTo200dma": 43.97,
-      "targetSpread": 0
+      "targetSpread": 0,
+      "recMean": 0
     },
     "CIE.MC": {
       "ticker": "CIE.MC",
@@ -21952,8 +21976,8 @@
       "pe": null,
       "perf6mAtAdd": -34.1,
       "perf1mBefore": 9.55,
-      "sektorPsiAtAdd": null,
-      "sektorHitAtAdd": null,
+      "sektorPsiAtAdd": 0.0282,
+      "sektorHitAtAdd": 1.8734,
       "analysts": 15,
       "div": 0.3,
       "forwardPe": 12.54,
@@ -22031,7 +22055,7 @@
     "factors": [
       {
         "name": "KGV",
-        "spread": 50.8,
+        "spread": 50.4,
         "best": {
           "k": "40+",
           "avg": 41.3,
@@ -22039,13 +22063,13 @@
         },
         "worst": {
           "k": "<15",
-          "avg": -9.5,
-          "n": 30
+          "avg": -9.1,
+          "n": 31
         }
       },
       {
         "name": "Kursziel",
-        "spread": 46.4,
+        "spread": 44.6,
         "best": {
           "k": "<10%",
           "avg": 31.9,
@@ -22053,31 +22077,31 @@
         },
         "worst": {
           "k": "40%+",
-          "avg": -14.5,
-          "n": 51
+          "avg": -12.7,
+          "n": 54
         }
       },
       {
         "name": "Dividende",
-        "spread": 20.6,
+        "spread": 20.2,
         "best": {
           "k": "<2%",
-          "avg": 6.7,
+          "avg": 6.9,
           "n": 34
         },
         "worst": {
           "k": "keine",
-          "avg": -13.9,
-          "n": 20
+          "avg": -13.3,
+          "n": 21
         }
       },
       {
         "name": "Strong Buy",
-        "spread": 11.7,
+        "spread": 12.8,
         "best": {
           "k": "<70%",
-          "avg": -1,
-          "n": 65
+          "avg": 0.1,
+          "n": 69
         },
         "worst": {
           "k": "95%+",
@@ -22087,7 +22111,7 @@
       },
       {
         "name": "Analysten",
-        "spread": 6.1,
+        "spread": 5.9,
         "best": {
           "k": "15+",
           "avg": 0.6,
@@ -22095,8 +22119,8 @@
         },
         "worst": {
           "k": "1-4",
-          "avg": -5.5,
-          "n": 64
+          "avg": -5.3,
+          "n": 66
         }
       }
     ],
@@ -22106,7 +22130,7 @@
       "avg": 59.5,
       "n": 4
     },
-    "sampleSize": 103,
+    "sampleSize": 108,
     "maxMonths": 6,
     "provisional": false
   }
