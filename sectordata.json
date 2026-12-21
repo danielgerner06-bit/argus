@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-21",
-  "updatedAt": "2026-12-21T17:00:49.896Z",
+  "updatedAt": "2026-12-21T18:00:49.965Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -159,9 +159,9 @@
     },
     {
       "id": "hardware",
-      "perf": 2.6,
+      "perf": 2.9,
       "avg30": 1.26,
-      "perf6m": -12.5
+      "perf6m": -12.25
     },
     {
       "id": "comm",
@@ -177,15 +177,15 @@
     },
     {
       "id": "finance",
-      "perf": -2.82,
+      "perf": -2.68,
       "avg30": 0.19,
-      "perf6m": 2.1
+      "perf6m": 2.25
     },
     {
       "id": "cons_cycl",
-      "perf": 0.35,
+      "perf": 0.49,
       "avg30": -0.25,
-      "perf6m": 2.24
+      "perf6m": 2.38
     },
     {
       "id": "cons_def",
@@ -195,9 +195,9 @@
     },
     {
       "id": "industrial",
-      "perf": 0.78,
+      "perf": 0.8,
       "avg30": 0.32,
-      "perf6m": -8.27
+      "perf6m": -8.25
     },
     {
       "id": "energy",
@@ -207,15 +207,15 @@
     },
     {
       "id": "materials",
-      "perf": -3.69,
+      "perf": -3.52,
       "avg30": 0.7,
-      "perf6m": -5.85
+      "perf6m": -5.69
     },
     {
       "id": "utilities",
-      "perf": -1.54,
+      "perf": -1.34,
       "avg30": 0.2,
-      "perf6m": -4.49
+      "perf6m": -4.29
     },
     {
       "id": "realestate",
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -2.93,
+      "perf": -2.9,
       "avg30": 0.07,
-      "perf6m": -5.57
+      "perf6m": -5.54
     },
     {
       "id": "germany",
@@ -257,15 +257,15 @@
     },
     {
       "id": "em",
-      "perf": -1.12,
+      "perf": -0.96,
       "avg30": 0.41,
-      "perf6m": -19.16
+      "perf6m": -19.02
     },
     {
       "id": "apac",
-      "perf": -2.14,
+      "perf": -2.05,
       "avg30": 1.03,
-      "perf6m": -16.94
+      "perf6m": -16.86
     },
     {
       "id": "india",
@@ -16990,5 +16990,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-21T17:00:49.896Z"
+  "yahooAt": "2026-12-21T18:00:49.965Z"
 }
