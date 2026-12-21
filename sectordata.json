@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-21",
-  "updatedAt": "2026-12-21T16:00:49.785Z",
+  "updatedAt": "2026-12-21T17:00:49.896Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -159,9 +159,9 @@
     },
     {
       "id": "hardware",
-      "perf": 2.96,
+      "perf": 2.6,
       "avg30": 1.26,
-      "perf6m": -12.19
+      "perf6m": -12.5
     },
     {
       "id": "comm",
@@ -171,21 +171,21 @@
     },
     {
       "id": "health",
-      "perf": -1.73,
+      "perf": -1.86,
       "avg30": 1.44,
-      "perf6m": 18.65
+      "perf6m": 18.49
     },
     {
       "id": "finance",
-      "perf": -2.68,
+      "perf": -2.82,
       "avg30": 0.19,
-      "perf6m": 2.25
+      "perf6m": 2.1
     },
     {
       "id": "cons_cycl",
-      "perf": 0.49,
+      "perf": 0.35,
       "avg30": -0.25,
-      "perf6m": 2.38
+      "perf6m": 2.24
     },
     {
       "id": "cons_def",
@@ -195,9 +195,9 @@
     },
     {
       "id": "industrial",
-      "perf": 0.8,
+      "perf": 0.78,
       "avg30": 0.32,
-      "perf6m": -8.25
+      "perf6m": -8.27
     },
     {
       "id": "energy",
@@ -207,15 +207,15 @@
     },
     {
       "id": "materials",
-      "perf": -3.19,
+      "perf": -3.69,
       "avg30": 0.7,
-      "perf6m": -5.36
+      "perf6m": -5.85
     },
     {
       "id": "utilities",
-      "perf": -1.47,
+      "perf": -1.54,
       "avg30": 0.2,
-      "perf6m": -4.42
+      "perf6m": -4.49
     },
     {
       "id": "realestate",
@@ -233,9 +233,9 @@
     },
     {
       "id": "europe",
-      "perf": -2.96,
+      "perf": -2.93,
       "avg30": 0.07,
-      "perf6m": -5.6
+      "perf6m": -5.57
     },
     {
       "id": "germany",
@@ -257,15 +257,15 @@
     },
     {
       "id": "em",
-      "perf": -0.99,
+      "perf": -1.12,
       "avg30": 0.41,
-      "perf6m": -19.05
+      "perf6m": -19.16
     },
     {
       "id": "apac",
-      "perf": -2.09,
+      "perf": -2.14,
       "avg30": 1.03,
-      "perf6m": -16.89
+      "perf6m": -16.94
     },
     {
       "id": "india",
@@ -16990,5 +16990,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-21T16:00:49.785Z"
+  "yahooAt": "2026-12-21T17:00:49.896Z"
 }
