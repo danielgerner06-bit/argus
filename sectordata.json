@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "updatedAt": "2026-12-22T16:00:50.063Z",
+  "updatedAt": "2026-12-22T17:00:49.854Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -189,15 +189,15 @@
     },
     {
       "id": "cons_def",
-      "perf": -2.9,
+      "perf": -2.79,
       "avg30": 1.3,
-      "perf6m": 4.92
+      "perf6m": 5.03
     },
     {
       "id": "industrial",
-      "perf": 2.93,
+      "perf": 2.86,
       "avg30": 0.33,
-      "perf6m": -7.84
+      "perf6m": -7.9
     },
     {
       "id": "energy",
@@ -207,9 +207,9 @@
     },
     {
       "id": "materials",
-      "perf": -0.97,
+      "perf": -1.04,
       "avg30": 0.69,
-      "perf6m": -4.34
+      "perf6m": -4.41
     },
     {
       "id": "utilities",
@@ -219,17 +219,17 @@
     },
     {
       "id": "realestate",
-      "perf": 2.9,
+      "perf": 2.94,
       "avg30": 0.73,
-      "perf6m": -0.87
+      "perf6m": -0.83
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": 1.63,
+      "perf": 1.61,
       "avg30": 0.48,
-      "perf6m": -0.82
+      "perf6m": -0.84
     },
     {
       "id": "europe",
@@ -245,15 +245,15 @@
     },
     {
       "id": "japan",
-      "perf": 2.65,
+      "perf": 2.48,
       "avg30": 0.7,
-      "perf6m": -3.7
+      "perf6m": -3.87
     },
     {
       "id": "china",
-      "perf": -0.62,
+      "perf": -0.55,
       "avg30": -2.43,
-      "perf6m": -9.81
+      "perf6m": -9.75
     },
     {
       "id": "em",
@@ -263,9 +263,9 @@
     },
     {
       "id": "apac",
-      "perf": -0.86,
+      "perf": -0.99,
       "avg30": 1.02,
-      "perf6m": -12.69
+      "perf6m": -12.8
     },
     {
       "id": "india",
@@ -275,15 +275,15 @@
     },
     {
       "id": "latam",
-      "perf": -0.49,
+      "perf": -0.59,
       "avg30": -0.19,
-      "perf6m": -11.95
+      "perf6m": -12.04
     },
     {
       "id": "world",
-      "perf": 1.34,
+      "perf": 1.25,
       "avg30": 0.41,
-      "perf6m": -1.46
+      "perf6m": -1.55
     }
   ],
   "topStocks": [
@@ -17412,5 +17412,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-22T16:00:50.063Z"
+  "yahooAt": "2026-12-22T17:00:49.854Z"
 }
