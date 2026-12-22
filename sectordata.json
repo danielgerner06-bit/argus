@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "updatedAt": "2026-12-22T14:00:50.162Z",
+  "updatedAt": "2026-12-22T16:00:50.063Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -148,142 +148,142 @@
     {
       "id": "software",
       "perf": 8.67,
-      "avg30": 0,
-      "perf6m": 19.59
+      "avg30": 0.04,
+      "perf6m": 19.61
     },
     {
       "id": "ai_semi",
-      "perf": 5.15,
-      "avg30": 3.28,
-      "perf6m": -30.22
+      "perf": 6.94,
+      "avg30": 3.3,
+      "perf6m": -26.65
     },
     {
       "id": "hardware",
-      "perf": 3.07,
-      "avg30": 1.26,
-      "perf6m": -12.1
+      "perf": 4.72,
+      "avg30": 1.27,
+      "perf6m": -8.64
     },
     {
       "id": "comm",
-      "perf": 8.29,
-      "avg30": -0.62,
-      "perf6m": 6.26
+      "perf": 12.14,
+      "avg30": -0.57,
+      "perf6m": 7.83
     },
     {
       "id": "health",
-      "perf": -1.73,
+      "perf": 0.34,
       "avg30": 1.44,
-      "perf6m": 18.65
+      "perf6m": 17.01
     },
     {
       "id": "finance",
-      "perf": -2.68,
+      "perf": -1.13,
       "avg30": 0.19,
-      "perf6m": 2.25
+      "perf6m": 2.29
     },
     {
       "id": "cons_cycl",
-      "perf": 0.38,
-      "avg30": -0.25,
-      "perf6m": 2.26
+      "perf": 1.54,
+      "avg30": -0.24,
+      "perf6m": 2.37
     },
     {
       "id": "cons_def",
-      "perf": -3.47,
-      "avg30": 1.31,
-      "perf6m": 5.67
+      "perf": -2.9,
+      "avg30": 1.3,
+      "perf6m": 4.92
     },
     {
       "id": "industrial",
-      "perf": 0.8,
-      "avg30": 0.32,
-      "perf6m": -8.25
+      "perf": 2.93,
+      "avg30": 0.33,
+      "perf6m": -7.84
     },
     {
       "id": "energy",
-      "perf": -2.02,
-      "avg30": 2.85,
-      "perf6m": 11.08
+      "perf": -0.56,
+      "avg30": 2.83,
+      "perf6m": 12.01
     },
     {
       "id": "materials",
-      "perf": -3.19,
-      "avg30": 0.7,
-      "perf6m": -5.37
+      "perf": -0.97,
+      "avg30": 0.69,
+      "perf6m": -4.34
     },
     {
       "id": "utilities",
-      "perf": -1.34,
+      "perf": -0.09,
       "avg30": 0.2,
-      "perf6m": -4.29
+      "perf6m": -4.66
     },
     {
       "id": "realestate",
-      "perf": 1.42,
-      "avg30": 0.72,
-      "perf6m": 0.43
+      "perf": 2.9,
+      "avg30": 0.73,
+      "perf6m": -0.87
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": -0.38,
-      "avg30": 0.47,
-      "perf6m": -2.28
+      "perf": 1.63,
+      "avg30": 0.48,
+      "perf6m": -0.82
     },
     {
       "id": "europe",
-      "perf": -2.9,
+      "perf": -1.22,
       "avg30": 0.07,
-      "perf6m": -5.54
+      "perf6m": -4.15
     },
     {
       "id": "germany",
-      "perf": -4.07,
+      "perf": -0.57,
       "avg30": -0.54,
-      "perf6m": -5.2
+      "perf6m": -2.49
     },
     {
       "id": "japan",
-      "perf": 0.67,
-      "avg30": 0.69,
-      "perf6m": -7.93
+      "perf": 2.65,
+      "avg30": 0.7,
+      "perf6m": -3.7
     },
     {
       "id": "china",
-      "perf": -2.89,
-      "avg30": -2.44,
-      "perf6m": -12.05
+      "perf": -0.62,
+      "avg30": -2.43,
+      "perf6m": -9.81
     },
     {
       "id": "em",
-      "perf": -0.6,
+      "perf": 0.53,
       "avg30": 0.42,
-      "perf6m": -18.73
+      "perf6m": -15.17
     },
     {
       "id": "apac",
-      "perf": -1.76,
-      "avg30": 1.03,
-      "perf6m": -16.62
+      "perf": -0.86,
+      "avg30": 1.02,
+      "perf6m": -12.69
     },
     {
       "id": "india",
-      "perf": 1.97,
+      "perf": 1.21,
       "avg30": 0.04,
-      "perf6m": 6.74
+      "perf6m": 6.06
     },
     {
       "id": "latam",
-      "perf": -3.41,
+      "perf": -0.49,
       "avg30": -0.19,
-      "perf6m": -13.83
+      "perf6m": -11.95
     },
     {
       "id": "world",
-      "perf": -1.02,
+      "perf": 1.34,
       "avg30": 0.41,
-      "perf6m": -3.29
+      "perf6m": -1.46
     }
   ],
   "topStocks": [
@@ -17412,5 +17412,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-22T14:00:50.162Z"
+  "yahooAt": "2026-12-22T16:00:50.063Z"
 }
