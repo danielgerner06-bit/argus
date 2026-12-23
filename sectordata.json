@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "updatedAt": "2026-12-23T15:00:49.856Z",
+  "updatedAt": "2026-12-23T16:00:49.835Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -189,9 +189,9 @@
     },
     {
       "id": "cons_def",
-      "perf": -2.34,
+      "perf": -2.32,
       "avg30": 1.28,
-      "perf6m": 5.52
+      "perf6m": 5.54
     },
     {
       "id": "industrial",
@@ -207,9 +207,9 @@
     },
     {
       "id": "materials",
-      "perf": -0.93,
+      "perf": -1.01,
       "avg30": 0.66,
-      "perf6m": -4.3
+      "perf6m": -4.38
     },
     {
       "id": "utilities",
@@ -227,9 +227,9 @@
   "bars30Region": [
     {
       "id": "usa",
-      "perf": 2.11,
+      "perf": 1.81,
       "avg30": 0.48,
-      "perf6m": -0.36
+      "perf6m": -0.65
     },
     {
       "id": "europe",
@@ -245,9 +245,9 @@
     },
     {
       "id": "japan",
-      "perf": 2.65,
+      "perf": 2.38,
       "avg30": 0.68,
-      "perf6m": -3.7
+      "perf6m": -3.96
     },
     {
       "id": "china",
@@ -263,9 +263,9 @@
     },
     {
       "id": "apac",
-      "perf": -0.52,
+      "perf": -0.79,
       "avg30": 0.99,
-      "perf6m": -12.38
+      "perf6m": -12.62
     },
     {
       "id": "india",
@@ -281,9 +281,9 @@
     },
     {
       "id": "world",
-      "perf": 1.72,
+      "perf": 1.64,
       "avg30": 0.41,
-      "perf6m": -1.09
+      "perf6m": -1.17
     }
   ],
   "topStocks": [
@@ -17517,5 +17517,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-23T15:00:49.856Z"
+  "yahooAt": "2026-12-23T16:00:49.835Z"
 }
