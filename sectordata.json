@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "updatedAt": "2026-12-24T16:00:49.893Z",
+  "updatedAt": "2026-12-24T16:51:14.099Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -153,9 +153,9 @@
     },
     {
       "id": "ai_semi",
-      "perf": 11.28,
+      "perf": 11.07,
       "avg30": 3.25,
-      "perf6m": -28.61
+      "perf6m": -28.75
     },
     {
       "id": "hardware",
@@ -245,9 +245,9 @@
     },
     {
       "id": "japan",
-      "perf": 3.61,
+      "perf": 3.69,
       "avg30": 0.69,
-      "perf6m": -3.27
+      "perf6m": -3.19
     },
     {
       "id": "china",
@@ -318,7 +318,7 @@
       "eps": -0.49,
       "div": 0,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0509,
+      "sektorPsi": 0.0398,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -352,7 +352,7 @@
         "recMean": null,
         "targetSpread": 23.3
       },
-      "sektorHit": 0.557,
+      "sektorHit": 0.5569,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -413,7 +413,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.093,
       "sektorHitAtAdd": 0.7223,
@@ -478,7 +478,7 @@
         "targetSpread": 78.4
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.143,
       "sektorHitAtAdd": 1.1104,
@@ -513,7 +513,7 @@
       "eps": -0.11,
       "div": 11.47,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.03,
+      "sektorPsi": 0.0279,
       "sektorPsiAtAdd": 0.0076,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -578,7 +578,7 @@
       "eps": 0.03,
       "div": 3.28,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorPsiAtAdd": 0.0082,
       "recheckAt": "2026-12-23",
       "miss": 0,
@@ -673,7 +673,7 @@
         "targetSpread": 83.2
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0792,
       "sektorHitAtAdd": 1.8111,
@@ -737,7 +737,7 @@
         "targetSpread": 109.7
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0282,
       "sektorHitAtAdd": 1.8734,
@@ -801,7 +801,7 @@
         "targetSpread": 34.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.2863,
       "sektorHitAtAdd": 1.4314,
@@ -866,7 +866,7 @@
         "targetSpread": 90.1
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0273,
       "sektorHitAtAdd": 0.664,
@@ -932,8 +932,8 @@
         "targetSpread": 5.5
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.2626,
       "sektorHitAtAdd": 1.3129,
       "recheckAt": "2026-12-18",
@@ -997,8 +997,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.2842,
       "sektorHitAtAdd": 1.4208,
       "recheckAt": "2026-12-18",
@@ -1062,8 +1062,8 @@
         "targetSpread": 98.7
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.241,
       "sektorHitAtAdd": 1.2048,
       "recheckAt": "2026-12-18",
@@ -1125,8 +1125,8 @@
         "targetSpread": 72.3
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
       "recheckAt": "2026-12-18",
@@ -1225,7 +1225,7 @@
       "pe": null,
       "div": 2.51,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.015,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -1259,7 +1259,7 @@
         "recMean": null,
         "targetSpread": 39
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -1320,7 +1320,7 @@
         "targetSpread": 71.6
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.1097,
       "sektorHitAtAdd": 0.8525,
@@ -1385,7 +1385,7 @@
         "targetSpread": 116.2
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.02,
       "sektorHitAtAdd": 0.5698,
@@ -1420,7 +1420,7 @@
       "eps": 0.67,
       "div": 0,
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.0344,
       "recheckAt": "2026-12-22",
       "miss": 0,
@@ -1518,7 +1518,7 @@
         "recMean": 1.44,
         "targetSpread": 60.5
       },
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorHitAtAdd": 0.2522
     },
     {
@@ -1578,8 +1578,8 @@
         "targetSpread": 70.2
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1651,
       "sektorHitAtAdd": 0.8255,
       "recheckAt": "2026-12-20",
@@ -1613,7 +1613,7 @@
       "eps": 43.19,
       "div": 3.58,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.1225,
+      "sektorPsi": 0.1908,
       "sektorPsiAtAdd": 0.0017,
       "recheckAt": "2026-12-23",
       "miss": 0,
@@ -1647,7 +1647,7 @@
         "recMean": null,
         "targetSpread": 4.1
       },
-      "sektorHit": 1.3897,
+      "sektorHit": 1.4493,
       "sektorHitAtAdd": 0.0766
     },
     {
@@ -1708,7 +1708,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.03,
+      "sektorPsi": 0.0279,
       "sektorHit": 1.1933,
       "sektorPsiAtAdd": 0.0143,
       "sektorHitAtAdd": 1.1933,
@@ -1772,8 +1772,8 @@
         "targetSpread": 82.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0359,
       "sektorHitAtAdd": 1.0922,
       "recheckAt": "2026-12-20",
@@ -1803,8 +1803,8 @@
       "perf6m": -33.29,
       "perf6mAt": "2026-12-21",
       "perf1mBefore": -35.92,
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0239,
       "sektorHitAtAdd": 1.6353,
       "upside": 90,
@@ -1873,7 +1873,7 @@
       "eps": 0.11,
       "div": 0,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.007,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -1968,11 +1968,11 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0345,
       "recheckAt": "2026-12-23",
       "miss": 0,
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -2006,7 +2006,7 @@
       "eps": 4.55,
       "div": 0,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0509,
+      "sektorPsi": 0.0398,
       "sektorPsiAtAdd": 0.0085,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -2040,7 +2040,7 @@
         "recMean": null,
         "targetSpread": 32.8
       },
-      "sektorHit": 0.557,
+      "sektorHit": 0.5569,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -2100,8 +2100,8 @@
         "targetSpread": 46.7
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.7922,
       "recheckAt": "2026-12-18",
@@ -2130,7 +2130,7 @@
       "perf6m": -25.63,
       "perf6mAt": "2026-12-23",
       "perf1mBefore": 5.94,
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0371,
       "sektorHitAtAdd": 2,
@@ -2229,7 +2229,7 @@
         "targetSpread": 60.3
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5534,
@@ -2294,8 +2294,8 @@
         "targetSpread": 42.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.0273,
       "sektorHitAtAdd": 1.9502,
       "recheckAt": "2026-12-22",
@@ -2329,7 +2329,7 @@
       "eps": 1.83,
       "div": 2.56,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorPsiAtAdd": 0.0078,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -2424,7 +2424,7 @@
         "targetSpread": 186.3
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0016,
       "sektorHitAtAdd": 0.1026,
@@ -2489,7 +2489,7 @@
         "targetSpread": 81.6
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.1512,
       "sektorHitAtAdd": 1.1742,
@@ -2553,8 +2553,8 @@
         "targetSpread": 7.4
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1225,
       "sektorHitAtAdd": 0.6127,
       "recheckAt": "2026-12-23",
@@ -2588,7 +2588,7 @@
       "eps": 2.59,
       "div": 4.85,
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.004,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -2682,8 +2682,8 @@
         "targetSpread": 49.4
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0079,
       "sektorHitAtAdd": 0.2089,
       "recheckAt": "2026-12-19",
@@ -2747,8 +2747,8 @@
         "targetSpread": 38.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.209,
       "recheckAt": "2026-12-20",
@@ -2812,8 +2812,8 @@
         "targetSpread": 35.5
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.3923,
       "recheckAt": "2026-12-20",
@@ -2877,8 +2877,8 @@
         "targetSpread": 27.9
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0358,
       "sektorHitAtAdd": 0.9721,
       "recheckAt": "2026-12-19",
@@ -2941,7 +2941,7 @@
         "targetSpread": 29.4
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.2016,
@@ -3006,7 +3006,7 @@
         "targetSpread": 60.6
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.1263,
       "sektorHitAtAdd": 0.981,
@@ -3071,8 +3071,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0167,
       "sektorHitAtAdd": 0.672,
       "recheckAt": "2026-12-18",
@@ -3106,7 +3106,7 @@
       "eps": 0.46,
       "div": 0,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0509,
+      "sektorPsi": 0.0398,
       "sektorPsiAtAdd": 0.0019,
       "recheckAt": "2026-12-20",
       "miss": 0,
@@ -3140,7 +3140,7 @@
         "recMean": null,
         "targetSpread": 10.1
       },
-      "sektorHit": 0.557,
+      "sektorHit": 0.5569,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -3203,7 +3203,7 @@
       "enrichAt": "2026-12-23",
       "sektorPsi": 0.009,
       "sektorPsiAtAdd": 0.0434,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorHitAtAdd": 0.2174,
       "recheckAt": "2026-12-24",
       "miss": 0
@@ -3231,7 +3231,7 @@
       "perf6m": -52.73,
       "perf6mAt": "2026-12-20",
       "perf1mBefore": 5.52,
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.2606,
       "sektorHitAtAdd": 1.3029,
@@ -3330,8 +3330,8 @@
         "targetSpread": 43.2
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942,
       "recheckAt": "2026-12-18",
@@ -3395,7 +3395,7 @@
         "targetSpread": 44.5
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0725,
       "sektorHitAtAdd": 1.7476,
@@ -3460,11 +3460,11 @@
         "targetSpread": 40.8
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.01,
+      "sektorPsi": 0.0133,
       "sektorPsiAtAdd": 0.0016,
       "recheckAt": "2026-12-23",
       "miss": 0,
-      "sektorHit": 0.2088,
+      "sektorHit": 0.2237,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -3525,7 +3525,7 @@
         "targetSpread": 83.5
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.1097,
       "sektorHitAtAdd": 0.8525,
@@ -3555,7 +3555,7 @@
       "perf6m": -14.66,
       "perf6mAt": "2026-12-23",
       "perf1mBefore": -4.52,
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.019,
       "sektorHitAtAdd": 0.6608,
@@ -3719,8 +3719,8 @@
         "targetSpread": 71.4
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466,
       "recheckAt": "2026-12-24",
@@ -3784,7 +3784,7 @@
         "targetSpread": 21.8
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0283,
       "sektorHitAtAdd": 0.3377,
@@ -3849,7 +3849,7 @@
         "targetSpread": 55.5
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0246,
       "sektorHitAtAdd": 0.598,
@@ -3912,8 +3912,8 @@
         "targetSpread": 47.9
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1808,
       "sektorHitAtAdd": 0.904,
       "recheckAt": "2026-12-23",
@@ -3977,8 +3977,8 @@
         "targetSpread": 28.9
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1225,
       "sektorHitAtAdd": 0.6127,
       "recheckAt": "2026-12-23",
@@ -4041,8 +4041,8 @@
         "targetSpread": 56.1
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
       "recheckAt": "2026-12-20",
@@ -4106,11 +4106,11 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.034,
       "recheckAt": "2026-12-20",
       "miss": 0,
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -4141,7 +4141,7 @@
       "eps": 0.11,
       "div": 0,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -4175,7 +4175,7 @@
         "recMean": null,
         "targetSpread": 0
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -4236,7 +4236,7 @@
         "targetSpread": 43
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.4415,
@@ -4301,8 +4301,8 @@
         "targetSpread": 39.3
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3324,
       "recheckAt": "2026-12-20",
@@ -4336,7 +4336,7 @@
       "eps": 336.09,
       "div": 0.34,
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorPsiAtAdd": 0.0133,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -4431,8 +4431,8 @@
         "targetSpread": 85.2
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1905,
       "recheckAt": "2026-12-22",
@@ -4496,7 +4496,7 @@
         "targetSpread": 44
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0383,
       "sektorHitAtAdd": 1.9367,
@@ -4626,7 +4626,7 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorHit": 0.223,
       "sektorPsiAtAdd": 0.0024,
       "sektorHitAtAdd": 0.2417,
@@ -4690,7 +4690,7 @@
         "targetSpread": 38.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0177,
       "sektorHitAtAdd": 0.617,
@@ -4754,7 +4754,7 @@
         "targetSpread": 18.2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0236,
       "sektorHitAtAdd": 0.7919,
@@ -4819,8 +4819,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0519,
       "sektorHitAtAdd": 1.3317,
       "recheckAt": "2026-12-22",
@@ -4884,8 +4884,8 @@
         "targetSpread": 39.1
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.3264,
       "sektorHitAtAdd": 1.6322,
       "recheckAt": "2026-12-18",
@@ -4950,7 +4950,7 @@
       },
       "enrichAt": "2026-12-20",
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.0043,
       "sektorHitAtAdd": 0.369,
       "recheckAt": "2026-12-23",
@@ -5014,8 +5014,8 @@
         "targetSpread": 80.3
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466,
       "recheckAt": "2026-12-19",
@@ -5078,8 +5078,8 @@
         "targetSpread": 23.3
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.004,
       "sektorHitAtAdd": 0.3378,
       "recheckAt": "2026-12-22",
@@ -5143,11 +5143,11 @@
         "targetSpread": 52.8
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
+      "sektorPsi": 0.024,
       "sektorPsiAtAdd": 0.012,
       "recheckAt": "2026-12-23",
       "miss": 0,
-      "sektorHit": 2.0563,
+      "sektorHit": 2.1622,
       "sektorHitAtAdd": 0.277
     },
     {
@@ -5208,8 +5208,8 @@
         "targetSpread": 29.2
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0037,
       "sektorHitAtAdd": 0.2661,
       "recheckAt": "2026-12-20",
@@ -5272,8 +5272,8 @@
         "targetSpread": 50
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.01,
       "sektorHitAtAdd": 0.6828,
       "recheckAt": "2026-12-23",
@@ -5301,7 +5301,7 @@
       "verifiedSource": "yahoo",
       "seen": "2026-12-15",
       "perf1mBefore": -4.91,
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.337,
       "sektorHitAtAdd": 1.685,
@@ -5403,8 +5403,8 @@
         "targetSpread": 58
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995,
       "recheckAt": "2026-12-18",
@@ -5468,7 +5468,7 @@
         "targetSpread": 47.3
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorHit": 0.7203,
       "sektorPsiAtAdd": 0.1116,
       "sektorHitAtAdd": 0.5579,
@@ -5533,7 +5533,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorHit": 0.7203,
       "sektorPsiAtAdd": 0.0435,
       "sektorHitAtAdd": 0.7203,
@@ -5598,8 +5598,8 @@
         "targetSpread": 17.7
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.029,
       "sektorHitAtAdd": 2.0563,
       "recheckAt": "2026-12-23",
@@ -5728,8 +5728,8 @@
         "targetSpread": 11.4
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.0273,
       "sektorHitAtAdd": 1.9502,
       "recheckAt": "2026-12-22",
@@ -5792,7 +5792,7 @@
         "targetSpread": 46.3
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.4415,
@@ -5857,8 +5857,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.2835,
       "sektorHitAtAdd": 1.4177,
       "recheckAt": "2026-12-22",
@@ -5922,7 +5922,7 @@
         "targetSpread": 60.8
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.2863,
       "sektorHitAtAdd": 1.4314,
@@ -5987,8 +5987,8 @@
         "targetSpread": 3.4
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.6479,
       "recheckAt": "2026-12-19",
@@ -6052,8 +6052,8 @@
         "targetSpread": 27.5
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0104,
       "sektorHitAtAdd": 0.7684,
       "recheckAt": "2026-12-23",
@@ -6117,8 +6117,8 @@
         "targetSpread": 117
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0219,
       "sektorHitAtAdd": 1.4406,
       "recheckAt": "2026-12-18",
@@ -6182,7 +6182,7 @@
         "targetSpread": 16.7
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0188,
       "sektorHitAtAdd": 0.7482,
@@ -6246,7 +6246,7 @@
         "targetSpread": 7.9
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5534,
@@ -6311,8 +6311,8 @@
         "targetSpread": 12.8
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0139,
       "sektorHitAtAdd": 0.4906,
       "recheckAt": "2026-12-19",
@@ -6376,7 +6376,7 @@
         "targetSpread": 31.3
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorHit": 0.223,
       "sektorPsiAtAdd": 0.0044,
       "sektorHitAtAdd": 0.2454,
@@ -6440,7 +6440,7 @@
         "targetSpread": 90.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.3243,
       "sektorHitAtAdd": 1.6213,
@@ -6505,8 +6505,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.2902,
       "sektorHitAtAdd": 1.451,
       "recheckAt": "2026-12-23",
@@ -6570,8 +6570,8 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1796,
       "sektorHitAtAdd": 0.8979,
       "recheckAt": "2026-12-20",
@@ -6634,8 +6634,8 @@
         "targetSpread": 32.7
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0066,
       "sektorHitAtAdd": 0.4397,
       "recheckAt": "2026-12-22",
@@ -6668,7 +6668,7 @@
       "pe": null,
       "div": 1.46,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0102,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -6702,7 +6702,7 @@
         "recMean": 1.5,
         "targetSpread": 30.7
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -6733,7 +6733,7 @@
       "eps": 0.84,
       "div": 0,
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorPsiAtAdd": 0.0045,
       "recheckAt": "2026-12-19",
       "miss": 0,
@@ -6827,7 +6827,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0074,
       "sektorHitAtAdd": 0.4854,
@@ -6857,8 +6857,8 @@
       "perf6m": -2.72,
       "perf6mAt": "2026-12-20",
       "perf1mBefore": -3.93,
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0233,
       "sektorHitAtAdd": 1.5385,
       "upside": 41,
@@ -6927,7 +6927,7 @@
       "eps": 1.91,
       "div": 6.63,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0509,
+      "sektorPsi": 0.0398,
       "sektorPsiAtAdd": 0.0047,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -6961,7 +6961,7 @@
         "recMean": null,
         "targetSpread": 5.8
       },
-      "sektorHit": 0.557,
+      "sektorHit": 0.5569,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -7021,8 +7021,8 @@
         "targetSpread": 57.1
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0492,
       "sektorHitAtAdd": 1.7318,
       "recheckAt": "2026-12-23",
@@ -7055,7 +7055,7 @@
       "pe": null,
       "div": 4.78,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0123,
       "recheckAt": "2026-12-23",
       "miss": 0,
@@ -7089,7 +7089,7 @@
         "recMean": null,
         "targetSpread": 24.5
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -7150,8 +7150,8 @@
         "targetSpread": 7.4
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0027,
       "sektorHitAtAdd": 0.1961,
       "recheckAt": "2026-12-23",
@@ -7215,7 +7215,7 @@
         "targetSpread": 17.5
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0074,
       "sektorHitAtAdd": 0.2472,
@@ -7250,7 +7250,7 @@
       "eps": 0.55,
       "div": 5.47,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorPsiAtAdd": 0.0071,
       "recheckAt": "2026-12-23",
       "miss": 0,
@@ -7345,7 +7345,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorHit": 0.7203,
       "sektorPsiAtAdd": 0.0064,
       "sektorHitAtAdd": 0.6158,
@@ -7410,8 +7410,8 @@
         "targetSpread": 41.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0061,
       "sektorHitAtAdd": 0.1513,
       "recheckAt": "2026-12-22",
@@ -7445,7 +7445,7 @@
       "eps": 243.04,
       "div": 2.11,
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
+      "sektorPsi": 0.0398,
       "sektorPsiAtAdd": 0.0037,
       "recheckAt": "2026-12-20",
       "miss": 0,
@@ -7479,7 +7479,7 @@
         "recMean": 1.33,
         "targetSpread": 49.3
       },
-      "sektorHit": 0.557,
+      "sektorHit": 0.5569,
       "sektorHitAtAdd": 0.138
     },
     {
@@ -7505,8 +7505,8 @@
       "perf6m": -6.21,
       "perf6mAt": "2026-12-20",
       "perf1mBefore": 1.94,
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0233,
       "sektorHitAtAdd": 1.5385,
       "upside": 36,
@@ -7605,8 +7605,8 @@
         "targetSpread": 35.6
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.3264,
       "sektorHitAtAdd": 1.6322,
       "recheckAt": "2026-12-18",
@@ -7670,8 +7670,8 @@
         "targetSpread": 19.4
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0212,
       "sektorHitAtAdd": 0.8521,
       "recheckAt": "2026-12-19",
@@ -7735,8 +7735,8 @@
         "targetSpread": 43.5
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0081,
       "sektorHitAtAdd": 0.5013,
       "recheckAt": "2026-12-24",
@@ -7800,7 +7800,7 @@
         "targetSpread": 21.1
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0036,
       "sektorHitAtAdd": 0.3129,
@@ -7865,8 +7865,8 @@
         "targetSpread": 46.7
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0122,
       "sektorHitAtAdd": 0.5456,
       "recheckAt": "2026-12-20",
@@ -7900,7 +7900,7 @@
       "eps": 24.1,
       "div": 4.57,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorPsiAtAdd": 0.004,
       "recheckAt": "2026-12-23",
       "miss": 0,
@@ -7995,7 +7995,7 @@
         "targetSpread": 12.4
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.143,
       "sektorHitAtAdd": 1.1104,
@@ -8060,8 +8060,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0379,
       "sektorHitAtAdd": 1.1522,
       "recheckAt": "2026-12-22",
@@ -8095,7 +8095,7 @@
       "eps": 1.26,
       "div": 0.45,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0109,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -8129,7 +8129,7 @@
         "recMean": null,
         "targetSpread": 6.3
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -8190,8 +8190,8 @@
         "targetSpread": 16.9
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0013,
       "sektorHitAtAdd": 0.118,
       "recheckAt": "2026-12-19",
@@ -8255,7 +8255,7 @@
         "targetSpread": 11.3
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0041,
       "sektorHitAtAdd": 0.3575,
@@ -8320,7 +8320,7 @@
         "targetSpread": 6.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.0725,
       "sektorHitAtAdd": 1.7476,
@@ -8385,7 +8385,7 @@
         "targetSpread": 17.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.03,
+      "sektorPsi": 0.0279,
       "sektorHit": 1.1933,
       "sektorPsiAtAdd": 0.0234,
       "sektorHitAtAdd": 0.9569,
@@ -8450,8 +8450,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0182,
       "sektorHitAtAdd": 0.7317,
       "recheckAt": "2026-12-19",
@@ -8515,8 +8515,8 @@
         "targetSpread": 4.8
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0073,
       "sektorHitAtAdd": 0.3576,
       "recheckAt": "2026-12-19",
@@ -8580,7 +8580,7 @@
         "targetSpread": 13.1
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.3235,
@@ -8615,7 +8615,7 @@
       "eps": 171.06,
       "div": 2.98,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.0052,
       "recheckAt": "2026-12-24",
       "miss": 0,
@@ -8775,7 +8775,7 @@
         "targetSpread": 7.6
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorHit": 0.7203,
       "sektorPsiAtAdd": 0.0131,
       "sektorHitAtAdd": 0.722,
@@ -8840,8 +8840,8 @@
         "targetSpread": 1.9
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0039,
       "sektorHitAtAdd": 0.1644,
       "recheckAt": "2026-12-20",
@@ -8864,7 +8864,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-06-16",
       "perf6m": 9.02,
@@ -8875,9 +8875,9 @@
       "eps": 1.83,
       "div": 2.52,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.025,
-      "recheckAt": "2026-12-17",
+      "recheckAt": "2026-12-24",
       "miss": 0,
       "factors": {
         "forwardPe": 9.07,
@@ -8909,7 +8909,7 @@
         "recMean": null,
         "targetSpread": 22
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -8970,8 +8970,8 @@
         "targetSpread": 7.7
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3798,
       "recheckAt": "2026-12-22",
@@ -9035,8 +9035,8 @@
         "targetSpread": 8.3
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0219,
       "sektorHitAtAdd": 1.4406,
       "recheckAt": "2026-12-22",
@@ -9059,14 +9059,14 @@
       "strongBuyPct": 0,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-16",
       "perf6m": 2.61,
       "perf6mAt": "2026-12-21",
       "perf1mBefore": -3.38,
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0104,
       "sektorHitAtAdd": 0.5572,
       "upside": 26,
@@ -9104,7 +9104,7 @@
         "targetSpread": 11.7
       },
       "enrichAt": "2026-12-21",
-      "recheckAt": "2026-12-17",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9124,7 +9124,7 @@
       "strongBuyPct": 67,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-05",
       "perf6m": -8.41,
@@ -9169,7 +9169,7 @@
       "sektorHit": 0.6639,
       "sektorPsiAtAdd": 0.0103,
       "sektorHitAtAdd": 0.5814,
-      "recheckAt": "2026-12-15",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9189,7 +9189,7 @@
       "strongBuyPct": 26,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-23",
       "perf6m": 8.16,
@@ -9233,7 +9233,9 @@
         "recMean": 1.26,
         "targetSpread": 39.2
       },
-      "enrichAt": "2026-12-23"
+      "enrichAt": "2026-12-23",
+      "recheckAt": "2026-12-24",
+      "miss": 0
     },
     {
       "ticker": "WGX",
@@ -9252,7 +9254,7 @@
       "strongBuyPct": 14,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-11-20",
       "perf6m": 16.37,
@@ -9293,11 +9295,11 @@
         "targetSpread": 35.1
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0057,
       "sektorHitAtAdd": 0.3778,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9357,8 +9359,8 @@
         "targetSpread": 39.6
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0105,
       "sektorHitAtAdd": 0.7231,
       "recheckAt": "2026-12-20",
@@ -9423,7 +9425,7 @@
         "targetSpread": 24.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0029,
       "sektorHitAtAdd": 0.2692,
@@ -9458,7 +9460,7 @@
       "eps": 6.4,
       "div": 2.28,
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.01,
+      "sektorPsi": 0.0133,
       "sektorPsiAtAdd": 0.0009,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -9492,7 +9494,7 @@
         "recMean": 1.21,
         "targetSpread": 40.9
       },
-      "sektorHit": 0.2088,
+      "sektorHit": 0.2237,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -9512,7 +9514,7 @@
       "strongBuyPct": 33,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -2.27,
@@ -9553,11 +9555,11 @@
         "targetSpread": 8.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0167,
       "sektorHitAtAdd": 0.672,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9577,7 +9579,7 @@
       "strongBuyPct": 0,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-11-18",
       "perf6m": 4.85,
@@ -9618,11 +9620,11 @@
         "targetSpread": 5.1
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0028,
       "sektorHitAtAdd": 0.254,
-      "recheckAt": "2026-12-17",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9642,13 +9644,13 @@
       "strongBuyPct": 89,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-10",
       "perf6m": 4.7,
       "perf6mAt": "2026-12-20",
       "perf1mBefore": 10.86,
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0107,
       "sektorHitAtAdd": 0.5293,
@@ -9687,7 +9689,7 @@
         "targetSpread": 12.3
       },
       "enrichAt": "2026-12-21",
-      "recheckAt": "2026-12-15",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9707,7 +9709,7 @@
       "strongBuyPct": 44,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 17.51,
@@ -9748,11 +9750,11 @@
         "targetSpread": 23.4
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0082,
       "sektorHitAtAdd": 0.4021,
-      "recheckAt": "2026-12-15",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -9813,8 +9815,8 @@
         "targetSpread": 22.5
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0265,
       "sektorHitAtAdd": 1.3433,
       "recheckAt": "2026-12-19",
@@ -9848,7 +9850,7 @@
       "eps": 3.1,
       "div": 2.69,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorPsiAtAdd": 0.0029,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -9902,7 +9904,7 @@
       "strongBuyPct": 30,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-22",
       "perf6m": -1.1,
@@ -9943,10 +9945,12 @@
         "targetSpread": 13.4
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.2902,
-      "sektorHitAtAdd": 1.451
+      "sektorHitAtAdd": 1.451,
+      "recheckAt": "2026-12-24",
+      "miss": 0
     },
     {
       "ticker": "OEM-B.ST",
@@ -9965,7 +9969,7 @@
       "strongBuyPct": 0,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 4.08,
@@ -10006,11 +10010,11 @@
         "targetSpread": 30.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9985,
-      "recheckAt": "2026-12-15",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10036,8 +10040,8 @@
       "perf6m": -3.33,
       "perf6mAt": "2026-12-22",
       "perf1mBefore": -1.47,
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0519,
       "sektorHitAtAdd": 1.3317,
       "upside": 21,
@@ -10095,7 +10099,7 @@
       "strongBuyPct": 0,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-09-01",
       "perf6m": 64.91,
@@ -10135,11 +10139,11 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-20",
-      "sektorPsi": 0.0316,
+      "sektorPsi": 0.024,
       "sektorPsiAtAdd": 0.012,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0,
-      "sektorHit": 2.0563,
+      "sektorHit": 2.1622,
       "sektorHitAtAdd": 0.277
     },
     {
@@ -10200,8 +10204,8 @@
         "targetSpread": 98.9
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.3474,
       "sektorHitAtAdd": 1.7372,
       "recheckAt": "2026-12-18",
@@ -10224,7 +10228,7 @@
       "strongBuyPct": 25,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 30.05,
@@ -10265,11 +10269,11 @@
         "targetSpread": 9.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0295,
       "sektorHitAtAdd": 0.2899,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10279,17 +10283,17 @@
       "sector": "health",
       "buyPct": 100,
       "ratingCounts": {
-        "buy": 3,
-        "outperform": 5,
+        "buy": 5,
+        "outperform": 6,
         "hold": 0,
         "underperform": 0,
         "sell": 0
       },
-      "analysts": 8,
+      "analysts": 11,
       "strongBuyPct": 45,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-09",
       "perf6m": -2.75,
@@ -10330,11 +10334,11 @@
         "targetSpread": 9.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0049,
       "sektorHitAtAdd": 0.1942,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10358,8 +10362,8 @@
       "verifiedSource": "yahoo",
       "seen": "2026-12-05",
       "perf1mBefore": 15.9,
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0135,
       "sektorHitAtAdd": 0.5128,
       "perf6m": 5.03,
@@ -10460,8 +10464,8 @@
         "targetSpread": 18.8
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0045,
       "sektorHitAtAdd": 0.2093,
       "recheckAt": "2026-12-20",
@@ -10484,7 +10488,7 @@
       "strongBuyPct": 33,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 18.08,
@@ -10526,10 +10530,10 @@
       },
       "enrichAt": "2026-12-21",
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.0101,
       "sektorHitAtAdd": 1.0081,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10553,7 +10557,7 @@
       "verifiedSource": "yahoo",
       "seen": "2026-12-15",
       "perf1mBefore": 2.86,
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0203,
       "sektorHitAtAdd": 0.7045,
@@ -10655,7 +10659,7 @@
         "targetSpread": 56.7
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.118,
       "sektorHitAtAdd": 0.9168,
@@ -10679,7 +10683,7 @@
       "strongBuyPct": 75,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-21",
       "perf6m": 18.02,
@@ -10720,11 +10724,11 @@
         "targetSpread": 20.2
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0034,
       "sektorHitAtAdd": 0.2758,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10744,7 +10748,7 @@
       "strongBuyPct": 0,
       "via": "gemini",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-10-31",
       "perf6m": -1.88,
@@ -10785,11 +10789,11 @@
         "targetSpread": 9.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.1452,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10809,7 +10813,7 @@
       "strongBuyPct": 20,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": 2.84,
@@ -10850,11 +10854,11 @@
         "targetSpread": 20.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0077,
       "sektorHitAtAdd": 0.3799,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -10915,8 +10919,8 @@
         "targetSpread": 4.1
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0075,
       "sektorHitAtAdd": 0.5621,
       "recheckAt": "2026-12-18",
@@ -10981,7 +10985,7 @@
       },
       "enrichAt": "2026-12-21",
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.011,
       "sektorHitAtAdd": 0.6438,
       "recheckAt": "2026-12-23",
@@ -11004,7 +11008,7 @@
       "strongBuyPct": 60,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-10-31",
       "perf6m": 9.9,
@@ -11045,11 +11049,11 @@
         "targetSpread": 15.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.003,
       "sektorHitAtAdd": 0.2176,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -11073,8 +11077,8 @@
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-15",
       "perf1mBefore": 7.89,
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.033,
       "sektorHitAtAdd": 1.5865,
       "perf6m": -2.01,
@@ -11145,7 +11149,7 @@
       "eps": 2.41,
       "div": 0.69,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
+      "sektorPsi": 0.04,
       "sektorPsiAtAdd": 0.0229,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -11179,7 +11183,7 @@
         "recMean": 1.4,
         "targetSpread": 45.4
       },
-      "sektorHit": 1.7318,
+      "sektorHit": 1.7804,
       "sektorHitAtAdd": 0.6301
     },
     {
@@ -11199,7 +11203,7 @@
       "strongBuyPct": 100,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-03",
       "perf6m": -0.02,
@@ -11241,10 +11245,10 @@
       },
       "enrichAt": "2026-12-21",
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.0081,
       "sektorHitAtAdd": 0.8081,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -11264,7 +11268,7 @@
       "strongBuyPct": 50,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-03",
       "perf6m": -5.38,
@@ -11305,11 +11309,11 @@
         "targetSpread": 8.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0226,
       "sektorHitAtAdd": 1.1466,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -11329,7 +11333,7 @@
       "strongBuyPct": 100,
       "via": "gemini",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-11-08",
       "perf6m": 6.82,
@@ -11371,10 +11375,10 @@
       },
       "enrichAt": "2026-12-21",
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.0094,
       "sektorHitAtAdd": 0.5382,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -11394,7 +11398,7 @@
       "strongBuyPct": 100,
       "via": "atlas",
       "source": "yahoo",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "yahoo",
       "seen": "2026-12-22",
       "perf6m": -10,
@@ -11435,10 +11439,12 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0492,
-      "sektorHitAtAdd": 1.7318
+      "sektorHitAtAdd": 1.7318,
+      "recheckAt": "2026-12-24",
+      "miss": 0
     },
     {
       "ticker": "HANZA.ST",
@@ -11457,7 +11463,7 @@
       "strongBuyPct": 50,
       "via": "atlas",
       "source": "stockanalysis+yahoo",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-24",
       "verifiedSource": "stockanalysis+yahoo",
       "seen": "2026-12-09",
       "perf6m": 14.82,
@@ -11498,11 +11504,11 @@
         "targetSpread": 5.2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.3117,
       "sektorHitAtAdd": 1.5584,
-      "recheckAt": "2026-12-16",
+      "recheckAt": "2026-12-24",
       "miss": 0
     },
     {
@@ -11628,7 +11634,7 @@
         "targetSpread": 14.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0229,
+      "sektorPsi": 0.0122,
       "sektorHit": 0.3377,
       "sektorPsiAtAdd": 0.0062,
       "sektorHitAtAdd": 0.2016,
@@ -11693,7 +11699,7 @@
         "targetSpread": 13.3
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.03,
+      "sektorPsi": 0.0279,
       "sektorHit": 1.1933,
       "sektorPsiAtAdd": 0.0082,
       "sektorHitAtAdd": 0.7692,
@@ -11758,7 +11764,7 @@
         "targetSpread": 2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0177,
       "sektorHitAtAdd": 0.617,
@@ -11823,8 +11829,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0086,
       "sektorHitAtAdd": 0.4243,
       "recheckAt": "2026-12-16",
@@ -11888,7 +11894,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.03,
+      "sektorPsi": 0.0279,
       "sektorHit": 1.1933,
       "sektorPsiAtAdd": 0.0058,
       "sektorHitAtAdd": 0.5141,
@@ -11953,8 +11959,8 @@
         "targetSpread": 13.5
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686,
       "recheckAt": "2026-12-16",
@@ -12018,8 +12024,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0239,
       "sektorHitAtAdd": 0.535,
       "recheckAt": "2026-12-16",
@@ -12083,8 +12089,8 @@
         "targetSpread": 16.2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0095,
       "sektorHitAtAdd": 0.4686,
       "recheckAt": "2026-12-16",
@@ -12148,8 +12154,8 @@
         "targetSpread": 2.2
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0197,
       "sektorHitAtAdd": 0.9995,
       "recheckAt": "2026-12-15",
@@ -12183,7 +12189,7 @@
       "eps": 9.75,
       "div": 3.08,
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
+      "sektorPsi": 0.0133,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -12217,7 +12223,7 @@
         "recMean": null,
         "targetSpread": 2.7
       },
-      "sektorHit": 0.2088,
+      "sektorHit": 0.2237,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -12248,7 +12254,7 @@
       "eps": 0.68,
       "div": 1.93,
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorPsiAtAdd": 0.0112,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -12313,7 +12319,7 @@
       "eps": 2.47,
       "div": 1.34,
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
+      "sektorPsi": 0.0133,
       "sektorPsiAtAdd": 0.0013,
       "recheckAt": "2026-12-16",
       "miss": 0,
@@ -12347,7 +12353,7 @@
         "recMean": null,
         "targetSpread": 11.5
       },
-      "sektorHit": 0.2088,
+      "sektorHit": 0.2237,
       "sektorHitAtAdd": 0.0744
     },
     {
@@ -12408,7 +12414,7 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.2991,
       "sektorHitAtAdd": 1.4954,
@@ -12473,7 +12479,7 @@
         "targetSpread": 3.6
       },
       "enrichAt": "2026-12-23",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorHit": 0.223,
       "sektorPsiAtAdd": 0.007,
       "sektorHitAtAdd": 0.201,
@@ -12538,8 +12544,8 @@
         "targetSpread": 57.3
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0037,
       "sektorHitAtAdd": 0.2661,
       "recheckAt": "2026-12-20",
@@ -12603,8 +12609,8 @@
         "targetSpread": 5.2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0255,
       "sektorHitAtAdd": 1.2942,
       "recheckAt": "2026-12-18",
@@ -12668,7 +12674,7 @@
         "targetSpread": 3.4
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0274,
+      "sektorPsi": 0.0331,
       "sektorHit": 0.7919,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.3235,
@@ -12699,7 +12705,7 @@
       "perf6mAt": "2026-12-23",
       "perf1mBefore": 58.62,
       "sektorPsi": 0.009,
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorPsiAtAdd": 0.0093,
       "sektorHitAtAdd": 0.9045,
       "upside": -8,
@@ -12796,8 +12802,8 @@
         "targetSpread": 18.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0038,
       "sektorHitAtAdd": 0.3154,
       "recheckAt": "2026-12-18",
@@ -12861,8 +12867,8 @@
         "targetSpread": 0
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0339,
       "sektorHitAtAdd": 1.0322,
       "recheckAt": "2026-12-18",
@@ -12926,7 +12932,7 @@
         "targetSpread": null
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.0051,
       "recheckAt": "2026-12-20",
       "miss": 0,
@@ -12990,8 +12996,8 @@
         "targetSpread": 20.3
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.002,
       "sektorHitAtAdd": 0.0895,
       "recheckAt": "2026-12-23",
@@ -13054,8 +13060,8 @@
         "targetSpread": 89.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0014,
       "sektorHitAtAdd": 0.1344,
       "recheckAt": "2026-12-19",
@@ -13088,7 +13094,7 @@
       "eps": 5.47,
       "div": 10.46,
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorPsiAtAdd": 0.0015,
       "recheckAt": "2026-12-18",
       "miss": 0,
@@ -13186,7 +13192,7 @@
         "recMean": 1,
         "targetSpread": 0
       },
-      "sektorHit": 0.9045,
+      "sektorHit": 0.9036,
       "sektorHitAtAdd": 0.2522
     },
     {
@@ -13246,7 +13252,7 @@
         "targetSpread": 23
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.0402,
+      "sektorPsi": 0.045,
       "sektorHit": 0.7203,
       "sektorPsiAtAdd": 0.1116,
       "sektorHitAtAdd": 0.5579,
@@ -13310,8 +13316,8 @@
         "targetSpread": 67.3
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0509,
-      "sektorHit": 0.557,
+      "sektorPsi": 0.0398,
+      "sektorHit": 0.5569,
       "sektorPsiAtAdd": 0.0261,
       "sektorHitAtAdd": 0.1784,
       "recheckAt": "2026-12-18",
@@ -13374,8 +13380,8 @@
         "targetSpread": 33.4
       },
       "enrichAt": "2026-12-22",
-      "sektorPsi": 0.01,
-      "sektorHit": 0.2088,
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
       "sektorPsiAtAdd": 0.0019,
       "sektorHitAtAdd": 0.1019,
       "recheckAt": "2026-12-18",
@@ -13438,7 +13444,7 @@
         "targetSpread": 50.7
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.093,
       "sektorHitAtAdd": 0.7223,
@@ -13501,8 +13507,8 @@
         "targetSpread": 52.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.1976,
       "sektorHitAtAdd": 0.9879,
       "recheckAt": "2026-12-18",
@@ -13564,8 +13570,8 @@
         "targetSpread": 74.6
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0236,
       "sektorHitAtAdd": 1.1958,
       "recheckAt": "2026-12-20",
@@ -13627,8 +13633,8 @@
         "targetSpread": 129.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0316,
-      "sektorHit": 2.0563,
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
       "sektorPsiAtAdd": 0.241,
       "sektorHitAtAdd": 1.2048,
       "recheckAt": "2026-12-20",
@@ -13691,8 +13697,8 @@
         "targetSpread": 56.8
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.1225,
-      "sektorHit": 1.3897,
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
       "sektorPsiAtAdd": 0.0227,
       "sektorHitAtAdd": 0.9124,
       "recheckAt": "2026-12-20",
@@ -13755,7 +13761,7 @@
         "targetSpread": 57.9
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0029,
+      "sektorPsi": 0.003,
       "sektorHit": 0.223,
       "sektorPsiAtAdd": 0.0078,
       "sektorHitAtAdd": 0.2232,
@@ -13785,7 +13791,7 @@
       "perf6m": -45.68,
       "perf6mAt": "2026-12-20",
       "perf1mBefore": 9.21,
-      "sektorPsi": 0.0398,
+      "sektorPsi": 0.035,
       "sektorHit": 2,
       "sektorPsiAtAdd": 0.2606,
       "sektorHitAtAdd": 1.3029,
@@ -13882,12 +13888,263 @@
         "targetSpread": 101.2
       },
       "enrichAt": "2026-12-21",
-      "sektorPsi": 0.0437,
-      "sektorHit": 1.7318,
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
       "sektorPsiAtAdd": 0.0331,
       "sektorHitAtAdd": 1.5873,
       "recheckAt": "2026-12-20",
       "miss": 0
+    },
+    {
+      "ticker": "2039.HK",
+      "name": "China International Marine Containers (Group) Co., Ltd.",
+      "yahoo": "2039.HK",
+      "sector": "materials",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 4,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 4,
+      "strongBuyPct": 0,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-24",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-24",
+      "perf6m": 11.93,
+      "perf6mAt": "2026-12-24",
+      "perf1mBefore": 25.12,
+      "upside": 27,
+      "pe": null,
+      "eps": 0,
+      "div": 2.3,
+      "factors": {
+        "forwardPe": 7.7,
+        "priceToBook": 0.85,
+        "priceToSales": 0.29,
+        "evEbitda": 7,
+        "evRevenue": 0.44,
+        "grossMargin": 11.96,
+        "operatingMargin": 3.87,
+        "profitMargin": 0.06,
+        "ebitdaMargin": 6.3,
+        "roe": 1.98,
+        "roa": 2.25,
+        "revenueGrowth": 16.9,
+        "earningsGrowth": 142.2,
+        "earningsQGrowth": 146.4,
+        "debtToEquity": 54.25,
+        "currentRatio": 1.17,
+        "quickRatio": 0.81,
+        "payoutRatio": 6121.8,
+        "heldInsiders": 79.1,
+        "heldInstitutions": 11.64,
+        "marketCap": 5699962066,
+        "beta": 0.84,
+        "distTo52High": -30.35,
+        "pos52Band": 40.2,
+        "distTo50dma": 18.35,
+        "distTo200dma": 5.31,
+        "recMean": null,
+        "targetSpread": 25.2
+      },
+      "enrichAt": "2026-12-24",
+      "sektorPsi": 0.1908,
+      "sektorHit": 1.4493,
+      "sektorPsiAtAdd": 0.1908,
+      "sektorHitAtAdd": 1.4493
+    },
+    {
+      "ticker": "3189.TW",
+      "name": "Kinsus Interconnect Technology Corp.",
+      "yahoo": "3189.TW",
+      "sector": "ai_semi",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 2,
+        "outperform": 11,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 13,
+      "strongBuyPct": 15,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-24",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-24",
+      "perf6m": -50.63,
+      "perf6mAt": "2026-12-24",
+      "perf1mBefore": -24.44,
+      "pe": 36.8,
+      "eps": 9.71,
+      "div": 0.43,
+      "factors": {
+        "forwardPe": 10.62,
+        "priceToBook": 4.01,
+        "priceToSales": 3.85,
+        "evEbitda": 13.14,
+        "evRevenue": 3.92,
+        "grossMargin": 26.43,
+        "operatingMargin": 13.7,
+        "profitMargin": 9.99,
+        "ebitdaMargin": 29.83,
+        "roe": 12.96,
+        "roa": 4.88,
+        "revenueGrowth": 40.4,
+        "earningsGrowth": 520.3,
+        "earningsQGrowth": 603.7,
+        "debtToEquity": 27.84,
+        "currentRatio": 1.88,
+        "quickRatio": 1.52,
+        "payoutRatio": 15.74,
+        "heldInsiders": 37.28,
+        "heldInstitutions": 20.12,
+        "marketCap": 5328143870,
+        "beta": 1.87,
+        "distTo52High": -68.91,
+        "pos52Band": 21.2,
+        "distTo50dma": -45.97,
+        "distTo200dma": -47.45,
+        "recMean": 1.15,
+        "targetSpread": 87.1
+      },
+      "enrichAt": "2026-12-24",
+      "sektorPsi": 0.024,
+      "sektorHit": 2.1622,
+      "sektorPsiAtAdd": 0.024,
+      "sektorHitAtAdd": 2.1622
+    },
+    {
+      "ticker": "1548.HK",
+      "name": "Genscript Biotech Corporation",
+      "yahoo": "1548.HK",
+      "sector": "health",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 2,
+        "outperform": 5,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 7,
+      "strongBuyPct": 29,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-24",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-24",
+      "perf6m": 216.71,
+      "perf6mAt": "2026-12-24",
+      "perf1mBefore": 24.49,
+      "upside": 19,
+      "pe": null,
+      "eps": -2.24,
+      "div": 0,
+      "factors": {
+        "forwardPe": 97.36,
+        "priceToBook": 2.74,
+        "priceToSales": 103.1,
+        "evEbitda": null,
+        "evRevenue": 98.32,
+        "grossMargin": 51.99,
+        "operatingMargin": 14.88,
+        "profitMargin": -75.35,
+        "ebitdaMargin": 22.8,
+        "roe": -15.33,
+        "roa": 1.54,
+        "revenueGrowth": -22.1,
+        "earningsGrowth": null,
+        "earningsQGrowth": null,
+        "debtToEquity": 8.82,
+        "currentRatio": 1.53,
+        "quickRatio": 1.33,
+        "payoutRatio": 0,
+        "heldInsiders": 35.19,
+        "heldInstitutions": 38.87,
+        "marketCap": 10376263751,
+        "beta": 0.94,
+        "distTo52High": -22.77,
+        "pos52Band": 71.2,
+        "distTo50dma": 18.79,
+        "distTo200dma": 64.37,
+        "recMean": null,
+        "targetSpread": 127.6
+      },
+      "enrichAt": "2026-12-24",
+      "sektorPsi": 0.0133,
+      "sektorHit": 0.2237,
+      "sektorPsiAtAdd": 0.0133,
+      "sektorHitAtAdd": 0.2237
+    },
+    {
+      "ticker": "EPRO-B.ST",
+      "name": "Electrolux Professional AB (publ)",
+      "yahoo": "EPRO-B.ST",
+      "sector": "industrial",
+      "buyPct": 100,
+      "ratingCounts": {
+        "buy": 0,
+        "outperform": 2,
+        "hold": 0,
+        "underperform": 0,
+        "sell": 0
+      },
+      "analysts": 2,
+      "strongBuyPct": 0,
+      "via": "atlas",
+      "source": "yahoo",
+      "verifiedAt": "2026-12-24",
+      "verifiedSource": "yahoo",
+      "seen": "2026-12-24",
+      "perf6m": 32.49,
+      "perf6mAt": "2026-12-24",
+      "perf1mBefore": 10.71,
+      "upside": 24,
+      "pe": 18.7,
+      "eps": 3.06,
+      "div": 1.66,
+      "factors": {
+        "forwardPe": 15.32,
+        "priceToBook": 2.6,
+        "priceToSales": 1.39,
+        "evEbitda": 11.47,
+        "evRevenue": 1.55,
+        "grossMargin": 35.87,
+        "operatingMargin": 10.13,
+        "profitMargin": 7.42,
+        "ebitdaMargin": 13.48,
+        "roe": 14.98,
+        "roa": 5.55,
+        "revenueGrowth": 4.7,
+        "earningsGrowth": 430,
+        "earningsQGrowth": 430,
+        "debtToEquity": 40.91,
+        "currentRatio": 0.95,
+        "quickRatio": 0.53,
+        "payoutRatio": 31.05,
+        "heldInsiders": 2.23,
+        "heldInstitutions": 88.29,
+        "marketCap": 1458559470,
+        "beta": 0.83,
+        "distTo52High": -12.52,
+        "pos52Band": 65.3,
+        "distTo50dma": 7.82,
+        "distTo200dma": 17.69,
+        "recMean": null,
+        "targetSpread": 0
+      },
+      "enrichAt": "2026-12-24",
+      "sektorPsi": 0.04,
+      "sektorHit": 1.7804,
+      "sektorPsiAtAdd": 0.04,
+      "sektorHitAtAdd": 1.7804
     }
   ],
   "psiHistory": [
@@ -14567,6 +14824,11 @@
       "v": 0.0133
     },
     {
+      "t": "1548.HK",
+      "d": "2026-12-24",
+      "v": 0.0133
+    },
+    {
       "t": "MAHABANK.NS",
       "d": "2026-12-05",
       "v": 0.0135
@@ -14747,6 +15009,11 @@
       "v": 0.0239
     },
     {
+      "t": "3189.TW",
+      "d": "2026-12-24",
+      "v": 0.024
+    },
+    {
       "t": "6805",
       "d": "2026-11-27",
       "v": 0.0246
@@ -14890,6 +15157,11 @@
       "t": "2313.TW",
       "d": "2026-12-21",
       "v": 0.0383
+    },
+    {
+      "t": "EPRO-B.ST",
+      "d": "2026-12-24",
+      "v": 0.04
     },
     {
       "t": "ALPAU",
@@ -15045,6 +15317,11 @@
       "t": "688008",
       "d": "2026-11-04",
       "v": 0.1871
+    },
+    {
+      "t": "2039.HK",
+      "d": "2026-12-24",
+      "v": 0.1908
     },
     {
       "t": "000990.KS",
@@ -15246,28 +15523,28 @@
   "news": {
     "items": [
       {
-        "text": "USA und China verlängern Handelstruppe um sechs Monate",
-        "stamp": "23.12.26"
+        "text": "Handelsfrieden von Busan: USA und China verlängern Zollpause",
+        "stamp": "24.12.26"
       },
       {
-        "text": "China erwägt Exportstopp für Seltene Erden im Chip-Streit",
-        "stamp": "23.12.26"
+        "text": "US-Kongress: Demokraten planen Untersuchung von Trump-Kryptogeschäften",
+        "stamp": "24.12.26"
       },
       {
-        "text": "Ölpreisrutsch beflügelt Wall Street vor Weihnachten",
-        "stamp": "23.12.26"
+        "text": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+        "stamp": "24.12.26"
       },
       {
-        "text": "Rendite zehnjähriger US-Staatsanleihen steigt auf 5,02 Prozent",
-        "stamp": "23.12.26"
+        "text": "Immobilienpreise in Deutschland sinken erstmals seit zwei Jahren",
+        "stamp": "24.12.26"
       },
       {
         "text": "Sportstreamer DAZN prüft offenbar einen Verkauf",
         "stamp": "23.12.26"
       },
       {
-        "text": "Immobilienpreise fallen erstmals seit zwei Jahren",
-        "stamp": "23.12.26"
+        "text": "OpenAI-Chef Altman fordert staatliche KI-Kontrollbehörde",
+        "stamp": "24.12.26"
       }
     ],
     "date": "2026-12-24"
@@ -15696,13 +15973,13 @@
       "cons_def": 1197,
       "materials": 1632,
       "health": 6690,
-      "finance": 4463,
+      "finance": 4464,
       "energy": 2066,
       "hardware": 1519,
       "software": 4474,
       "industrial": 1986,
       "utilities": 827,
-      "comm": 986,
+      "comm": 987,
       "ai_semi": 905,
       "realestate": 414
     },
@@ -15710,19 +15987,19 @@
     "evaluatedBySector": {
       "cons_cycl": 2273,
       "cons_def": 1205,
-      "materials": 1655,
-      "health": 6704,
-      "finance": 4488,
+      "materials": 1656,
+      "health": 6705,
+      "finance": 4489,
       "energy": 2073,
       "hardware": 1550,
       "software": 4484,
-      "industrial": 2021,
+      "industrial": 2022,
       "utilities": 833,
-      "comm": 995,
-      "ai_semi": 924,
+      "comm": 996,
+      "ai_semi": 925,
       "realestate": 419
     },
-    "heavyAt": "2026-12-24T01:54:10.450Z",
+    "heavyAt": "2026-12-24T16:50:45.807Z",
     "revalidateTag": "multi-source-v9",
     "fmpRetryTag": "grades-summary-fix",
     "heavyDay": "2026-12-24",
@@ -15958,89 +16235,11 @@
       "SUNC": "energy",
       "SIND": "materials",
       "DBD": "software",
-      "KMR.IR": "materials"
+      "KMR.IR": "materials",
+      "FBK": "finance",
+      "ONDS": "comm"
     },
     "suggested": [
-      {
-        "name": "Webull Corporation",
-        "yahoo": "BULL",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "abgelehnt"
-      },
-      {
-        "name": "Kajima Corporation",
-        "yahoo": "1812.T",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "ohne Sektor"
-      },
-      {
-        "name": "Jentech Precision Industrial Co., Ltd",
-        "yahoo": "3653.TW",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "perle"
-      },
-      {
-        "name": "Cranswick plc",
-        "yahoo": "CWK.L",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "perle"
-      },
-      {
-        "name": "Global Dominion Access, S.A.",
-        "yahoo": "DOM.MC",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "perle"
-      },
-      {
-        "name": "CMOC Group Limited",
-        "yahoo": "3993.HK",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "perle"
-      },
-      {
-        "name": "TSE Co., Ltd",
-        "yahoo": "131290.KQ",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "ohne Sektor"
-      },
-      {
-        "name": "Discovery Mining Ltd.",
-        "yahoo": "DSV.TO",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "ohne Sektor"
-      },
-      {
-        "name": "Adeia Inc.",
-        "yahoo": "ADEA",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "abgelehnt"
-      },
-      {
-        "name": "2G Energy AG",
-        "yahoo": "2GB.DE",
-        "at": "2026-12-05T03:42:03.236Z",
-        "src": "atlas",
-        "checkedAt": "2026-12-05T15:30:17.782Z",
-        "result": "perle"
-      },
       {
         "name": "Taiwan Glass Ind. Corp.",
         "yahoo": "1802.TW",
@@ -17560,9 +17759,88 @@
         "src": "atlas",
         "checkedAt": "2026-12-24T01:54:15.343Z",
         "result": "ohne Sektor"
+      },
+      {
+        "name": "China International Marine Containers (Group) Co., Ltd.",
+        "yahoo": "2039.HK",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "perle"
+      },
+      {
+        "name": "Kinsus Interconnect Technology Corp.",
+        "yahoo": "3189.TW",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "perle"
+      },
+      {
+        "name": "Kiniksa Pharmaceuticals International, plc",
+        "yahoo": "KNSA",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "abgelehnt"
+      },
+      {
+        "name": "PFISTERER Holding SE",
+        "yahoo": "PFS0.DE",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "ohne Sektor"
+      },
+      {
+        "name": "Genscript Biotech Corporation",
+        "yahoo": "1548.HK",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "perle"
+      },
+      {
+        "name": "Electrolux Professional AB (publ)",
+        "yahoo": "EPRO-B.ST",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "perle"
+      },
+      {
+        "name": "FB Financial Corporation",
+        "yahoo": "FBK",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "abgelehnt"
+      },
+      {
+        "name": "Ondas Inc.",
+        "yahoo": "ONDS",
+        "at": "2026-12-24T02:47:47.754Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "abgelehnt"
+      },
+      {
+        "name": "Koninklijke BAM Groep nv",
+        "yahoo": "BAMNB.AS",
+        "at": "2026-12-04T11:07:19.346Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "ohne Sektor"
+      },
+      {
+        "name": "Perdoceo Education Corporation",
+        "yahoo": "PRDO",
+        "at": "2026-12-04T11:07:19.346Z",
+        "src": "atlas",
+        "checkedAt": "2026-12-24T16:50:55.808Z",
+        "result": "abgelehnt"
       }
     ]
   },
-  "blacklist": {},
-  "yahooAt": "2026-12-24T16:00:49.893Z"
+  "blacklist": {}
 }
