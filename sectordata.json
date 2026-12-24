@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "updatedAt": "2026-12-24T15:00:49.794Z",
+  "updatedAt": "2026-12-24T16:00:49.893Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -245,9 +245,9 @@
     },
     {
       "id": "japan",
-      "perf": 3.56,
+      "perf": 3.61,
       "avg30": 0.69,
-      "perf6m": -3.31
+      "perf6m": -3.27
     },
     {
       "id": "china",
@@ -17564,5 +17564,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-24T15:00:49.794Z"
+  "yahooAt": "2026-12-24T16:00:49.893Z"
 }
