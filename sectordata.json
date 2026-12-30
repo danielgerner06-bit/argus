@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T19:00:49.891Z",
+  "updatedAt": "2026-12-30T20:00:49.851Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -201,9 +201,9 @@
     },
     {
       "id": "energy",
-      "perf": 1.57,
+      "perf": 1.46,
       "avg30": 2.61,
-      "perf6m": 17.94
+      "perf6m": 17.81
     },
     {
       "id": "materials",
@@ -245,9 +245,9 @@
     },
     {
       "id": "japan",
-      "perf": 0.66,
+      "perf": 0.61,
       "avg30": 0.65,
-      "perf6m": -3.81
+      "perf6m": -3.86
     },
     {
       "id": "china",
@@ -18972,5 +18972,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-30T19:00:49.891Z"
+  "yahooAt": "2026-12-30T20:00:49.851Z"
 }
