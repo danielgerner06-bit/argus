@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T14:08:18.630Z",
+  "updatedAt": "2026-12-30T15:00:49.839Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -147,143 +147,143 @@
   "bars30": [
     {
       "id": "software",
-      "perf": 9.76,
-      "avg30": 0.43,
-      "perf6m": 16.43
+      "perf": 7.31,
+      "avg30": 0.46,
+      "perf6m": 15.52
     },
     {
       "id": "ai_semi",
-      "perf": 10.22,
-      "avg30": 3.13,
-      "perf6m": -30.78
+      "perf": 4.63,
+      "avg30": 3.14,
+      "perf6m": -31.5
     },
     {
       "id": "hardware",
-      "perf": 6.52,
-      "avg30": 1.37,
-      "perf6m": -9.75
+      "perf": 4.49,
+      "avg30": 1.38,
+      "perf6m": -9.85
     },
     {
       "id": "comm",
-      "perf": 11.03,
-      "avg30": -0.35,
-      "perf6m": 9.21
+      "perf": 7.95,
+      "avg30": -0.32,
+      "perf6m": 7.55
     },
     {
       "id": "health",
-      "perf": -1.48,
-      "avg30": 1.43,
-      "perf6m": 13.18
+      "perf": -1.12,
+      "avg30": 1.42,
+      "perf6m": 13.84
     },
     {
       "id": "finance",
-      "perf": -0.94,
-      "avg30": 0.27,
-      "perf6m": 4.42
+      "perf": -1.58,
+      "avg30": 0.26,
+      "perf6m": 4.19
     },
     {
       "id": "cons_cycl",
-      "perf": 0.67,
+      "perf": -1.29,
       "avg30": -0.22,
-      "perf6m": 1.19
+      "perf6m": 0.97
     },
     {
       "id": "cons_def",
       "perf": -3.32,
-      "avg30": 1.13,
-      "perf6m": 5.77
+      "avg30": 1.11,
+      "perf6m": 7.13
     },
     {
       "id": "industrial",
-      "perf": 4.12,
-      "avg30": 0.3,
-      "perf6m": -7.17
+      "perf": 2.16,
+      "avg30": 0.31,
+      "perf6m": -7.76
     },
     {
       "id": "energy",
-      "perf": 2.3,
-      "avg30": 2.62,
-      "perf6m": 16.27
+      "perf": 1.86,
+      "avg30": 2.61,
+      "perf6m": 18.27
     },
     {
       "id": "materials",
-      "perf": -2.62,
-      "avg30": 0.47,
+      "perf": -3.8,
+      "avg30": 0.45,
       "perf6m": -1.89
     },
     {
       "id": "utilities",
-      "perf": 0.05,
+      "perf": -0.05,
       "avg30": 0.19,
-      "perf6m": -5.19
+      "perf6m": -3.86
     },
     {
       "id": "realestate",
-      "perf": 2.99,
-      "avg30": 0.75,
-      "perf6m": 0.56
+      "perf": 2.3,
+      "avg30": 0.76,
+      "perf6m": 1.56
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": 2.75,
+      "perf": 1.09,
       "avg30": 0.51,
-      "perf6m": -0.33
+      "perf6m": -1.27
     },
     {
       "id": "europe",
-      "perf": 0.32,
+      "perf": -0.85,
       "avg30": -0.04,
-      "perf6m": -3.24
+      "perf6m": -3.79
     },
     {
       "id": "germany",
-      "perf": 2.1,
-      "avg30": -0.58,
-      "perf6m": -0.02
+      "perf": 1.74,
+      "avg30": -0.57,
+      "perf6m": -0.7
     },
     {
       "id": "japan",
-      "perf": 2.76,
+      "perf": 0.66,
       "avg30": 0.65,
       "perf6m": -3.81
     },
     {
       "id": "china",
-      "perf": 0.6,
+      "perf": -1.8,
       "avg30": -2.52,
-      "perf6m": -7.68
+      "perf6m": -8.11
     },
     {
       "id": "em",
-      "perf": 0.14,
-      "avg30": 0.21,
+      "perf": -2.29,
+      "avg30": 0.2,
       "perf6m": -15.81
     },
     {
       "id": "apac",
-      "perf": 0.94,
-      "avg30": 0.85,
-      "perf6m": -12.49
+      "perf": -1.78,
+      "avg30": 0.84,
+      "perf6m": -12.39
     },
     {
       "id": "india",
-      "perf": -1.95,
-      "avg30": 0.13,
-      "perf6m": 4.76
+      "perf": -3.12,
+      "avg30": 0.11,
+      "perf6m": 4.73
     },
     {
       "id": "latam",
-      "perf": -0.77,
-      "avg30": -0.55,
-      "perf6m": -11.86
+      "perf": -5.88,
+      "avg30": -0.57,
+      "perf6m": -11.76
     },
     {
       "id": "world",
-      "perf": 2.47,
+      "perf": 0.63,
       "avg30": 0.42,
-      "perf6m": -0.93
+      "perf6m": -1.57
     }
   ],
   "topStocks": [
@@ -18971,5 +18971,6 @@
       }
     ]
   },
-  "blacklist": {}
+  "blacklist": {},
+  "yahooAt": "2026-12-30T15:00:49.839Z"
 }
