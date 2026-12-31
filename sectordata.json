@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T19:00:49.875Z",
+  "updatedAt": "2026-12-31T20:00:49.866Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -275,9 +275,9 @@
     },
     {
       "id": "latam",
-      "perf": -6.68,
+      "perf": -6.7,
       "avg30": -0.68,
-      "perf6m": -12.36
+      "perf6m": -12.38
     },
     {
       "id": "world",
@@ -19144,5 +19144,5 @@
     ]
   },
   "blacklist": {},
-  "yahooAt": "2026-12-31T19:00:49.875Z"
+  "yahooAt": "2026-12-31T20:00:49.866Z"
 }
