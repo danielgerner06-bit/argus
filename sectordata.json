@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T14:22:19.532Z",
+  "updatedAt": "2026-12-31T15:00:49.961Z",
   "source": "Atlas · Yahoo · Finnhub · Gemini (Schlagzeilen)",
   "sectors": [
     {
@@ -147,143 +147,143 @@
   "bars30": [
     {
       "id": "software",
-      "perf": 7.31,
-      "avg30": 0.53,
-      "perf6m": 15.52
+      "perf": 6.93,
+      "avg30": 0.56,
+      "perf6m": 13.12
     },
     {
       "id": "ai_semi",
-      "perf": 4.4,
-      "avg30": 3.08,
-      "perf6m": -31.65
+      "perf": -0.07,
+      "avg30": 3.06,
+      "perf6m": -31.06
     },
     {
       "id": "hardware",
-      "perf": 3.84,
-      "avg30": 1.38,
-      "perf6m": -10.41
+      "perf": 2.1,
+      "avg30": 1.39,
+      "perf6m": -10.97
     },
     {
       "id": "comm",
-      "perf": 7.95,
-      "avg30": -0.32,
-      "perf6m": 7.55
+      "perf": 4.8,
+      "avg30": -0.3,
+      "perf6m": 4.47
     },
     {
       "id": "health",
-      "perf": -1.27,
-      "avg30": 1.43,
-      "perf6m": 13.67
+      "perf": -1.42,
+      "avg30": 1.41,
+      "perf6m": 13.26
     },
     {
       "id": "finance",
-      "perf": -1.58,
-      "avg30": 0.28,
-      "perf6m": 4.19
+      "perf": -2.53,
+      "avg30": 0.26,
+      "perf6m": 1.19
     },
     {
       "id": "cons_cycl",
-      "perf": -1.29,
-      "avg30": -0.23,
-      "perf6m": 0.97
+      "perf": -2.17,
+      "avg30": -0.24,
+      "perf6m": 0.34
     },
     {
       "id": "cons_def",
-      "perf": -3.32,
-      "avg30": 1.08,
-      "perf6m": 7.13
+      "perf": -3.41,
+      "avg30": 1.06,
+      "perf6m": 5.76
     },
     {
       "id": "industrial",
-      "perf": 2.16,
-      "avg30": 0.28,
-      "perf6m": -7.76
+      "perf": 0.56,
+      "avg30": 0.29,
+      "perf6m": -8.71
     },
     {
       "id": "energy",
-      "perf": 1.62,
-      "avg30": 2.57,
-      "perf6m": 18
+      "perf": 1.21,
+      "avg30": 2.56,
+      "perf6m": 18.57
     },
     {
       "id": "materials",
-      "perf": -3.8,
-      "avg30": 0.42,
-      "perf6m": -1.89
+      "perf": -5.08,
+      "avg30": 0.39,
+      "perf6m": -3.56
     },
     {
       "id": "utilities",
-      "perf": -0.05,
+      "perf": -1.67,
       "avg30": 0.18,
-      "perf6m": -3.86
+      "perf6m": -5.16
     },
     {
       "id": "realestate",
-      "perf": 2.3,
+      "perf": 1.37,
       "avg30": 0.76,
-      "perf6m": 1.56
+      "perf6m": 0.25
     }
   ],
   "bars30Region": [
     {
       "id": "usa",
-      "perf": 1.09,
+      "perf": -0.45,
       "avg30": 0.51,
-      "perf6m": -1.27
+      "perf6m": -2.17
     },
     {
       "id": "europe",
-      "perf": -0.85,
-      "avg30": -0.06,
-      "perf6m": -3.79
+      "perf": -1.61,
+      "avg30": -0.07,
+      "perf6m": -4.83
     },
     {
       "id": "germany",
-      "perf": 1.34,
-      "avg30": -0.58,
-      "perf6m": -1.09
+      "perf": 0.67,
+      "avg30": -0.57,
+      "perf6m": -1.64
     },
     {
       "id": "japan",
-      "perf": 0.66,
+      "perf": -0.21,
       "avg30": 0.62,
-      "perf6m": -3.81
+      "perf6m": -3.65
     },
     {
       "id": "china",
       "perf": -1.82,
-      "avg30": -2.55,
+      "avg30": -2.54,
       "perf6m": -8.13
     },
     {
       "id": "em",
-      "perf": -2.36,
-      "avg30": 0.16,
-      "perf6m": -15.87
+      "perf": -5.07,
+      "avg30": 0.13,
+      "perf6m": -14.67
     },
     {
       "id": "apac",
-      "perf": -1.97,
-      "avg30": 0.8,
-      "perf6m": -12.57
+      "perf": -3.68,
+      "avg30": 0.78,
+      "perf6m": -11.31
     },
     {
       "id": "india",
-      "perf": -3.12,
-      "avg30": 0.13,
-      "perf6m": 4.73
+      "perf": -3.04,
+      "avg30": 0.11,
+      "perf6m": 3.99
     },
     {
       "id": "latam",
-      "perf": -5.88,
-      "avg30": -0.65,
-      "perf6m": -11.76
+      "perf": -6.13,
+      "avg30": -0.67,
+      "perf6m": -11.84
     },
     {
       "id": "world",
-      "perf": 0.51,
+      "perf": -0.58,
       "avg30": 0.41,
-      "perf6m": -1.69
+      "perf6m": -2.73
     }
   ],
   "topStocks": [
@@ -19143,5 +19143,6 @@
       }
     ]
   },
-  "blacklist": {}
+  "blacklist": {},
+  "yahooAt": "2026-12-31T15:00:49.961Z"
 }
